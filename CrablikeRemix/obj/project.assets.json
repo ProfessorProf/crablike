@@ -1,0 +1,648 @@
+{
+  "version": 3,
+  "targets": {
+    "net6.0": {
+      "CommunityToolkit.HighPerformance/8.2.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/CommunityToolkit.HighPerformance.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/CommunityToolkit.HighPerformance.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "GoRogue/3.0.0-beta09": {
+        "type": "package",
+        "dependencies": {
+          "OptimizedPriorityQueue": "4.2.0",
+          "ShaiRandom": "0.0.2",
+          "TheSadRogue.Primitives": "1.6.0-rc3"
+        },
+        "compile": {
+          "lib/net6.0/GoRogue.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/GoRogue.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "MonoGame.Framework.DesktopGL/3.8.1.303": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/MonoGame.Framework.dll": {}
+        },
+        "runtime": {
+          "lib/net6.0/MonoGame.Framework.dll": {}
+        },
+        "build": {
+          "build/MonoGame.Framework.DesktopGL.targets": {}
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/libSDL2-2.0.so.0": {
+            "assetType": "native",
+            "rid": "linux-x64"
+          },
+          "runtimes/linux-x64/native/libopenal.so.1": {
+            "assetType": "native",
+            "rid": "linux-x64"
+          },
+          "runtimes/osx/native/libSDL2.dylib": {
+            "assetType": "native",
+            "rid": "osx"
+          },
+          "runtimes/osx/native/libopenal.1.dylib": {
+            "assetType": "native",
+            "rid": "osx"
+          },
+          "runtimes/win-x64/native/SDL2.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          },
+          "runtimes/win-x64/native/soft_oal.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          },
+          "runtimes/win-x86/native/SDL2.dll": {
+            "assetType": "native",
+            "rid": "win-x86"
+          },
+          "runtimes/win-x86/native/soft_oal.dll": {
+            "assetType": "native",
+            "rid": "win-x86"
+          }
+        }
+      },
+      "MurMurHashAlgorithm/1.0.2": {
+        "type": "package",
+        "compile": {
+          "lib/netcoreapp2.0/MurMurHashAlgorithm.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netcoreapp2.0/MurMurHashAlgorithm.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "OptimizedPriorityQueue/4.2.0": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard1.0/Priority Queue.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard1.0/Priority Queue.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "RandomAccessPerlinNoise/1.0.3-ci0001": {
+        "type": "package",
+        "dependencies": {
+          "MurMurHashAlgorithm": "1.0.2",
+          "RandomImpls": "1.0.3"
+        },
+        "compile": {
+          "lib/netcoreapp2.0/RandomAccessPerlinNoise.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netcoreapp2.0/RandomAccessPerlinNoise.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "RandomImpls/1.0.3": {
+        "type": "package",
+        "compile": {
+          "lib/netcoreapp2.0/RandomImpls.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netcoreapp2.0/RandomImpls.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "SadConsole/10.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.3",
+          "TheSadRogue.Primitives": "1.6.0-rc3"
+        },
+        "compile": {
+          "lib/net6.0/SadConsole.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/SadConsole.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "SadConsole.Debug.MonoGame/10.5.0": {
+        "type": "package",
+        "build": {
+          "build/SadConsole.Debug.MonoGame.targets": {}
+        }
+      },
+      "SadConsole.GoRogueHelpers/1.0.1": {
+        "type": "package",
+        "dependencies": {
+          "GoRogue": "2.6.4",
+          "SadConsole": "8.9.1"
+        },
+        "compile": {
+          "lib/netstandard2.0/SadConsole.GoRogue.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/SadConsole.GoRogue.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "SadConsole.Host.MonoGame/10.0.0": {
+        "type": "package",
+        "dependencies": {
+          "SadConsole": "10.0.0"
+        },
+        "compile": {
+          "lib/net6.0/SadConsole.Host.MonoGame.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/SadConsole.Host.MonoGame.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "ShaiRandom/0.0.2": {
+        "type": "package",
+        "dependencies": {
+          "CommunityToolkit.HighPerformance": "8.2.0"
+        },
+        "compile": {
+          "lib/net6.0/ShaiRandom.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/ShaiRandom.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "TheSadRogue.Primitives/1.6.0-rc3": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/TheSadRogue.Primitives.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/TheSadRogue.Primitives.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CommunityToolkit.HighPerformance/8.2.0": {
+      "sha512": "iKzsPiSnXoQUN5AoApYmdfnLn9osNb+YCLWRr5PFmrDEQVIu7OeOyf4DPvNBvbqbYLZCfvHozPkulyv6zBQsFw==",
+      "type": "package",
+      "path": "communitytoolkit.highperformance/8.2.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "License.md",
+        "ThirdPartyNotices.txt",
+        "communitytoolkit.highperformance.8.2.0.nupkg.sha512",
+        "communitytoolkit.highperformance.nuspec",
+        "lib/net6.0/CommunityToolkit.HighPerformance.dll",
+        "lib/net6.0/CommunityToolkit.HighPerformance.pdb",
+        "lib/net6.0/CommunityToolkit.HighPerformance.xml",
+        "lib/net7.0/CommunityToolkit.HighPerformance.dll",
+        "lib/net7.0/CommunityToolkit.HighPerformance.pdb",
+        "lib/net7.0/CommunityToolkit.HighPerformance.xml",
+        "lib/netstandard2.0/CommunityToolkit.HighPerformance.dll",
+        "lib/netstandard2.0/CommunityToolkit.HighPerformance.pdb",
+        "lib/netstandard2.0/CommunityToolkit.HighPerformance.xml",
+        "lib/netstandard2.1/CommunityToolkit.HighPerformance.dll",
+        "lib/netstandard2.1/CommunityToolkit.HighPerformance.pdb",
+        "lib/netstandard2.1/CommunityToolkit.HighPerformance.xml"
+      ]
+    },
+    "GoRogue/3.0.0-beta09": {
+      "sha512": "BIaF6Gk6l8AcY7u2q2UtBbyykIjoieJJWGuVMV9DVqskmz1/seGebYv9S5veE/+14A+uyutde/4NkykUoS+78A==",
+      "type": "package",
+      "path": "gorogue/3.0.0-beta09",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "gorogue.3.0.0-beta09.nupkg.sha512",
+        "gorogue.nuspec",
+        "lib/net5.0/GoRogue.dll",
+        "lib/net5.0/GoRogue.xml",
+        "lib/net6.0/GoRogue.dll",
+        "lib/net6.0/GoRogue.xml",
+        "lib/net7.0/GoRogue.dll",
+        "lib/net7.0/GoRogue.xml",
+        "lib/net8.0/GoRogue.dll",
+        "lib/net8.0/GoRogue.xml",
+        "lib/netcoreapp3.1/GoRogue.dll",
+        "lib/netcoreapp3.1/GoRogue.xml",
+        "lib/netstandard2.1/GoRogue.dll",
+        "lib/netstandard2.1/GoRogue.xml",
+        "readme.txt"
+      ]
+    },
+    "MonoGame.Framework.DesktopGL/3.8.1.303": {
+      "sha512": "eGYhqn0n1olk8MNYeE9EuBmoNNECN1T18rPMaQpkzsEQ0H3nVyFPXC+uCo78v5pi5juQpJ3PSFnSkjzZJ1U58A==",
+      "type": "package",
+      "path": "monogame.framework.desktopgl/3.8.1.303",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "build/MonoGame.Framework.DesktopGL.targets",
+        "lib/net6.0/MonoGame.Framework.dll",
+        "monogame.framework.desktopgl.3.8.1.303.nupkg.sha512",
+        "monogame.framework.desktopgl.nuspec",
+        "runtimes/linux-x64/native/libSDL2-2.0.so.0",
+        "runtimes/linux-x64/native/libopenal.so.1",
+        "runtimes/osx/native/libSDL2.dylib",
+        "runtimes/osx/native/libopenal.1.dylib",
+        "runtimes/win-x64/native/SDL2.dll",
+        "runtimes/win-x64/native/soft_oal.dll",
+        "runtimes/win-x86/native/SDL2.dll",
+        "runtimes/win-x86/native/soft_oal.dll"
+      ]
+    },
+    "MurMurHashAlgorithm/1.0.2": {
+      "sha512": "PHLLru7sgiM1EmF6IwguzhJWC7e8PMRUPNvTyXorgwqsV9grT8zAz73OJxYSJq/evyS548RkBxZMGdlfo+1N4g==",
+      "type": "package",
+      "path": "murmurhashalgorithm/1.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net35/MurMurHashAlgorithm.dll",
+        "lib/net35/MurMurHashAlgorithm.xml",
+        "lib/netcoreapp2.0/MurMurHashAlgorithm.dll",
+        "lib/netcoreapp2.0/MurMurHashAlgorithm.xml",
+        "murmurhashalgorithm.1.0.2.nupkg.sha512",
+        "murmurhashalgorithm.nuspec"
+      ]
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "sha512": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "type": "package",
+      "path": "newtonsoft.json/13.0.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "lib/net20/Newtonsoft.Json.dll",
+        "lib/net20/Newtonsoft.Json.xml",
+        "lib/net35/Newtonsoft.Json.dll",
+        "lib/net35/Newtonsoft.Json.xml",
+        "lib/net40/Newtonsoft.Json.dll",
+        "lib/net40/Newtonsoft.Json.xml",
+        "lib/net45/Newtonsoft.Json.dll",
+        "lib/net45/Newtonsoft.Json.xml",
+        "lib/net6.0/Newtonsoft.Json.dll",
+        "lib/net6.0/Newtonsoft.Json.xml",
+        "lib/netstandard1.0/Newtonsoft.Json.dll",
+        "lib/netstandard1.0/Newtonsoft.Json.xml",
+        "lib/netstandard1.3/Newtonsoft.Json.dll",
+        "lib/netstandard1.3/Newtonsoft.Json.xml",
+        "lib/netstandard2.0/Newtonsoft.Json.dll",
+        "lib/netstandard2.0/Newtonsoft.Json.xml",
+        "newtonsoft.json.13.0.3.nupkg.sha512",
+        "newtonsoft.json.nuspec",
+        "packageIcon.png"
+      ]
+    },
+    "OptimizedPriorityQueue/4.2.0": {
+      "sha512": "/Sr/OfCFnff7zFe6HoDyWRU8pEvJbOCE9ZjFCSH0EcfETjgvZJ2kUoqlTgVR7cgTPexOGhNATdBKQigqbYn43w==",
+      "type": "package",
+      "path": "optimizedpriorityqueue/4.2.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net20/Priority Queue.dll",
+        "lib/net20/Priority Queue.pdb",
+        "lib/net20/Priority Queue.xml",
+        "lib/net35-unity full v3.5/Priority Queue.dll",
+        "lib/net35-unity full v3.5/Priority Queue.pdb",
+        "lib/net35-unity full v3.5/Priority Queue.xml",
+        "lib/net35-unity subset v3.5/Priority Queue.dll",
+        "lib/net35-unity subset v3.5/Priority Queue.pdb",
+        "lib/net35-unity subset v3.5/Priority Queue.xml",
+        "lib/net45/Priority Queue.dll",
+        "lib/net45/Priority Queue.pdb",
+        "lib/net45/Priority Queue.xml",
+        "lib/netstandard1.0/Priority Queue.dll",
+        "lib/netstandard1.0/Priority Queue.pdb",
+        "lib/netstandard1.0/Priority Queue.xml",
+        "lib/portable-net40+sl5+win8+wpa81+wp8/Priority Queue.dll",
+        "lib/portable-net40+sl5+win8+wpa81+wp8/Priority Queue.pdb",
+        "lib/portable-net40+sl5+win8+wpa81+wp8/Priority Queue.xml",
+        "optimizedpriorityqueue.4.2.0.nupkg.sha512",
+        "optimizedpriorityqueue.nuspec"
+      ]
+    },
+    "RandomAccessPerlinNoise/1.0.3-ci0001": {
+      "sha512": "aP7lzYpcRGILSB0P5mbdJpy3Arm+MqXnCXqRlFyDNGynw7605gEhz5ecEuo8GXzsdBUgEGiugTI+OmQ3erOSUA==",
+      "type": "package",
+      "path": "randomaccessperlinnoise/1.0.3-ci0001",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net46/RandomAccessPerlinNoise.dll",
+        "lib/net46/RandomAccessPerlinNoise.xml",
+        "lib/netcoreapp2.0/RandomAccessPerlinNoise.dll",
+        "lib/netcoreapp2.0/RandomAccessPerlinNoise.xml",
+        "randomaccessperlinnoise.1.0.3-ci0001.nupkg.sha512",
+        "randomaccessperlinnoise.nuspec"
+      ]
+    },
+    "RandomImpls/1.0.3": {
+      "sha512": "8UNZ0PEmEUdnmOBzrE0N4ze60PX0l6aLQhnYz8pObmdXxxfsRJ8uBUsAgtBr7O/GU2Z303YmH4FEhNrMJZDN1A==",
+      "type": "package",
+      "path": "randomimpls/1.0.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net35/RandomImpls.dll",
+        "lib/net35/RandomImpls.xml",
+        "lib/netcoreapp2.0/RandomImpls.dll",
+        "lib/netcoreapp2.0/RandomImpls.xml",
+        "randomimpls.1.0.3.nupkg.sha512",
+        "randomimpls.nuspec"
+      ]
+    },
+    "SadConsole/10.0.0": {
+      "sha512": "UpzC1YOxxqxyMvAsAio5ZpALDFbR4GphEQTIqWzmf1txpOdu0lCLv6nM+MAK/8Y94ouMw2Bq3H4PkI/CySjIcA==",
+      "type": "package",
+      "path": "sadconsole/10.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net6.0/SadConsole.dll",
+        "lib/net6.0/SadConsole.xml",
+        "lib/net7.0/SadConsole.dll",
+        "lib/net7.0/SadConsole.xml",
+        "nugeticon.png",
+        "readme.txt",
+        "sadconsole.10.0.0.nupkg.sha512",
+        "sadconsole.nuspec"
+      ]
+    },
+    "SadConsole.Debug.MonoGame/10.5.0": {
+      "sha512": "KP/vwObmN+ki2DwFQNy8MEMl0osgi+D8QNK1zC35KfnhTun4VQL6ZtfD9fi1am8yzAsSaJZjZDiZ55a6IbdTmg==",
+      "type": "package",
+      "path": "sadconsole.debug.monogame/10.5.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "build/SadConsole.Debug.MonoGame.targets",
+        "content/Roboto-Regular.ttf",
+        "lib/net8.0/SadConsole.Debug.MonoGame.dll",
+        "lib/net8.0/SadConsole.Debug.MonoGame.xml",
+        "lib/net9.0/SadConsole.Debug.MonoGame.dll",
+        "lib/net9.0/SadConsole.Debug.MonoGame.xml",
+        "nugeticon.png",
+        "sadconsole.debug.monogame.10.5.0.nupkg.sha512",
+        "sadconsole.debug.monogame.nuspec"
+      ]
+    },
+    "SadConsole.GoRogueHelpers/1.0.1": {
+      "sha512": "f1g2CIM/sNwAqaWQKXlWjTD+TfABasuZXHXagCb5cpORdBLakeOqCZ/u7yO4wufj2SjE5G+fxp9GeI8G1Sxxcg==",
+      "type": "package",
+      "path": "sadconsole.goroguehelpers/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/netstandard2.0/SadConsole.GoRogue.dll",
+        "lib/netstandard2.0/SadConsole.GoRogue.xml",
+        "sadconsole.goroguehelpers.1.0.1.nupkg.sha512",
+        "sadconsole.goroguehelpers.nuspec"
+      ]
+    },
+    "SadConsole.Host.MonoGame/10.0.0": {
+      "sha512": "zvr7QguabZmgWT827vsSCWH1v8Af+oxhB4UTdD9jqnBfeoJ9xdp15AYiLlIlknCssFoe3TcmttixbDamOth/cg==",
+      "type": "package",
+      "path": "sadconsole.host.monogame/10.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net6.0/SadConsole.Host.MonoGame.dll",
+        "lib/net6.0/SadConsole.Host.MonoGame.xml",
+        "lib/net7.0/SadConsole.Host.MonoGame.dll",
+        "lib/net7.0/SadConsole.Host.MonoGame.xml",
+        "nugeticon.png",
+        "readme.txt",
+        "sadconsole.host.monogame.10.0.0.nupkg.sha512",
+        "sadconsole.host.monogame.nuspec"
+      ]
+    },
+    "ShaiRandom/0.0.2": {
+      "sha512": "7U99an+j71KqedVNqrGApyzSvHcIAIUliFLF7rz+J3l3/ztCnbxmjc5wGIG+JpWSCvjGqccIusEbZWeP03+UJg==",
+      "type": "package",
+      "path": "shairandom/0.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net5.0/ShaiRandom.dll",
+        "lib/net5.0/ShaiRandom.xml",
+        "lib/net6.0/ShaiRandom.dll",
+        "lib/net6.0/ShaiRandom.xml",
+        "lib/netcoreapp3.1/ShaiRandom.dll",
+        "lib/netcoreapp3.1/ShaiRandom.xml",
+        "lib/netstandard2.1/ShaiRandom.dll",
+        "lib/netstandard2.1/ShaiRandom.xml",
+        "readme.txt",
+        "shairandom.0.0.2.nupkg.sha512",
+        "shairandom.nuspec"
+      ]
+    },
+    "TheSadRogue.Primitives/1.6.0-rc3": {
+      "sha512": "w+822nVlmmcKTAl8YFMA9THxz9mCRDWjs3f2jRrHPHSvpmTllt2TJAYDgmMCkSYQpg9PAaKTBBV/x7OH6fqhHQ==",
+      "type": "package",
+      "path": "thesadrogue.primitives/1.6.0-rc3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net5.0/TheSadRogue.Primitives.dll",
+        "lib/net5.0/TheSadRogue.Primitives.xml",
+        "lib/net6.0/TheSadRogue.Primitives.dll",
+        "lib/net6.0/TheSadRogue.Primitives.xml",
+        "lib/net7.0/TheSadRogue.Primitives.dll",
+        "lib/net7.0/TheSadRogue.Primitives.xml",
+        "lib/netcoreapp3.1/TheSadRogue.Primitives.dll",
+        "lib/netcoreapp3.1/TheSadRogue.Primitives.xml",
+        "lib/netstandard2.1/TheSadRogue.Primitives.dll",
+        "lib/netstandard2.1/TheSadRogue.Primitives.xml",
+        "thesadrogue.primitives.1.6.0-rc3.nupkg.sha512",
+        "thesadrogue.primitives.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net6.0": [
+      "GoRogue >= 3.0.0-beta09",
+      "MonoGame.Framework.DesktopGL >= 3.8.1.303",
+      "RandomAccessPerlinNoise >= 1.0.3-ci0001",
+      "SadConsole.Debug.MonoGame >= 10.5.0",
+      "SadConsole.GoRogueHelpers >= 1.0.1",
+      "SadConsole.Host.MonoGame >= 10.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\User\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+      "projectName": "CrablikeRemix",
+      "projectPath": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net6.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net6.0": {
+        "targetAlias": "net6.0",
+        "dependencies": {
+          "GoRogue": {
+            "target": "Package",
+            "version": "[3.0.0-beta09, )"
+          },
+          "MonoGame.Framework.DesktopGL": {
+            "target": "Package",
+            "version": "[3.8.1.303, )"
+          },
+          "RandomAccessPerlinNoise": {
+            "target": "Package",
+            "version": "[1.0.3-ci0001, )"
+          },
+          "SadConsole.Debug.MonoGame": {
+            "target": "Package",
+            "version": "[10.5.0, )"
+          },
+          "SadConsole.GoRogueHelpers": {
+            "target": "Package",
+            "version": "[1.0.1, )"
+          },
+          "SadConsole.Host.MonoGame": {
+            "target": "Package",
+            "version": "[10.0.0, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

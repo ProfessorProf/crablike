@@ -1,0 +1,44 @@
+[
+  {
+    "ID": "5e15fb8b-7a10-4d98-ae48-a7b86ef5356c",
+    "Summary": "Crab (LV5 guardian, last played on 11/12/2026)",
+    "Checksum": "4A85C3BEC30372DC37D3D518F43818BE5E7DBF19",
+    "SaveDate": "2026-11-12T22:02:06.8895119-06:00",
+    "Profile": "default"
+  },
+  {
+    "ID": "e4899e6e-a805-416b-982c-a894f44170a8",
+    "Summary": "Crab (LV1 guardian, last played on 11/6/2026)",
+    "Checksum": "360AF466852B4A9C3BC1AA54CB5B2CF86FB8FBB3",
+    "SaveDate": "2026-11-06T15:12:38.7953992-06:00",
+    "Profile": "default"
+  },
+  {
+    "ID": "d5fee6a8-71b4-4acc-bd1f-e755a76f2aef",
+    "Summary": "Crab (LV1 aquamancer, last played on 11/6/2026)",
+    "Checksum": "0C07692F87193ADD6828DD8579014F89DE2723E6",
+    "SaveDate": "2026-11-06T15:00:40.9523339-06:00",
+    "Profile": "default"
+  },
+  {
+    "ID": "36b9ae46-edce-4777-a215-4e1419b17a80",
+    "Summary": "Crab (LV16 lurker, last played on 10/30/2026)",
+    "Checksum": "FB6AF09E661070290C8F7A0BB1BE5E783E6B11B8",
+    "SaveDate": "2026-10-30T21:55:48.3816154-05:00",
+    "Profile": "default"
+  },
+  {
+    "ID": "db91254a-76ed-472c-bc84-37e8e8f577d9",
+    "Summary": "Crab (LV6 spearfisher, last played on 9/15/2026)",
+    "Checksum": "44E2FDA4780B6A10C015C3CB08646EA9F4748B25",
+    "SaveDate": "2026-09-15T20:20:34.1769336-05:00",
+    "Profile": "default"
+  },
+  {
+    "ID": "b1125cb7-31d1-406b-bc5f-ef330d3a5792",
+    "Summary": "Crab (LV7 guardian, last played on 9/9/2026)",
+    "Checksum": "4988F3DB111D838CBC719D17744B09853ABEFF16",
+    "SaveDate": "2026-09-09T11:09:16.1100101-05:00",
+    "Profile": "default"
+  }
+]

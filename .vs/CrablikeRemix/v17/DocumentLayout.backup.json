@@ -1,0 +1,1153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\monsterfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\monsterfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\achievements.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\achievements.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\dungeons.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\dungeons.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\items.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\items.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\rootscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\rootscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\worldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\worldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\shopscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\shopscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\messagequeue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\messagequeue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\perk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\perk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\elitefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\elitefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\spellscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\spellscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\abilities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\abilities.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\monsters.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\monsters.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\achievementfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\achievementfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\abilityfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\abilityfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\affixfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\affixfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\ability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\ability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\monstermemoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\monstermemoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\lookwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\lookwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\elites.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\elites.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\perkfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\perkfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\molts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\molts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\manual.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\manual.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\manualfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\manualfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\crablikeremix.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\crablikeremix.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\scoretracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\scoretracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\manual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\manual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\messagewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\messagewindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\messagehistoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\messagehistoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\affixes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\affixes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\perks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\perks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\floorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\floorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\dungeonfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\dungeonfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\moltfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\moltfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\inventoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\inventoryscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\gameoverscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\gameoverscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\infoscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\infoscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\itemdetailscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\itemdetailscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\molt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\molt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\trap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\trap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\affix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\affix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\perkscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\perkscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\monstermemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\monstermemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\crablikeremix.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\crablikeremix.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\thermalvent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\thermalvent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\datafiles\\quests.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\datafiles\\quests.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\hud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\hud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\factories\\runefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\factories\\runefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameobjects\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameobjects\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\displays\\configscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\displays\\configscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|c:\\users\\user\\source\\repos\\crablikeremix\\crablikeremix\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7C04808-4019-4853-AF68-9790EAAA1A2E}|CrablikeRemix\\CrablikeRemix.csproj|solutionrelative:crablikeremix\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Achievements.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Achievements.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Achievements.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Achievements.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Achievements.json",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAjwGsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-10T22:23:24.536Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Player.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Player.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Player.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Player.cs",
+              "ViewState": "AgIAAMQIAAAAAAAAAAAAwNcIAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:33:52.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShopScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ShopScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\ShopScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ShopScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\ShopScreen.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAkwG8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T00:26:38.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorldController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\WorldController.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\WorldController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\WorldController.cs",
+              "RelativeToolTip": "CrablikeRemix\\WorldController.cs",
+              "ViewState": "AgIAAC4CAAAAAAAAAAAEwDsCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:25:01.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Items.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Items.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Items.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Items.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Items.json",
+              "ViewState": "AgIAAP0XAAAAAAAAAAD4vxMYAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-02T04:10:50.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameSettings.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameSettings.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameSettings.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:11:25.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dungeons.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Dungeons.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Dungeons.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Dungeons.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Dungeons.json",
+              "ViewState": "AgIAANUCAAAAAAAAAAAiwOYCAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T01:39:31.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Entity.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Entity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Entity.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Entity.cs",
+              "ViewState": "AgIAAMQJAAAAAAAAAAAAwN8JAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:40:26.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MonsterFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\MonsterFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\MonsterFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\MonsterFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\MonsterFactory.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAywDUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T00:15:30.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\readme.txt",
+              "RelativeDocumentMoniker": "CrablikeRemix\\readme.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\readme.txt",
+              "RelativeToolTip": "CrablikeRemix\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-06T21:36:48.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Map.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Map.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Map.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Map.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Map.cs",
+              "ViewState": "AgIAALwGAAAAAAAAAADgv80GAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:50:00.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MainMenu.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MainMenu.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\MainMenu.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAA5wEYBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T05:31:27.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\GameObject.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\GameObject.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\GameObject.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\GameObject.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAvwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T22:42:43.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Door.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Door.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Door.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Door.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Door.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAkwLQAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T02:36:16.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RootScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\RootScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\RootScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\RootScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\RootScreen.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAAAmwEsBAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:29:19.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Utils.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Utils.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Utils.cs",
+              "RelativeToolTip": "CrablikeRemix\\Utils.cs",
+              "ViewState": "AgIAAEoCAAAAAAAAAAAgwFsCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T19:32:13.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EliteFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\EliteFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\EliteFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\EliteFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\EliteFactory.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwHgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T03:30:10.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Elites.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Elites.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Elites.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Elites.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Elites.json",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAwEoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-06T03:27:59.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MessageQueue.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageQueue.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\MessageQueue.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageQueue.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\MessageQueue.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:28:42.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Perk.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Perk.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Perk.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Perk.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Perk.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:02:38.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dungeon.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Dungeon.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Dungeon.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Dungeon.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Dungeon.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:28:01.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SpellScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\SpellScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\SpellScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\SpellScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\SpellScreen.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:40:47.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Abilities.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Abilities.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Abilities.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Abilities.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Abilities.json",
+              "ViewState": "AgIAACUCAAAAAAAAAAD4vzcCAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-05T18:59:23.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Monsters.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Monsters.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Monsters.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Monsters.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Monsters.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-29T00:15:03.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Profile.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Profile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Profile.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Profile.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAzwBsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:39:41.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AchievementFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AchievementFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\AchievementFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AchievementFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\AchievementFactory.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T23:42:22.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AbilityFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AbilityFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\AbilityFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AbilityFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\AbilityFactory.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv3EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T03:04:12.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Config.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Config.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Config.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Config.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Config.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-31T15:51:48.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Achievement.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Achievement.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Achievement.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Achievement.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Achievement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T22:22:51.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AffixFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AffixFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\AffixFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\AffixFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\AffixFactory.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAArwEgAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:20:30.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MonsterMemoryScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MonsterMemoryScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\MonsterMemoryScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MonsterMemoryScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\MonsterMemoryScreen.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAvwNMAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T01:47:27.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Ability.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Ability.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Ability.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Ability.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Ability.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T22:10:45.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ItemFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\ItemFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\ItemFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\ItemFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\ItemFactory.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAkwBUBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T03:14:08.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LookWindow.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\LookWindow.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\LookWindow.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\LookWindow.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\LookWindow.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T02:55:27.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Tile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Tile.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Tile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Tile.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Tile.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAADwv3oAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T00:26:47.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PerkFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\PerkFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\PerkFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\PerkFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\PerkFactory.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDkAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T19:21:22.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Molts.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Molts.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Molts.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Molts.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Molts.json",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAtwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-09T18:00:20.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MessageHistoryScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageHistoryScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\MessageHistoryScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageHistoryScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\MessageHistoryScreen.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-01T18:32:44.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ManualFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\ManualFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\ManualFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\ManualFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\ManualFactory.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAArwB0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T19:18:06.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Item.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Item.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Item.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Item.cs",
+              "ViewState": "AgIAAEsCAAAAAAAAAAAvwF4CAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:16:17.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Manual.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Manual.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Manual.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Manual.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Manual.json",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-18T02:03:30.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MessageWindow.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageWindow.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\MessageWindow.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\MessageWindow.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\MessageWindow.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAArwDAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:40:36.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CrablikeRemix",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+              "RelativeDocumentMoniker": "CrablikeRemix\\CrablikeRemix.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+              "RelativeToolTip": "CrablikeRemix\\CrablikeRemix.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-18T02:11:57.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ScoreTracker.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\ScoreTracker.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\ScoreTracker.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\ScoreTracker.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\ScoreTracker.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwD8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T23:15:49.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Perks.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Perks.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Perks.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Perks.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Perks.json",
+              "ViewState": "AgIAAOMBAAAAAAAAAAAAAPcBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T05:32:04.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Manual.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\Manual.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\Manual.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\Manual.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\Manual.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwHEAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T01:58:09.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Affixes.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Affixes.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Affixes.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Affixes.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Affixes.json",
+              "ViewState": "AgIAAHUCAAAAAAAAAAAAAHgCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T16:56:17.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FloorFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\FloorFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\FloorFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\FloorFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\FloorFactory.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAIA1wEIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T05:20:17.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DungeonFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\DungeonFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\DungeonFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\DungeonFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\DungeonFactory.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAArwGsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T01:26:32.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MoltFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\MoltFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\MoltFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\MoltFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\MoltFactory.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAEwC4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T18:02:37.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "GameOverScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\GameOverScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\GameOverScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\GameOverScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\GameOverScreen.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAUwLcAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T00:44:29.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "GameData.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\GameData.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\GameData.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\GameData.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\GameData.cs",
+              "ViewState": "AgIAAKECAAAAAAAAAAAmwHICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T01:47:46.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "InventoryScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\InventoryScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\InventoryScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\InventoryScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\InventoryScreen.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAcwH8BAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:29:05.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "InfoScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\InfoScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\InfoScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\InfoScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\InfoScreen.cs",
+              "ViewState": "AgIAAAABAAAAAAAAAAAswB4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:06:02.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ItemDetailScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ItemDetailScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\ItemDetailScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ItemDetailScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\ItemDetailScreen.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAmwFUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T23:48:11.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Molt.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Molt.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Molt.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Molt.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Molt.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIAwwBAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T18:06:21.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Program.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Program.cs",
+              "RelativeToolTip": "CrablikeRemix\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:00:26.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Trap.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Trap.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Trap.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Trap.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Trap.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAcwJsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T23:28:23.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Affix.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Affix.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Affix.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Affix.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Affix.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA2wC4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T23:17:50.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PerkScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\PerkScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\PerkScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\PerkScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\PerkScreen.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwEsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T20:47:46.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "MonsterMemory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\MonsterMemory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\MonsterMemory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\MonsterMemory.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\MonsterMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T03:53:48.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CrablikeRemix.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+              "RelativeDocumentMoniker": "CrablikeRemix\\CrablikeRemix.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\CrablikeRemix.csproj",
+              "RelativeToolTip": "CrablikeRemix\\CrablikeRemix.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-08T22:43:16.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ThermalVent.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\ThermalVent.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\ThermalVent.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\ThermalVent.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\ThermalVent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T17:00:28.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Quests.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Quests.json",
+              "RelativeDocumentMoniker": "CrablikeRemix\\DataFiles\\Quests.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\DataFiles\\Quests.json",
+              "RelativeToolTip": "CrablikeRemix\\DataFiles\\Quests.json",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAkwM0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-04T05:50:52.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "HUD.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\HUD.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\HUD.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\HUD.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\HUD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T01:48:04.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "RuneFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\RuneFactory.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Factories\\RuneFactory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Factories\\RuneFactory.cs",
+              "RelativeToolTip": "CrablikeRemix\\Factories\\RuneFactory.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwC0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T17:05:19.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Condition.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Condition.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameObjects\\Condition.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameObjects\\Condition.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameObjects\\Condition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T01:44:19.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ConfigScreen.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ConfigScreen.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\Displays\\ConfigScreen.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\Displays\\ConfigScreen.cs",
+              "RelativeToolTip": "CrablikeRemix\\Displays\\ConfigScreen.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAcwKcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T19:32:27.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "GameConfig.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameConfig.cs",
+              "RelativeDocumentMoniker": "CrablikeRemix\\GameConfig.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CrablikeRemix\\CrablikeRemix\\GameConfig.cs",
+              "RelativeToolTip": "CrablikeRemix\\GameConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T05:31:06.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

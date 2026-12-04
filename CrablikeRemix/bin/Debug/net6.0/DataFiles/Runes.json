@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Volcanic",
+    "description": "Resist heat, Max Health -10%"
+  },
+  {
+    "name": "Glacial",
+    "description": "Resist cold, Deflect -3"
+  },
+  {
+    "name": "Saltsilver",
+    "description": "Resist salt, Max Energy -10%"
+  },
+  {
+    "name": "Ascetic",
+    "description": "Hunger rate -25%, find 25% less gold"
+  },
+  {
+    "name": "Metabolic",
+    "description": "Recover Health 20% faster, hunger rate +25%"
+  },
+  {
+    "name": "Vigil",
+    "description": "+50% chance to evade traps, sight radius slightly reduced"
+  },
+  {
+    "name": "Hoarding",
+    "description": "+10% carrying capacity, -8% movement speed"
+  }
+]

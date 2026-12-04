@@ -1,0 +1,804 @@
+{
+  "ID": "e6b40317-2b56-4549-bdc1-0e625cd7aa3f",
+  "DungeonID": "coraltower",
+  "Floors": [
+    {
+      "ID": "tower1",
+      "TerrainRows": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaabaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaabaaaaaaaaaaaaaabbbbcbbbbaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaabaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaabaaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaabbbbbaaaaabaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaabbbbbbdbcbbbbbbbbbbaaaaabaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaabaabbbbbbbaaaaaaaaabaaaaaaaaaaaaaabbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaabaabaaaaabaaaaaaaaabaaaaaaaaaaaaaabbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbcaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaabaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbcaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbebbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "RememberedTerrainRows": [
+        "000000000000000000000000000000000000000000000111111110000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110001111111100000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110001111111100000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110001111111100000000000000000000000000",
+        "000000000000000000000000000000000000000000000111111110001111111100000001111111111100000000",
+        "000000000000000000000000000000000000000000000011100000001111111100000001111111111100000000",
+        "000000000000000000000000000000000000000000000011100000001110000000000001111111111100000000",
+        "000000000000000000000000000000000000111111100011100000001111111111111111111111111100000000",
+        "000000000000000000000011111111111000111111100011100000001111111111111111111111111100000000",
+        "000000000000000000000011111111111111111111100011100000001111111111111111111111111100000000",
+        "000000000000000000000011111111111111111111111111100000001110000000000001111111111000000000",
+        "000000000000000000000011111111111111111111111111100000001110000000000001111111111000000000",
+        "000000000000000000000011111111111000011111111111111111111111111111111111111111111000000000",
+        "000000000000000000000011111111111000011111111111111111111111111111111111111111111000000000",
+        "000000000000000000000011111111111110011111111111111111111111111111111111111111111000000000",
+        "000000000000000000000000111111111111111111111111111111111111111111111111111111111000000000",
+        "000000000000000000000000111111111111111111111111111111111111111111111111111111111000000000",
+        "000000000000000000000000111111111111111100000000000000000000000000000001111111111000000000",
+        "000000000000000000000000111111111110000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000111111111110000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000111111111110000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000111111111110000000000000000000000000000000000000000000000000000000"
+      ],
+      "Entities": [
+        {
+          "ID": "a1c7cdcb-780f-42a9-98e4-203dded63918",
+          "Name": "crab cultist",
+          "MapID": "tower1",
+          "Level": 4,
+          "Speed": 103.0,
+          "Health": 15.0,
+          "Experience": 21.941772,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 111.0,
+          "Gold": 0,
+          "State": "explore",
+          "X": 41,
+          "Y": 17,
+          "DestinationX": 27,
+          "DestinationY": 21,
+          "TargetID": null,
+          "Patience": 6
+        },
+        {
+          "ID": "16298121-566f-4e9b-9c39-68110582b768",
+          "Name": "crab cultist",
+          "MapID": "tower1",
+          "Level": 4,
+          "Speed": 104.0,
+          "Health": 15.0,
+          "Experience": 21.941772,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 248.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 58,
+          "Y": 16,
+          "DestinationX": 27,
+          "DestinationY": 16,
+          "TargetID": null,
+          "Patience": -7
+        }
+      ],
+      "Items": [
+        {
+          "ID": "573bd03a-d3dd-4fcb-a4db-f93dc770f1b4",
+          "Name": "battle axe",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 1,
+            "AccuracyBonus": -2
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 78,
+          "Y": 15,
+          "Affixes": []
+        },
+        {
+          "ID": "cc3ce158-8087-40e3-a2c0-17a813549917",
+          "Name": "kite shield",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 0,
+            "AccuracyBonus": 0,
+            "DeflectBonus": 5,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 73,
+          "Y": 17,
+          "Affixes": [
+            {
+              "ID": "resistBody",
+              "rank": 1,
+              "header": true,
+              "option": null
+            }
+          ]
+        },
+        {
+          "ID": "169f541f-e151-4727-b498-4afb92f5aaa7",
+          "Name": "hagfish corpse",
+          "MapID": null,
+          "Attributes": {
+            "Lifespan": 4783
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 56,
+          "Y": 18,
+          "Affixes": []
+        }
+      ],
+      "Traps": [
+        {
+          "ID": "d1018d0c-ff24-424e-90f6-0b82303b2a2b",
+          "X": 50,
+          "Y": 4,
+          "Type": "Net",
+          "MapID": "tower1",
+          "Level": 5,
+          "IsVisible": true,
+          "HintGiven": false
+        },
+        {
+          "ID": "ac604d66-79dd-4832-9ee5-88ce2d289794",
+          "X": 48,
+          "Y": 2,
+          "Type": "Ink",
+          "MapID": "tower1",
+          "Level": 5,
+          "IsVisible": false,
+          "HintGiven": false
+        }
+      ],
+      "Substances": [],
+      "Staircases": [
+        {
+          "X": 29,
+          "Y": 13,
+          "TargetDungeon": "overworld",
+          "TargetFloor": "ocean",
+          "Direction": "down",
+          "Description": null
+        },
+        {
+          "X": 31,
+          "Y": 22,
+          "TargetDungeon": "coraltower",
+          "TargetFloor": "tower2",
+          "Direction": "up",
+          "Description": null
+        }
+      ],
+      "Doors": [
+        {
+          "X": 57,
+          "Y": 8,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Iron",
+          "Trap": ""
+        }
+      ],
+      "Terrain": [
+        {
+          "Key": "a",
+          "Type": "Wall",
+          "Glyph": "#",
+          "Color": {
+            "R": 255,
+            "G": 127,
+            "B": 80
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "b",
+          "Type": "Floor",
+          "Glyph": ".",
+          "Color": {
+            "R": 128,
+            "G": 128,
+            "B": 128
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "c",
+          "Type": "Coral",
+          "Glyph": "&",
+          "Color": {
+            "R": 139,
+            "G": 0,
+            "B": 0
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "d",
+          "Type": "StairsDown",
+          "Glyph": ">",
+          "Color": {
+            "R": 211,
+            "G": 211,
+            "B": 211
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "e",
+          "Type": "StairsUp",
+          "Glyph": "<",
+          "Color": {
+            "R": 211,
+            "G": 211,
+            "B": 211
+          },
+          "BlockNPCs": false
+        }
+      ]
+    },
+    {
+      "ID": "tower2",
+      "TerrainRows": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaabbbbbbaaaaabaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaa",
+        "aaaaaabbbbbbaaaaabaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaa",
+        "aaaaaabbbbbbaaaaabaaaaaaaaaaaaaaaaaaaaaaaabbbbbbaabaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaa",
+        "aaaaaabbbbcbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaabaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaa",
+        "aaaaaabbbbbbaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaabaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaabaaaaaaaaaaaaaaaaaaaaabbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaabaaaaaaaaaaaaaaaaaaaaabbbbdbbbaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaabaaaaaaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaabaaaaaaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaabaaaaaaaabaaaaaaaaaaaaaaa",
+        "aaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaabaaaaaaaabaaaaaaaaaaaaaaa",
+        "aabbbbbbbbbbaaaaaaaaabaaaaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaabaaaaaabebbebaaaaaaaaaaaa",
+        "aabbbbbbbbbbaaaaaabbbbbbbaaaaaaaaaaaaaaabbeebbbaaaaaaaaaaaaaaaaaabaaaaaabebbbbaaaaaaaaaaaa",
+        "aabbbbbbbbbbaaaaaabbbbbbbaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaabbbbaaaabbbbbbaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbeaaaabbbbbbaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbaaaabbbbbbaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "RememberedTerrainRows": [
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111111111000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111111111000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111111111000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000001111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000011111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "Entities": [
+        {
+          "ID": "21810dbe-f14c-4603-bb43-029e969f7209",
+          "Name": "zombie crab",
+          "MapID": "tower2",
+          "Level": 7,
+          "Speed": 102.0,
+          "Health": 33.0,
+          "Experience": 75.97438,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": -71.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 54,
+          "Y": 13,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -4
+        },
+        {
+          "ID": "fb38b8b6-862c-40a6-b6fa-4e66378f09de",
+          "Name": "hagfish",
+          "MapID": "tower2",
+          "Level": 6,
+          "Speed": 99.0,
+          "Health": 30.0,
+          "Experience": 75.97438,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 737.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 66,
+          "Y": 21,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -9
+        },
+        {
+          "ID": "bae019d3-0864-4e77-9497-9107ae9be11a",
+          "Name": "shambling seaweed",
+          "MapID": "tower2",
+          "Level": 7,
+          "Speed": 102.0,
+          "Health": 37.0,
+          "Experience": 131.05582,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 115.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 20,
+          "Y": 19,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -9
+        },
+        {
+          "ID": "24e9a8d4-1692-4f00-be5f-fbe5c7e63992",
+          "Name": "runic barnacle",
+          "MapID": "tower2",
+          "Level": 6,
+          "Speed": 104.0,
+          "Health": 21.0,
+          "Experience": 83.57182,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 1465.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 43,
+          "Y": 15,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -5
+        },
+        {
+          "ID": "7bf2985a-999d-4bcf-9768-800ad2ff5162",
+          "Name": "shambling seaweed",
+          "MapID": "tower2",
+          "Level": 8,
+          "Speed": 103.0,
+          "Health": 40.0,
+          "Experience": 117.95023,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 146.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 21,
+          "Y": 21,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -9
+        },
+        {
+          "ID": "e48bae58-f2f5-42f5-b271-a1fb127a3e33",
+          "Name": "tusk shell",
+          "MapID": "tower2",
+          "Level": 9,
+          "Speed": 100.0,
+          "Health": 8.0,
+          "Experience": 7.4322777,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 1277.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 17,
+          "Y": 8,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -5
+        }
+      ],
+      "Items": [
+        {
+          "ID": "b4efa009-ee21-4731-b400-f3eea22a1934",
+          "Name": "coralium focus",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 1,
+            "AccuracyBonus": 0,
+            "DeflectBonus": 0,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 10,
+          "Y": 14,
+          "Affixes": [
+            {
+              "ID": "feedback",
+              "rank": 2,
+              "header": true,
+              "option": null
+            },
+            {
+              "ID": "buffStar",
+              "rank": 1,
+              "header": false,
+              "option": "Surge"
+            }
+          ]
+        },
+        {
+          "ID": "1116663b-10c2-445a-aa76-d5d46640523c",
+          "Name": "charm of healing",
+          "MapID": null,
+          "Attributes": {
+            "Mana": 13
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 65,
+          "Y": 21,
+          "Affixes": []
+        },
+        {
+          "ID": "06c72613-2175-4fa5-9099-942e8a032953",
+          "Name": "kite shield",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 0,
+            "AccuracyBonus": 0,
+            "DeflectBonus": 5,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 71,
+          "Y": 5,
+          "Affixes": []
+        },
+        {
+          "ID": "68504511-c647-456a-8797-99db04f6e20d",
+          "Name": "leather mask",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 1,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 73,
+          "Y": 6,
+          "Affixes": []
+        },
+        {
+          "ID": "5e39a4b4-1864-4623-9059-90dc958512eb",
+          "Name": "stone dagger",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": -1,
+            "AccuracyBonus": -1
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 72,
+          "Y": 7,
+          "Affixes": []
+        },
+        {
+          "ID": "86ce6f61-6c48-441f-82ad-0a3e28bf9c5a",
+          "Name": "runeshell of summoning",
+          "MapID": null,
+          "Attributes": {},
+          "Quantity": 2,
+          "Cursed": false,
+          "Identified": false,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 45,
+          "Y": 20,
+          "Affixes": []
+        }
+      ],
+      "Traps": [
+        {
+          "ID": "7c61d520-c8eb-46b8-932f-76306d04443f",
+          "X": 73,
+          "Y": 5,
+          "Type": "Flash",
+          "MapID": "tower2",
+          "Level": 6,
+          "IsVisible": false,
+          "HintGiven": false
+        },
+        {
+          "ID": "3b843596-c5b1-4020-9b08-9930462e913f",
+          "X": 70,
+          "Y": 6,
+          "Type": "PoisonDart",
+          "MapID": "tower2",
+          "Level": 6,
+          "IsVisible": false,
+          "HintGiven": false
+        }
+      ],
+      "Substances": [],
+      "Staircases": [
+        {
+          "X": 10,
+          "Y": 8,
+          "TargetDungeon": "coraltower",
+          "TargetFloor": "tower1",
+          "Direction": "down",
+          "Description": null
+        },
+        {
+          "X": 76,
+          "Y": 12,
+          "TargetDungeon": "coraltower",
+          "TargetFloor": "tower3",
+          "Direction": "up",
+          "Description": null
+        }
+      ],
+      "Doors": [
+        {
+          "X": 17,
+          "Y": 5,
+          "IsClosed": true,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Stone",
+          "Trap": ""
+        },
+        {
+          "X": 48,
+          "Y": 6,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Silver",
+          "Trap": ""
+        },
+        {
+          "X": 69,
+          "Y": 6,
+          "IsClosed": true,
+          "IsLocked": true,
+          "IsHidden": false,
+          "LockType": "Round",
+          "Trap": "e61de294-1af5-43e3-890c-a22c83d73e06"
+        },
+        {
+          "X": 41,
+          "Y": 8,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Coralium",
+          "Trap": ""
+        },
+        {
+          "X": 43,
+          "Y": 9,
+          "IsClosed": true,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Coralium",
+          "Trap": ""
+        },
+        {
+          "X": 10,
+          "Y": 10,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Old",
+          "Trap": "29d39e80-d2c3-4e9e-8ac1-d132f8442e90"
+        },
+        {
+          "X": 71,
+          "Y": 13,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Old",
+          "Trap": ""
+        },
+        {
+          "X": 74,
+          "Y": 14,
+          "IsClosed": true,
+          "IsLocked": true,
+          "IsHidden": false,
+          "LockType": "Old",
+          "Trap": ""
+        },
+        {
+          "X": 43,
+          "Y": 16,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Square",
+          "Trap": ""
+        },
+        {
+          "X": 10,
+          "Y": 17,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Calcite",
+          "Trap": ""
+        },
+        {
+          "X": 74,
+          "Y": 17,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Old",
+          "Trap": "470353c6-cebf-418b-abb2-d39c684545de"
+        },
+        {
+          "X": 21,
+          "Y": 18,
+          "IsClosed": false,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Iron",
+          "Trap": ""
+        },
+        {
+          "X": 65,
+          "Y": 19,
+          "IsClosed": true,
+          "IsLocked": false,
+          "IsHidden": false,
+          "LockType": "Round",
+          "Trap": ""
+        }
+      ],
+      "Terrain": [
+        {
+          "Key": "a",
+          "Type": "Wall",
+          "Glyph": "#",
+          "Color": {
+            "R": 255,
+            "G": 127,
+            "B": 80
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "b",
+          "Type": "Floor",
+          "Glyph": ".",
+          "Color": {
+            "R": 128,
+            "G": 128,
+            "B": 128
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "c",
+          "Type": "StairsDown",
+          "Glyph": ">",
+          "Color": {
+            "R": 211,
+            "G": 211,
+            "B": 211
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "d",
+          "Type": "StairsUp",
+          "Glyph": "<",
+          "Color": {
+            "R": 211,
+            "G": 211,
+            "B": 211
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "e",
+          "Type": "Coral",
+          "Glyph": "&",
+          "Color": {
+            "R": 139,
+            "G": 0,
+            "B": 0
+          },
+          "BlockNPCs": false
+        }
+      ]
+    }
+  ]
+}

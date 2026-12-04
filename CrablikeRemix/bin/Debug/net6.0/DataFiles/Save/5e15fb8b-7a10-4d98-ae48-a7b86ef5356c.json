@@ -1,0 +1,405 @@
+{
+  "DungeonIDs": {
+    "overworld": "deab6793-358c-4e3a-a33b-9aa4f78b278d",
+    "crabtown": "5b4ccc9a-a1c6-4651-910b-bcd703361f0c",
+    "forest": "980b345b-27d5-4611-82bf-7b577776f304"
+  },
+  "Quests": [
+    {
+      "ID": "elder",
+      "Progress": 0
+    },
+    {
+      "ID": "remora",
+      "Progress": 0
+    },
+    {
+      "ID": "voidpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "pelagicpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "caloricpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "meg",
+      "Progress": 0
+    },
+    {
+      "ID": "emperor",
+      "Progress": 0
+    }
+  ],
+  "Player": {
+    "IdentifiedItems": [
+      "runeshell of return",
+      "travel ration",
+      "runeshell of riches",
+      "potion of poison",
+      "potion of healing",
+      "runeshell of satiation",
+      "runeshell of peace",
+      "potion of blindness"
+    ],
+    "PlayerClass": "guardian",
+    "Perks": [
+      {
+        "ID": "intelligent",
+        "Level": 1
+      },
+      {
+        "ID": "bristling",
+        "Level": 2
+      },
+      {
+        "ID": "dancer",
+        "Level": 1
+      },
+      {
+        "ID": "poisonStrike",
+        "Level": 1
+      }
+    ],
+    "Traits": [],
+    "Equipment": [
+      {
+        "Slot": "rightClaw",
+        "Item": {
+          "ID": "6b3cbd02-24d5-4e80-a79c-b592e4122413",
+          "Name": "sword of debug",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 50,
+            "AccuracyBonus": 30,
+            "DeflectBonus": 100,
+            "GuardBonus": 100
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 1,
+          "Y": 10,
+          "Affixes": [
+            {
+              "ID": "lowHunger",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "radiant",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "resistPressure",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "resistDeath",
+              "rank": 5,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "leftClaw",
+        "Item": {
+          "ID": "0d0f9e7a-a95e-4c95-bfda-c00d4019a387",
+          "Name": "buckler",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 0,
+            "AccuracyBonus": 0,
+            "DeflectBonus": 3,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 13,
+          "Y": 15,
+          "Affixes": [
+            {
+              "ID": "resistBody",
+              "rank": 1,
+              "header": true,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "shell",
+        "Item": {
+          "ID": "a4d3b269-e8e2-45f8-adf3-569fa8575105",
+          "Name": "tunic",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 1,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": -2147483648,
+          "Y": -2147483648,
+          "Affixes": []
+        }
+      },
+      {
+        "Slot": "face",
+        "Item": {
+          "ID": "765b80e9-21a8-4aa0-9648-79fd4f3b3d1f",
+          "Name": "ornate mask",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 1,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 34,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "lifeUp",
+              "rank": 1,
+              "header": true,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "pearl",
+        "Item": {
+          "ID": "cd176b42-a219-4c8d-a496-a33e0cc48ee3",
+          "Name": "lightpearl",
+          "MapID": null,
+          "Attributes": {
+            "Mana": 1136
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 66,
+          "Y": 8,
+          "Affixes": []
+        }
+      }
+    ],
+    "Attributes": {
+      "strengthWeight": 2.0,
+      "toughnessWeight": 3.0,
+      "dexterityWeight": 2.0,
+      "willpowerWeight": 1.0,
+      "vitalityWeight": 3.0,
+      "intelligenceWeight": 1.0,
+      "perceptionWeight": 2.0,
+      "strength": 8.0,
+      "toughness": 9.0,
+      "maxHealth": 74.0,
+      "health": 66.15199,
+      "dexterity": 8.0,
+      "willpower": 6.0,
+      "maxEnergy": 27.0,
+      "energy": 27.0,
+      "vitality": 12.0,
+      "intelligence": 8.0,
+      "perception": 7.0,
+      "level": 5.0,
+      "experience": 13.033905,
+      "molt": 0.0,
+      "satiation": 1586.9913,
+      "coralCounter": 0.0,
+      "speed": 97.0
+    },
+    "Rune": "",
+    "Kills": {
+      "clownfish": 1,
+      "seahorse": 2,
+      "sea anemone": 1,
+      "herring": 6,
+      "tusk shell": 1,
+      "ghost shrimpling": 1,
+      "common squid": 2,
+      "cod": 2,
+      "zombie crab": 1,
+      "sea worm": 6,
+      "needlefish": 4,
+      "shrimpling raider": 6,
+      "lobster scout": 1,
+      "shrimpling spearfisher": 1,
+      "Abyssal Priest": 1
+    },
+    "ScoreTracker": {
+      "EndingState": "none",
+      "ScoreState": "normal",
+      "ScoreSnapshot": -1,
+      "ScoredFloors": [
+        "forest2",
+        "forest3",
+        "forest4",
+        "forest5",
+        "forest6"
+      ],
+      "Bounties": [
+        "Abyssal Priest"
+      ]
+    },
+    "ID": "5e15fb8b-7a10-4d98-ae48-a7b86ef5356c",
+    "Name": "Crab",
+    "MapID": null,
+    "Level": 5,
+    "Speed": 0.0,
+    "Health": 66.15199,
+    "Experience": 13.033905,
+    "Conditions": [],
+    "Inventory": [
+      {
+        "ID": "65866db2-35ab-4b59-a46b-b22caf69ebfc",
+        "Name": "travel ration",
+        "MapID": null,
+        "Attributes": {
+          "Lifespan": 3890
+        },
+        "Quantity": 8,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": -2147483648,
+        "Y": -2147483648,
+        "Affixes": []
+      },
+      {
+        "ID": "e170af81-2d1c-4796-ba44-2a4528a08c45",
+        "Name": "runeshell of return",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": -2147483648,
+        "Y": -2147483648,
+        "Affixes": []
+      },
+      {
+        "ID": "faeb0688-fa8b-49a9-a0b0-49307ee0666a",
+        "Name": "mass of algae",
+        "MapID": null,
+        "Attributes": {
+          "Lifespan": 4861
+        },
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 77,
+        "Y": 13,
+        "Affixes": []
+      },
+      {
+        "ID": "a40b4e04-9dcc-40f2-b448-500e255828e9",
+        "Name": "void pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 1,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "3109f3be-1e47-4e8a-9bb0-dcde3c091c1e",
+        "Name": "pelagic pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 1,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "a67d5d14-feb0-4115-9922-39b3926fff28",
+        "Name": "caloric pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 1,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "863a51ab-9da4-46b4-a3ea-d084edfe9000",
+        "Name": "small bauble",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 16,
+        "Y": 11,
+        "Affixes": []
+      }
+    ],
+    "Abilities": [
+      "Stand Ground"
+    ],
+    "Shop": null,
+    "Work": -12.0,
+    "Gold": 212,
+    "State": "idle",
+    "X": 42,
+    "Y": 7,
+    "DestinationX": null,
+    "DestinationY": null,
+    "TargetID": null,
+    "Patience": 0
+  },
+  "CurrentMapId": "forest6",
+  "CurrentDungeonId": "forest",
+  "GeneratedArtifacts": [],
+  "GeneratedUniques": [],
+  "Ticks": 15256,
+  "Depth": 0,
+  "Profile": "",
+  "Checksum": ""
+}

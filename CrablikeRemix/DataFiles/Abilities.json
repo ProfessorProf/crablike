@@ -1,0 +1,691 @@
+[
+  {
+    "name": "Stand Ground",
+    "type": "none",
+    "energyCost": 10,
+    "description": "Increase accuracy, deflect, and guard until you move",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Fury",
+    "type": "none",
+    "energyCost": 10,
+    "description": "Increases damage, heal on kill, slow down afterwards",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Retrieve",
+    "type": "ranged",
+    "energyCost": 10,
+    "description": "Recall nearest spear, attacking enemies in its path",
+    "target": "none",
+    "isPlayer": true
+  },
+  {
+    "name": "Lurk",
+    "type": "none",
+    "energyCost": 10,
+    "description": "Become invisible until next attack",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Whirlwind",
+    "type": "melee",
+    "energyCost": 8,
+    "description": "Strike all adjacent enemies and push them away",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Power Rush",
+    "type": "melee",
+    "energyCost": 7,
+    "description": "Charge 4 spaces, extend Fury on hit",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Ricochet",
+    "type": "ranged",
+    "energyCost": 10,
+    "description": "Thrown spear bounces to 2 random targets",
+    "target": "ranged",
+    "isPlayer": true
+  },
+  {
+    "name": "Shadowstep",
+    "type": "none",
+    "energyCost": 4,
+    "description": "Warp a short distance",
+    "target": "direction",
+    "isPlayer": true
+  },
+  {
+    "name": "Cold Ray",
+    "type": "magic",
+    "energyCost": 7,
+    "difficulty": 3,
+    "description": "Deal cold damage in a line",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Heat Ray",
+    "type": "magic",
+    "energyCost": 7,
+    "difficulty": 3,
+    "description": "Deal heat damage in a line",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Salt Ray",
+    "type": "magic",
+    "energyCost": 7,
+    "description": "Deal salt damage in a line",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Lightning Bolt",
+    "type": "magic",
+    "energyCost": 7,
+    "difficulty": 3,
+    "description": "Deal electric damage in a line",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Ice Burst",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 5,
+    "description": "Deal cold damage around you",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Frost Nova",
+    "difficulty": 999,
+    "type": "magic",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Heat Burst",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 5,
+    "description": "Deal heat damage around you",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Saline Burst",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 5,
+    "description": "Deal salt damage around you",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Ball Lightning",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 5,
+    "description": "Deal electric damage around you",
+    "target": "none",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Teleport",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 6,
+    "description": "Warp to a random space",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Blink",
+    "type": "magic",
+    "energyCost": 3,
+    "difficulty": 1,
+    "description": "Warp to a nearby space",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Knit Shell",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 6,
+    "description": "Rapidly recover health but your shell softens",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Terror",
+    "type": "magic",
+    "energyCost": 9,
+    "difficulty": 4,
+    "description": "Cause adjacent enemies to panic",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Resist Elements",
+    "type": "magic",
+    "energyCost": 6,
+    "difficulty": 4,
+    "description": "Resist heat and cold for a while",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "throw",
+    "type": "ranged",
+    "isMelee": false,
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "playerBash",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "wrath",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "rangedAttack",
+    "type": "ranged",
+    "isMelee": false,
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "sting",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "hook",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "bash",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "piercingAttack",
+    "type": "melee",
+    "isMelee": true,
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainStrength",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainToughness",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainDexterity",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainWillpower",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainIntelligence",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainVitality",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainPerception",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainStats",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "bloodAttack",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "poisonAttack",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "blink",
+    "type": "magic",
+    "isFriendly": true,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "shock",
+    "type": "magic",
+    "isMelee": false,
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "heatBolt",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "coldBolt",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "saltBolt",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "confuse",
+    "type": "magic",
+    "isMelee": false,
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "paralyze",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "heal",
+    "type": "magic",
+    "isFriendly": true,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "clean",
+    "type": "melee",
+    "isFriendly": true,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "drainLife",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "magneticBlast",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "summonShrimplings",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "summonLobsters",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "summonUndead",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "summonQthonians",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "summonAcarcineans",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "shrimplingSong",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "heatBreath",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "coldBreath",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "saltBreath",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "Salt Breath",
+    "type": "magic",
+    "energyCost": 5,
+    "difficulty": 999,
+    "description": "Breathes a ray of salt, lowers satiation",
+    "target": "ranged",
+    "isFriendly": false,
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "shockBreath",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "polyBreath",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "polyStatus",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "pursue",
+    "type": "magic",
+    "isFriendly": true,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "grab",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "pistol",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "deathAttack",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "blinkRandom",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "chaosCloud",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "blinkPlayer",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "deathRay",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "slimeRay",
+    "type": "magic",
+    "isFriendly": false,
+    "showDamage": false,
+    "isPlayer": false
+  },
+  {
+    "name": "cleave",
+    "type": "melee",
+    "isFriendly": false,
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Float",
+    "type": "magic",
+    "energyCost": 3,
+    "difficulty": 2,
+    "description": "Ignore dungeon hazards",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Light",
+    "type": "magic",
+    "energyCost": 5,
+    "difficulty": 1,
+    "description": "Emit light",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Telekinesis",
+    "type": "magic",
+    "energyCost": 3,
+    "difficulty": 4,
+    "description": "Attract objects",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Destroy Doors",
+    "type": "magic",
+    "energyCost": 10,
+    "difficulty": 6,
+    "description": "Destroy nearby doors",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Resist Pressure",
+    "type": "magic",
+    "energyCost": 15,
+    "difficulty": 7,
+    "description": "Endure high water pressure",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Banish",
+    "type": "magic",
+    "energyCost": 15,
+    "difficulty": 7,
+    "description": "Teleport target away",
+    "target": "ranged",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Glacial Prison",
+    "type": "magic",
+    "energyCost": 16,
+    "difficulty": 8,
+    "description": "Heavy cold damage, slows target",
+    "target": "ranged",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Steam Blast",
+    "type": "magic",
+    "energyCost": 16,
+    "difficulty": 8,
+    "description": "Heavy heat damage, creates steam",
+    "target": "ranged",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Thunder Spear",
+    "type": "magic",
+    "energyCost": 12,
+    "difficulty": 8,
+    "description": "Next spear throw explodes with lightning",
+    "target": "none",
+    "showDamage": false,
+    "isPlayer": true
+  },
+  {
+    "name": "Saline Shock",
+    "type": "magic",
+    "energyCost": 16,
+    "difficulty": 8,
+    "description": "Aimed salt burst that stuns",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  },
+  {
+    "name": "Abyssal Rift",
+    "type": "magic",
+    "energyCost": 25,
+    "difficulty": 10,
+    "description": "Massive devastation",
+    "target": "direction",
+    "showDamage": true,
+    "isPlayer": true
+  }
+]

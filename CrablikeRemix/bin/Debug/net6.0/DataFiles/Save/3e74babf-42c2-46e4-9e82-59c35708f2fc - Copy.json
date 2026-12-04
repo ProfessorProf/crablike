@@ -1,0 +1,1135 @@
+{
+  "DungeonIDs": {
+    "overworld": "8345d7fc-467c-4029-bf6d-6afd995c3e9d",
+    "forest": "74e6840f-7292-46d6-b882-89ee3a443434",
+    "coraltower": "7bbffe2b-2690-42b8-9074-8cb11cfb5210",
+    "thermalvents": "fff28295-2e77-406a-bc4e-37b1f8fae3d6",
+    "acarcinea": "bd459c57-ea0a-4ccc-a770-79b941b4d0f1",
+    "abyss": "6eab4b79-a3f7-4162-a351-27d77232efdd"
+  },
+  "Quests": [
+    {
+      "ID": "elder",
+      "Progress": 0
+    },
+    {
+      "ID": "remora",
+      "Progress": 0
+    },
+    {
+      "ID": "voidpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "pelagicpearl",
+      "Progress": 1
+    },
+    {
+      "ID": "caloricpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "meg",
+      "Progress": 1
+    },
+    {
+      "ID": "emperor",
+      "Progress": 1
+    }
+  ],
+  "Player": {
+    "IdentifiedItems": [
+      "runeshell of return",
+      "runeshell of enchanting",
+      "charm of teleportation",
+      "runeshell of hunger",
+      "band of regeneration",
+      "band of toughness",
+      "runeshell of trap detection",
+      "runeshell of confusion",
+      "runeshell of satiation",
+      "potion of energy",
+      "runeshell of drying",
+      "band of energy",
+      "charm of the octopus",
+      "charm of charm creation",
+      "charm of healing",
+      "potion of awareness",
+      "potion of blindness",
+      "potion of poison",
+      "potion of swiftness",
+      "runeshell of cursing",
+      "runeshell of identify",
+      "runeshell of item detection",
+      "runeshell of riches",
+      "potion of courage",
+      "potion of regret",
+      "potion of iron",
+      "runeshell of peace",
+      "potion of vitality",
+      "band of survival",
+      "band of adaptation",
+      "black legband",
+      "runeshell of uncursing",
+      "band of shock resistance",
+      "potion of healing",
+      "runeshell of blink",
+      "band of intelligence",
+      "runepearl of Cold Ray",
+      "jeweled legband",
+      "runeshell of light"
+    ],
+    "PlayerClass": "berserker",
+    "Perks": [
+      {
+        "ID": "healthy",
+        "Level": 1
+      },
+      {
+        "ID": "longLegs",
+        "Level": 2
+      },
+      {
+        "ID": "stalker",
+        "Level": 1
+      },
+      {
+        "ID": "strongConstitution",
+        "Level": 1
+      },
+      {
+        "ID": "carefulHunter",
+        "Level": 1
+      },
+      {
+        "ID": "strong",
+        "Level": 1
+      },
+      {
+        "ID": "adrenaline",
+        "Level": 2
+      },
+      {
+        "ID": "tactical",
+        "Level": 1
+      },
+      {
+        "ID": "voraciousEater",
+        "Level": 1
+      },
+      {
+        "ID": "predator",
+        "Level": 1
+      },
+      {
+        "ID": "voraciousIntellect",
+        "Level": 1
+      },
+      {
+        "ID": "trapSense",
+        "Level": 2
+      },
+      {
+        "ID": "dancer",
+        "Level": 1
+      },
+      {
+        "ID": "spiritEssence",
+        "Level": 1
+      },
+      {
+        "ID": "beastOfBurden",
+        "Level": 1
+      },
+      {
+        "ID": "dextrous",
+        "Level": 1
+      },
+      {
+        "ID": "powerfulHeart",
+        "Level": 2
+      },
+      {
+        "ID": "limitBreak",
+        "Level": 1
+      },
+      {
+        "ID": "lightningSpeed",
+        "Level": 1
+      },
+      {
+        "ID": "poisonStrike",
+        "Level": 1
+      },
+      {
+        "ID": "slowingStrike",
+        "Level": 1
+      },
+      {
+        "ID": "vitalEssence",
+        "Level": 1
+      },
+      {
+        "ID": "sturdyShell",
+        "Level": 1
+      }
+    ],
+    "Traits": [
+      "lunge",
+      "cleave",
+      "fastFury"
+    ],
+    "Equipment": [
+      {
+        "Slot": "rightClaw",
+        "Item": {
+          "ID": "5103aedd-1103-485d-9a5a-67e2570dd0c5",
+          "Name": "sword of debug",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 50,
+            "AccuracyBonus": 30,
+            "DeflectBonus": 100,
+            "GuardBonus": 100
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "lowHunger",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "radiant",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "resistPressure",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "resistDeath",
+              "rank": 5,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "shell",
+        "Item": {
+          "ID": "b7ae5f26-72e1-41fc-835c-adb1cd9577c9",
+          "Name": "pelagic dragonfeather cloak",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 2,
+            "GuardBonus": 2
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "elementalResist",
+              "rank": 1,
+              "header": false,
+              "option": "cold"
+            },
+            {
+              "ID": "resistPressure",
+              "rank": 1,
+              "header": true,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "face",
+        "Item": {
+          "ID": "a52f3fa6-caf8-4595-8b83-3fa69997333b",
+          "Name": "ancient mask",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 1,
+            "GuardBonus": 0
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "resistPressure",
+              "rank": 3,
+              "header": true,
+              "option": null
+            },
+            {
+              "ID": "regeneration",
+              "rank": 3,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "quiver1",
+        "Item": {
+          "ID": "22708967-b3e7-4d4c-87a3-152b876e5010",
+          "Name": "singing javelin",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": -1,
+            "AccuracyBonus": 3,
+            "RangedDamage": 1,
+            "RangedAccuracy": 5
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "returning",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "killer",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "elementalDamage",
+              "rank": 5,
+              "header": false,
+              "option": "heat"
+            },
+            {
+              "ID": "meteorite",
+              "rank": 5,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "leftClaw",
+        "Item": {
+          "ID": "b14b8221-8746-4db8-8ccc-c42741e4d3e8",
+          "Name": "aragonite kite shield",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 0,
+            "AccuracyBonus": 2,
+            "DeflectBonus": 8,
+            "GuardBonus": 1
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "resistMind",
+              "rank": 2,
+              "header": true,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "jewelry1",
+        "Item": {
+          "ID": "96161f5b-9b47-4d4e-9cca-e692a6235c04",
+          "Name": "black legband",
+          "MapID": null,
+          "Attributes": {},
+          "Quantity": 1,
+          "Cursed": true,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": [
+            {
+              "ID": "resistDeath",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "statUp",
+              "rank": 5,
+              "header": false,
+              "option": "willpower"
+            },
+            {
+              "ID": "buffVeil",
+              "rank": 5,
+              "header": false,
+              "option": "Might"
+            },
+            {
+              "ID": "hateful",
+              "rank": 5,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "jewelry2",
+        "Item": {
+          "ID": "185ba8d0-0c5b-448f-bdc1-8aff6e65c779",
+          "Name": "jeweled legband",
+          "MapID": null,
+          "Attributes": {},
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 77,
+          "Y": 3,
+          "Affixes": [
+            {
+              "ID": "lucky",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "regeneration",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "adaptation",
+              "rank": 5,
+              "header": false,
+              "option": null
+            },
+            {
+              "ID": "blindFaith",
+              "rank": 5,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "pearl",
+        "Item": {
+          "ID": "dc499377-8dee-47f4-a04c-5582f0e16c41",
+          "Name": "lightpearl",
+          "MapID": null,
+          "Attributes": {
+            "Mana": 1264
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 51,
+          "Y": 9,
+          "Affixes": []
+        }
+      }
+    ],
+    "Attributes": {
+      "level": 27.0,
+      "maxHealth": 239.0,
+      "health": 239.0,
+      "maxEnergy": 51.0,
+      "energy": 51.0,
+      "baseSpeed": 0.0,
+      "experience": 765830.3,
+      "strengthWeight": 3.0,
+      "toughnessWeight": 2.0,
+      "dexterityWeight": 3.0,
+      "willpowerWeight": 2.0,
+      "vitalityWeight": 2.0,
+      "intelligenceWeight": 1.0,
+      "perceptionWeight": 1.0,
+      "strength": 27.0,
+      "toughness": 14.0,
+      "dexterity": 25.0,
+      "willpower": 15.0,
+      "vitality": 17.0,
+      "intelligence": 12.0,
+      "perception": 8.0,
+      "molt": 4.0,
+      "satiation": 947.0127,
+      "coralCounter": 0.0,
+      "speed": 111.0,
+      "chainCrits": 0.0,
+      "usedAbility": 1.0,
+      "furyTurns": 0.0
+    },
+    "Rune": "",
+    "Kills": {
+      "sea worm": 25,
+      "cod": 11,
+      "whirligig beetle": 2,
+      "zombie shrimpling": 1,
+      "common squid": 6,
+      "zombie fish": 2,
+      "tuna": 1,
+      "whelk": 2,
+      "zombie crab": 4,
+      "herring": 7,
+      "sea turtle": 4,
+      "sea anemone": 2,
+      "flounder": 1,
+      "shrimpling spearfisher": 1,
+      "horseshoe crab": 4,
+      "lobster scout": 6,
+      "Abyssal Priest": 1,
+      "crab cultist": 19,
+      "shrimpling": 5,
+      "octopus": 5,
+      "hunter starfish": 5,
+      "ghost shrimpling": 2,
+      "dire plankton": 24,
+      "shambling seaweed": 1,
+      "lamprey": 4,
+      "zombie lobster": 7,
+      "matamalu": 5,
+      "coral golem": 8,
+      "hagfish": 5,
+      "algae golem": 2,
+      "ghost lobster": 2,
+      "giant barnacle": 5,
+      "nautilus": 3,
+      "calcite golem": 3,
+      "shrimpling husk": 6,
+      "geoduck": 5,
+      "crab merchant": 1,
+      "crab ghost": 2,
+      "skeletal eel": 8,
+      "boiling blobfish": 1,
+      "risen molt": 4,
+      "coral mind": 2,
+      "triton snail": 3,
+      "shrimpling raider": 8,
+      "shrimpling siren": 1,
+      "constellationfish": 4,
+      "Forsaken Automaton": 1,
+      "salt elemental": 2,
+      "giant clam": 1,
+      "pufferfish": 5,
+      "tusk shell": 1,
+      "box jellyfish": 1,
+      "ghost eel": 1,
+      "electric eel": 3,
+      "runic barnacle": 3,
+      "sea ant": 10,
+      "sacoglossa": 20,
+      "crown-of-thorns": 4,
+      "lobster": 4,
+      "enslaved giant turtle": 1,
+      "bristlemouth": 4,
+      "vampire crab": 1,
+      "lobster knight": 8,
+      "umibozu": 1,
+      "devil ray": 2,
+      "thermal dragon": 4,
+      "lobster shaman": 2,
+      "nudibranch": 4,
+      "volcanic snail": 2,
+      "barracuda spearfisher": 2,
+      "Elder Thermal Wyrm": 1,
+      "pelagic dragon": 1,
+      "thresher shark": 4,
+      "allonautilus": 3,
+      "stingray": 1,
+      "Elder Pelagic Wyrm": 1,
+      "volcanic golem": 2,
+      "wobbegong shark": 1,
+      "blobfish": 3,
+      "archerfish": 1,
+      "Acarcinean magus": 4,
+      "crab ronin": 1,
+      "Acarcinean soldier": 19,
+      "mantis shrimpling": 1,
+      "seal": 2,
+      "sea lion": 1,
+      "barracuda": 1,
+      "coral walker": 1,
+      "blowfish": 2,
+      "ghost shark": 3,
+      "lobster lord": 2,
+      "tanystropheus": 5,
+      "great white shark": 2,
+      "electric ray": 2,
+      "icy blobfish": 1,
+      "lionfish": 1,
+      "crab bounty hunter": 1,
+      "ichthyosaur": 8,
+      "naiad": 2,
+      "Acarcinean priest": 4,
+      "giant turtle": 2,
+      "great hagfish": 2,
+      "spider crab": 1,
+      "plesiosaurus": 2,
+      "dire dolphin": 2,
+      "Megalodon": 1,
+      "Acarcinean commander": 2,
+      "Acarcinean emperor": 1,
+      "vampire lamprey": 2,
+      "lobster husk": 3,
+      "mermaid": 4,
+      "dragonfish": 1,
+      "nereid": 2,
+      "hammerhead shark": 3,
+      "leviathan fry": 1,
+      "vampire squid": 1,
+      "abyssal thing": 5,
+      "plankton plague": 4,
+      "anglerfish": 1,
+      "octopus mage": 1,
+      "leviathan": 1,
+      "oarfish": 1,
+      "isopod": 1,
+      "anomalocaris": 1,
+      "lava elemental": 1,
+      "giant lamprey": 1,
+      "giant anemone": 1,
+      "abyss worm": 6,
+      "kraken fry": 2,
+      "shrimpling champion": 1,
+      "snapping turtle": 2,
+      "Q'thonian horror": 3,
+      "giant octopus": 1,
+      "jeweled clam": 1,
+      "king triton snail": 1,
+      "giant sea louse": 2,
+      "Q'thonian terror": 4,
+      "swordfish saint": 1
+    },
+    "ScoreTracker": {
+      "EndingState": "none",
+      "ScoreState": "normal",
+      "ScoreSnapshot": 3680,
+      "ScoredFloors": [
+        "forest2",
+        "forest3",
+        "forest4",
+        "forest5",
+        "forest6",
+        "tower2",
+        "tower3",
+        "tower4",
+        "tower5",
+        "tower6",
+        "tower7",
+        "tower8",
+        "vents2",
+        "vents3",
+        "vents4",
+        "vents5",
+        "vents6",
+        "vents7",
+        "vents8",
+        "vents9",
+        "acarcinea1",
+        "acarcinea2",
+        "acarcinea3",
+        "acarcinea4",
+        "acarcinea5",
+        "acarcinea6",
+        "acarcinea7",
+        "acarcinea8",
+        "acarcinea9",
+        "acarcinea10",
+        "abyss1",
+        "abyss2",
+        "abyss3",
+        "abyss4",
+        "abyss5",
+        "abyss6",
+        "abyss7",
+        "abyss8",
+        "abyss9"
+      ],
+      "Bounties": [
+        "Abyssal Priest",
+        "Forsaken Automaton",
+        "Elder Thermal Wyrm",
+        "Elder Pelagic Wyrm",
+        "Megalodon",
+        "Acarcinean emperor"
+      ]
+    },
+    "ID": "3e74babf-42c2-46e4-9e82-59c35708f2fc",
+    "Name": "Crab",
+    "MapID": null,
+    "Level": 27,
+    "Speed": 0.0,
+    "Health": 239.0,
+    "Experience": 765830.3,
+    "Conditions": [],
+    "Inventory": [
+      {
+        "ID": "2e867e70-7871-4207-be26-90452bdb4bfd",
+        "Name": "gold key",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 61,
+        "Y": 8,
+        "Affixes": []
+      },
+      {
+        "ID": "7b445861-7776-4eb8-93a0-5cdd40f7bc72",
+        "Name": "band of adaptation",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 63,
+        "Y": 9,
+        "Affixes": [
+          {
+            "ID": "adaptation",
+            "rank": 1,
+            "header": false,
+            "option": null
+          }
+        ]
+      },
+      {
+        "ID": "601b83ca-d267-4b0b-9bba-15f881319a67",
+        "Name": "potion of awareness",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 2,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 57,
+        "Y": 19,
+        "Affixes": []
+      },
+      {
+        "ID": "a7c7bc0e-4f13-4c66-9948-720f22d0b047",
+        "Name": "void pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 0,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "7dd7b7c6-df3a-4117-8dd2-896283d7a9d2",
+        "Name": "caloric pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 0,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "10f502c6-583c-4c1b-80f8-2cb16ca1578a",
+        "Name": "shiny trinket",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 26,
+        "Y": 11,
+        "Affixes": []
+      },
+      {
+        "ID": "a3f1daa0-a3ea-422e-b05b-849500e5b5f0",
+        "Name": "calcite key",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 50,
+        "Y": 13,
+        "Affixes": []
+      },
+      {
+        "ID": "4d1b4b7d-64cd-4f19-910d-af55271669d7",
+        "Name": "charm of teleportation",
+        "MapID": null,
+        "Attributes": {
+          "Mana": 100
+        },
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 2,
+        "X": 52,
+        "Y": 14,
+        "Affixes": []
+      },
+      {
+        "ID": "dd267eb1-9cea-4dfb-8ea5-66760d5e2e83",
+        "Name": "potion of energy",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 6,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 41,
+        "Y": 18,
+        "Affixes": []
+      },
+      {
+        "ID": "234ace0d-31a3-4ae7-a340-61dc4c1761fb",
+        "Name": "runeshell of item detection",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 3,
+        "Y": 12,
+        "Affixes": []
+      },
+      {
+        "ID": "fac6a292-ffd7-4428-acab-e9f008cd4ceb",
+        "Name": "charm of healing",
+        "MapID": null,
+        "Attributes": {
+          "Mana": 100
+        },
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 1,
+        "X": 69,
+        "Y": 18,
+        "Affixes": []
+      },
+      {
+        "ID": "4c2eb32c-bc1a-4c08-8c40-90f4ab151749",
+        "Name": "runeshell of satiation",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 63,
+        "Y": 13,
+        "Affixes": []
+      },
+      {
+        "ID": "c75f0d54-51ef-4a79-9538-a9e1032bfe8f",
+        "Name": "band of survival",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 59,
+        "Y": 9,
+        "Affixes": [
+          {
+            "ID": "survival",
+            "rank": 1,
+            "header": false,
+            "option": null
+          }
+        ]
+      },
+      {
+        "ID": "3b043cc2-72fd-451f-844d-4f376dfcee30",
+        "Name": "runeshell of return",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 30,
+        "Y": 1,
+        "Affixes": []
+      },
+      {
+        "ID": "0ff006cc-9e43-44c1-a348-299d1bdbc2b2",
+        "Name": "abyssal pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 31,
+        "Y": 14,
+        "Affixes": []
+      },
+      {
+        "ID": "0ee1ba08-4f66-4b95-a1fa-38f286ee7a38",
+        "Name": "runeshell of uncursing",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 2,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 67,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "8c7097c7-25d5-4a5e-a473-1fe881009203",
+        "Name": "runeshell of blink",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 63,
+        "Y": 11,
+        "Affixes": []
+      },
+      {
+        "ID": "3ba0b458-0d4b-422d-bfc5-947085a4de21",
+        "Name": "band of regeneration",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 6,
+        "Y": 18,
+        "Affixes": [
+          {
+            "ID": "regeneration",
+            "rank": 1,
+            "header": false,
+            "option": null
+          }
+        ]
+      },
+      {
+        "ID": "eb823475-3938-47d0-9590-5d39123ddb10",
+        "Name": "band of shock resistance",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 51,
+        "Y": 9,
+        "Affixes": [
+          {
+            "ID": "elementalResist",
+            "rank": 3,
+            "header": false,
+            "option": "shock"
+          }
+        ]
+      },
+      {
+        "ID": "b8218753-40c6-4e7c-8f8a-48173e64c75d",
+        "Name": "band of toughness",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 28,
+        "Y": 10,
+        "Affixes": [
+          {
+            "ID": "statUp",
+            "rank": 1,
+            "header": false,
+            "option": "toughness"
+          }
+        ]
+      },
+      {
+        "ID": "632347d8-f488-4fec-89d8-7e63e5139415",
+        "Name": "potion of courage",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 39,
+        "Y": 8,
+        "Affixes": []
+      },
+      {
+        "ID": "ea6471c3-87e3-4580-b42a-43488d59f12f",
+        "Name": "band of intelligence",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 21,
+        "Y": 19,
+        "Affixes": [
+          {
+            "ID": "statUp",
+            "rank": 2,
+            "header": false,
+            "option": "intelligence"
+          }
+        ]
+      },
+      {
+        "ID": "152e906d-0132-4558-a85f-9b18f68b0935",
+        "Name": "runeshell of identify",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 44,
+        "Y": 6,
+        "Affixes": []
+      },
+      {
+        "ID": "8cd9d28d-b834-4c4c-9fb3-893b84a861d7",
+        "Name": "band of dexterity",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 73,
+        "Y": 16,
+        "Affixes": [
+          {
+            "ID": "statUp",
+            "rank": 3,
+            "header": false,
+            "option": "dexterity"
+          }
+        ]
+      }
+    ],
+    "Abilities": [
+      "Fury",
+      "Power Rush",
+      "Cold Ray"
+    ],
+    "Shop": null,
+    "Work": -97.0,
+    "Gold": 906,
+    "State": "idle",
+    "X": 4,
+    "Y": 19,
+    "DestinationX": null,
+    "DestinationY": null,
+    "TargetID": null,
+    "Patience": 0
+  },
+  "CurrentMapId": "abyss9",
+  "CurrentDungeonId": "abyss",
+  "GeneratedArtifacts": [
+    "Abyssal Contract",
+    "Meteorite",
+    "Blind Faith",
+    "Wyrmgaze"
+  ],
+  "GeneratedUniques": [
+    "Bastion",
+    "Seabiscuit",
+    "Kanizo",
+    "Gato",
+    "Eyeless"
+  ],
+  "Ticks": 89436,
+  "Depth": 3,
+  "Profile": "",
+  "Checksum": ""
+}

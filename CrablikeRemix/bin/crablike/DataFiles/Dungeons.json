@@ -1,0 +1,1805 @@
+[
+  {
+    "id": "overworld",
+    "name": "Ocean",
+    "pressure": 0,
+    "light": 3.5,
+    "rank": -1,
+    "floors": [
+      {
+        "id": "ocean",
+        "name": "Ocean",
+        "xStart": 0,
+        "yStart": 10,
+        "threatLevel": 0,
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest1",
+            "xpos": 17,
+            "ypos": 9,
+            "glyph": "*",
+            "color": "green",
+            "description": "A dense forest of kelp and seaweed."
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "crabtown",
+            "targetFloor": "crabvillage",
+            "xpos": 8,
+            "ypos": 12,
+            "glyph": "o",
+            "color": "cyan",
+            "description": "A small crab farming village."
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower1",
+            "xpos": 21,
+            "ypos": 16,
+            "glyph": "o",
+            "color": "gold",
+            "description": "An ancient tower covered with coral."
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents1",
+            "xpos": 31,
+            "ypos": 18,
+            "glyph": "*",
+            "color": "darkred",
+            "description": "A deep trench filled with thermal vents."
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "remoratown",
+            "targetFloor": "remoravillage",
+            "xpos": 28,
+            "ypos": 12,
+            "glyph": "o",
+            "color": "brown",
+            "description": "A bustling remora trading post."
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "barracudaden",
+            "targetFloor": "barracuda1",
+            "xpos": 26,
+            "ypos": 16,
+            "glyph": "*",
+            "color": "gray",
+            "description": "A dark, briny cave."
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea0",
+            "xpos": 45,
+            "ypos": 13,
+            "glyph": ">",
+            "color": "teal",
+            "description": "A massive, ancient gate."
+          }
+        ],
+        "floorColor": "darkblue",
+        "wallColor": "darkblue",
+        "layout": [
+          "000000000000000000000000000000000000000000000000000000003333333333333333333333333333333333",
+          "000000000000000000000000000000000000000000000000000000033333333333333333333333333333333333",
+          "000000000000000000000000000000000000000000000000000003333333333333333333333333333333333333",
+          "000000000000000000000000000000000000000000000000000003333333333333333333333333333333333333",
+          "000000000000000000000000000000000000000000000000000000333333333333333333333333333333333333",
+          "000000000000000000000000000000000000000000000000003333333333333333333333333333333333333333",
+          "000000000000022222222220000000000000000000000000000333333333333333333333333333333333333333",
+          "000000000000021111111122222222220000000000000000000333333333333333333333333333333333333333",
+          "000000000000021221222111111111120000000000000003333333333333333333333333333333333333333333",
+          "222222222222221221202122222222122222222222000000333333333333333333333333333333333333333333",
+          "111111111111111222202120000002111111221112000333333333333333333333333333333333333333333333",
+          "222222221222221222222120000222122221111212220033333333333333333333333333333333333333333333",
+          "000000021200021111111120002211112022222211123333333333333333333333333333333333333333333333",
+          "000000022200022222212220022122212000000222111133333333333333333333333333333333333333333333",
+          "000000000000000000212000021222112000000002233333333333333333333333333333333333333333333333",
+          "000000000000000000212220021202122000000000000033333333333333333333333333333333333333333333",
+          "000000000000000000211120022202112000000000333333333333333333333333333333333333333333333333",
+          "000000000000000000222220022202212000000000033333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000212000000033333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000222000000003333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000000000003333333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000000000000333333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000000000033333333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000000000333333333333333333333333333333333333333333333333333333",
+          "000000000000000000000000000000000003333333333333333333333333333333333333333333333333333333"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tileRandom": [
+              {
+                "tile": "empty",
+                "weight": 20
+              },
+              {
+                "tile": "empty",
+                "glyph": "~",
+                "color": "blue",
+                "weight": 2
+              },
+              {
+                "tile": "seaweed",
+                "weight": 0.5
+              },
+              {
+                "tile": "kelp",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "tile": "floor"
+          },
+          {
+            "id": 2,
+            "tile": "empty"
+          },
+          {
+            "id": 3,
+            "tile": "wall"
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "notraps", "noitems", "peaceful", "overworld", "noScore" ]
+      }
+    ]
+  },
+  {
+    "id": "forest",
+    "name": "Ocean Forest",
+    "pressure": 0,
+    "light": 3.5,
+    "rank": 0,
+    "intro": "You enter the ocean forest.",
+    "floors": [
+      {
+        "id": "forest1",
+        "name": "Ocean Forest 1",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "overworld",
+            "targetFloor": "ocean"
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest2"
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "threatLevel": 3,
+        "entityLevel": 1,
+        "fixedSpawns": [],
+        "traits": [ "seaweed", "norandom", "noScore" ]
+      },
+      {
+        "id": "forest2",
+        "name": "Ocean Forest 2",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "forest",
+            "targetFloor": "forest1"
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest3"
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "threatLevel": 4,
+        "entityLevel": 2,
+        "fixedSpawns": [],
+        "traits": [ "seaweed", "cavernChance" ]
+      },
+      {
+        "id": "forest3",
+        "name": "Ocean Forest 3",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "forest",
+            "targetFloor": "forest2"
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest4"
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "threatLevel": 5,
+        "entityLevel": 3,
+        "fixedSpawns": [],
+        "traits": [ "seaweed", "cavernChance" ]
+      },
+      {
+        "id": "forest4",
+        "name": "Ocean Forest 4",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "forest",
+            "targetFloor": "forest3"
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest5"
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "threatLevel": 6,
+        "entityLevel": 4,
+        "fixedSpawns": [],
+        "traits": [ "seaweed", "cavernChance" ]
+      },
+      {
+        "id": "forest5",
+        "name": "Ocean Forest 5",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "forest",
+            "targetFloor": "forest4"
+          },
+          {
+            "direction": "down",
+            "targetDungeon": "forest",
+            "targetFloor": "forest6"
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "fixedSpawns": [],
+        "threatLevel": 7,
+        "entityLevel": 5,
+        "traits": [ "seaweed", "cavernChance" ]
+      },
+      {
+        "id": "forest6",
+        "name": "Ocean Forest 6",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "forest",
+            "targetFloor": "forest5"
+          }
+        ],
+        "fixedSpawns": [
+          {
+            "name": "Abyssal Priest",
+            "count": 1
+          }
+        ],
+        "floorColor": "lightblue",
+        "wallColor": "blue",
+        "threatLevel": 8,
+        "entityLevel": 6,
+        "traits": [ "colorful", "seaweed" ]
+      }
+    ]
+  },
+  {
+    "id": "crabtown",
+    "name": "Crab Village",
+    "intro": "You enter the crab village.",
+    "pressure": 0,
+    "light": 4.5,
+    "rank": -1,
+    "floors": [
+      {
+        "id": "crabvillage",
+        "name": "Crab Village",
+        "threatLevel": 0,
+        "entityLevel": 5,
+        "exits": [],
+        "outside": true,
+        "xStart": 18,
+        "yStart": 1,
+        "floorColor": "green",
+        "wallColor": "cyan",
+        "layout": [
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000111111111000000000000000000000000000000000000000000000000000000000",
+          "000011111111100000000000100000001000000111111111111221111111111100000000000000000000000000",
+          "000010000000100000000000100050001000000100000000000000000000000100000000000000000000000000",
+          "000010000000100000000000100000001000000100000000100000010000000100000000000000000000000000",
+          "000010000000100000000000100000001000000100000000100000010000000100000000000000000000000000",
+          "000010000000100000000000111222111000000100000000100000010000000100000000000000000000000000",
+          "000011122211100000000000000000000000000111122111111221111122111100000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000001111222111000000000000100010000000000022222222222222222222222222222222222222222",
+          "000000000001000000001000000000011122211100000000020000000000000000000000000000000000000000",
+          "000000000001000000001000000000010000000100000000020333333330044444444003333333300444444440",
+          "000000000001000000001000000000010000000100000000020333333330044444444003333333300444444440",
+          "000000000001000000001000000000010000000100000000020333333330044444444003333333300444444440",
+          "000000000001111111111000000000010000000100000000020000000000000000000000000000000000000000",
+          "000000000000000000000000000000011111111100000000020333333330044444444003333333300444444440",
+          "000000000000000000000000000000000000000000000000020333333330044444444003333333300444444440",
+          "000000000000000011111110000000000000000000000000020333333330044444444003333333300444444440",
+          "000000000000000010000010000000000000000000000000020000000000000000000000000000000000000000",
+          "000000000000000011000020000000000000000000000000020333333330044444444003333333300444444440",
+          "000000000000000010000010000000000000000000000000020333333330044444444003333333300444444440",
+          "000000000000000011111110000000000000000000000000020333333330044444444003333333300444444440",
+          "000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tile": "floor"
+          },
+          {
+            "id": 1,
+            "tile": "wall"
+          },
+          {
+            "id": 2,
+            "tile": "floor",
+            "blockNPC": true
+          },
+          {
+            "id": 3,
+            "tile": "seaweed"
+          },
+          {
+            "id": 4,
+            "tile": "kelp"
+          },
+          {
+            "id": 5,
+            "tile": "runic"
+          }
+        ],
+        "fixedSpawns": [
+          {
+            "name": "crab elder",
+            "count": 1,
+            "xPos": 34,
+            "yPos": 14
+          },
+          {
+            "name": "crab merchant",
+            "count": 1,
+            "xPos": 5,
+            "yPos": 3,
+            "xVariance": 6,
+            "yVariance": 3
+          },
+          {
+            "name": "crab merchant",
+            "count": 1,
+            "xPos": 12,
+            "yPos": 12,
+            "xVariance": 6,
+            "yVariance": 3
+          },
+          {
+            "name": "crab farmer",
+            "count": 6
+          },
+          {
+            "name": "crab farmer",
+            "count": 6,
+            "xPos": 50,
+            "yPos": 11,
+            "xVariance": 39,
+            "yVariance": 11
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "noitems", "peaceful", "noScore" ]
+      }
+    ]
+  },
+  {
+    "id": "remoratown",
+    "name": "Remora Village",
+    "intro": "You enter the remora trading post.",
+    "threatLevel": 0,
+    "pressure": 0,
+    "light": 2.5,
+    "rank": -1,
+    "floors": [
+      {
+        "id": "remoravillage",
+        "name": "Remora Village",
+        "exits": [],
+        "outside": true,
+        "xStart": 88,
+        "yStart": 12,
+        "threatLevel": 20,
+        "entityLevel": 15,
+        "floorColor": "lightblue",
+        "wallColor": "coral",
+        "layout": [
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000003300330033003300000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000001111100000000000000000000000000111110001111100011111000000",
+          "000003300330033003300000000001111000111100000011111111111000000100011111000111110001000000",
+          "000000000000000000000000000001000000000100000010000000001000000100010001000100010001000000",
+          "000003300330033003300000000001000040000100000010000000001000000100010001000100010001000000",
+          "000000000000000000000000000001000000000100000011100000111000000110110001101100011011000000",
+          "000000011111111000000000000001111000111100000000111211100000000000011011000110110000000000",
+          "000000010000001000000000000000001101100000000000000000000000000000000000000000000000000000",
+          "000000110000001000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000100000002000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000100000002000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000100000001000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000100001111000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000111111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000111211100000000000000",
+          "000000000000000000000000000000000000000000110110001101100000000000011100000111000000000000",
+          "000003300330033003300000000000000000001101100011011000110110000000010000000001000000000000",
+          "000000000000000000000000000000000000001000100010001000100010000000010000000001000000000000",
+          "000003300330033003300000000000000000001000100010001000100010000000011111111111000000000000",
+          "000000000000000000000000000000000000001000100010001111100010000000000000000000000000000000",
+          "000003300330033003300000000000000000001111100011111000111110000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tile": "floor"
+          },
+          {
+            "id": 1,
+            "tile": "wall"
+          },
+          {
+            "id": 2,
+            "tile": "floor",
+            "blockNPC": true
+          },
+          {
+            "id": 3,
+            "tile": "coral"
+          },
+          {
+            "id": 4,
+            "tile": "runic"
+          }
+        ],
+        "fixedSpawns": [
+          {
+            "name": "remora leader",
+            "count": 1,
+            "xPos": 11,
+            "yPos": 11
+          },
+          {
+            "name": "remora merchant",
+            "count": 1,
+            "xPos": 51,
+            "yPos": 6
+          },
+          {
+            "name": "remora merchant",
+            "count": 1,
+            "xPos": 72,
+            "yPos": 18
+          },
+          {
+            "name": "remora villager",
+            "count": 20
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "noitems", "peaceful", "noScore" ]
+      }
+    ]
+  },
+  {
+    "id": "coraltower",
+    "name": "Coral Tower",
+    "intro": "You begin ascending the tower.",
+    "pressure": 0,
+    "light": 2.5,
+    "rank": 1,
+    "floors": [
+      {
+        "id": "tower1",
+        "name": "Coral Tower 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "overworld",
+            "targetFloor": "ocean"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower2"
+          }
+        ],
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "threatLevel": 6,
+        "entityLevel": 6,
+        "fixedSpawns": [],
+        "traits": [ "coral", "noScore" ]
+      },
+      {
+        "id": "tower2",
+        "name": "Coral Tower 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower1"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower3"
+          }
+        ],
+        "threatLevel": 7,
+        "entityLevel": 7,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower3",
+        "name": "Coral Tower 3",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower2"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower4"
+          }
+        ],
+        "threatLevel": 8,
+        "entityLevel": 7,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower4",
+        "name": "Coral Tower 4",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower5"
+          }
+        ],
+        "threatLevel": 9,
+        "entityLevel": 8,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower5",
+        "name": "Coral Tower 5",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower4"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower6"
+          }
+        ],
+        "threatLevel": 10,
+        "entityLevel": 9,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower6",
+        "name": "Coral Tower 6",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower5"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower7"
+          }
+        ],
+        "threatLevel": 11,
+        "entityLevel": 9,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower7",
+        "name": "Coral Tower 7",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower6"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower8"
+          }
+        ],
+        "threatLevel": 12,
+        "entityLevel": 10,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [],
+        "traits": [ "coral" ]
+      },
+      {
+        "id": "tower8",
+        "name": "Coral Tower 8",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "coraltower",
+            "targetFloor": "tower7"
+          }
+        ],
+        "threatLevel": 13,
+        "entityLevel": 11,
+        "floorColor": "gray",
+        "wallColor": "coral",
+        "fixedSpawns": [
+          {
+            "name": "Forsaken Automaton",
+            "count": 1
+          }
+        ],
+        "traits": [ "coral", "colorful", "norandom" ]
+      }
+    ]
+  },
+  {
+    "id": "thermalvents",
+    "name": "Thermal Vents",
+    "intro": "You descend into the thermal vents.",
+    "pressure": 1,
+    "light": 1.5,
+    "rank": 2,
+    "floors": [
+      {
+        "id": "vents1",
+        "name": "Thermal Vents 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents2"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "overworld",
+            "targetFloor": "ocean"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 10,
+        "entityLevel": 12,
+        "fixedSpawns": [],
+        "traits": [ "vents", "cavernChance", "norandom", "noScore" ]
+      },
+      {
+        "id": "vents2",
+        "name": "Thermal Vents 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents1"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 11,
+        "entityLevel": 13,
+        "fixedSpawns": [],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents3",
+        "name": "Thermal Vents 3",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents4"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents2"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 12,
+        "entityLevel": 14,
+        "fixedSpawns": [],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents4",
+        "name": "Thermal Vents 4",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents5"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents3"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 13,
+        "entityLevel": 15,
+        "fixedSpawns": [],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents5",
+        "name": "Thermal Vents 5",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents6"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents4"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 14,
+        "entityLevel": 16,
+        "fixedSpawns": [],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents6",
+        "name": "Thermal Vents 6",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents7"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents5"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 15,
+        "entityLevel": 17,
+        "fixedSpawns": [
+          {
+            "name": "thermal dragon",
+            "count": 1
+          }
+        ],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents7",
+        "name": "Thermal Vents 7",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents8"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents6"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 16,
+        "entityLevel": 18,
+        "fixedSpawns": [
+          {
+            "name": "Elder Thermal Wyrm",
+            "count": 1
+          }
+        ],
+        "traits": [ "vents", "cavernForced", "colorful", "norandom" ]
+      },
+      {
+        "id": "vents8",
+        "name": "Thermal Vents 8",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents9"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents7"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 17,
+        "entityLevel": 18,
+        "fixedSpawns": [
+          {
+            "name": "pelagic dragon",
+            "count": 1
+          }
+        ],
+        "traits": [ "vents", "cavernChance" ]
+      },
+      {
+        "id": "vents9",
+        "name": "Thermal Vents 9",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "thermalvents",
+            "targetFloor": "vents8"
+          }
+        ],
+        "floorColor": "darkgray",
+        "wallColor": "gray",
+        "threatLevel": 18,
+        "entityLevel": 19,
+        "fixedSpawns": [
+          {
+            "name": "Elder Pelagic Wyrm",
+            "count": 1
+          }
+        ],
+        "traits": [ "vents", "cavernForced", "colorful", "norandom" ]
+      }
+    ]
+  },
+  {
+    "id": "barracudaden",
+    "name": "Barracuda Den",
+    "intro": "You enter a dark and briny cave.",
+    "pressure": 0,
+    "light": 1.5,
+    "rank": 2,
+    "floors": [
+      {
+        "id": "barracuda1",
+        "name": "Barracuda Den 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "barracudaden",
+            "targetFloor": "barracuda2"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "overworld",
+            "targetFloor": "ocean"
+          }
+        ],
+        "floorColor": "blue",
+        "wallColor": "white",
+        "threatLevel": 13,
+        "entityLevel": 12,
+        "fixedSpawns": [],
+        "traits": [ "cavernForced", "salty", "barracuda", "norandom" ]
+      },
+      {
+        "id": "barracuda2",
+        "name": "Barracuda Den 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "barracudaden",
+            "targetFloor": "barracuda3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "barracudaden",
+            "targetFloor": "barracuda1"
+          }
+        ],
+        "floorColor": "blue",
+        "wallColor": "white",
+        "threatLevel": 15,
+        "entityLevel": 14,
+        "fixedSpawns": [],
+        "traits": [ "cavernForced", "salty", "barracuda", "noScore" ]
+      },
+      {
+        "id": "barracuda3",
+        "name": "Barracuda Den 3",
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "barracudaden",
+            "targetFloor": "barracuda2"
+          }
+        ],
+        "floorColor": "blue",
+        "wallColor": "white",
+        "threatLevel": 17,
+        "entityLevel": 16,
+        "fixedSpawns": [
+          {
+            "name": "Barracuda Warlock",
+            "count": 1
+          }
+        ],
+        "traits": [ "cavernForced", "colorful", "barracuda", "norandom" ]
+      }
+    ]
+  },
+  {
+    "id": "acarcinea",
+    "name": "Acarcinea",
+    "intro": "You venture forth into the ruins of Acarcinea.",
+    "pressure": 0,
+    "light": 1.5,
+    "rank": 3,
+    "floors": [
+      {
+        "id": "acarcinea0",
+        "name": "Acarcinean Gate",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea1",
+            "xpos": 72,
+            "ypos": 12,
+            "glyph": ">",
+            "color": "teal"
+          }
+        ],
+        "outside": true,
+        "xStart": 0,
+        "yStart": 12,
+        "floorColor": "blue",
+        "wallColor": "teal",
+        "layout": [
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000000000001111111111111111111111111111111111111",
+          "000000000000000001111110000000000001111110000000000001111111111111111111111111111111111111",
+          "000000000000000001111110000000000001111110000000000001111111111110000000000011111111111111",
+          "000000000000000001111110000000000001111110000222220001111111110000000000000011111111111111",
+          "000000000000000001111110000000000001111110000200020001111110000000000000000011111111111111",
+          "000000000000000000000000000000000000000000000203020000040000000000000000000011111111111111",
+          "000000000000000000000000000000000000000000000200020000040000000000000000000011111111111111",
+          "222222222222222222222222222222222222222222222203022222242222222222222222200011111111111111",
+          "000000000000000000000000000000000000000000000200020000040000000000000000000011111111111111",
+          "000000000000000000000000000000000000000000000203020000040000000000000000000011111111111111",
+          "000000000000000001111110000000000001111110000200020001111110000000000000000011111111111111",
+          "000000000000000001111110000000000001111110000222220001111111110000000000000011111111111111",
+          "000000000000000001111110000000000001111110000000000001111111111110000000000011111111111111",
+          "000000000000000001111110000000000001111110000000000001111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000000000001111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111",
+          "000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tile": "floor"
+          },
+          {
+            "id": 1,
+            "tile": "wall"
+          },
+          {
+            "id": 2,
+            "tile": "floor",
+            "color": "brown"
+          },
+          {
+            "id": 3,
+            "tile": "pedestal"
+          },
+          {
+            "id": 4,
+            "tile": "gate"
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "noitems", "peaceful", "noteleport", "noScore" ]
+      },
+      {
+        "id": "acarcinea1",
+        "name": "Acarcinea 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea2"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea0"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 15,
+        "entityLevel": 17,
+        "fixedSpawns": [],
+        "traits": [ "portal", "norandom" ]
+      },
+      {
+        "id": "acarcinea2",
+        "name": "Acarcinea 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea1"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 16,
+        "entityLevel": 18,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea3",
+        "name": "Acarcinea 3",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea4"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea2"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 17,
+        "entityLevel": 18,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea4",
+        "name": "Acarcinea 4",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea5"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "temple",
+            "targetFloor": "temple1",
+            "glyph": "<",
+            "color": "yellow"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 18,
+        "entityLevel": 19,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea5",
+        "name": "Acarcinea 5",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea6"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea4"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 19,
+        "entityLevel": 19,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea6",
+        "name": "Acarcinea 6",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea7"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea5"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 20,
+        "entityLevel": 20,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea7",
+        "name": "Acarcinea 7",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea8"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea6"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 21,
+        "entityLevel": 21,
+        "fixedSpawns": [],
+        "traits": [ "portal", "guardian", "norandom" ]
+      },
+      {
+        "id": "acarcinea8",
+        "name": "Acarcinea 8",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea9"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea7"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 22,
+        "entityLevel": 22,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea9",
+        "name": "Acarcinea 9",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea10"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea8"
+          }
+        ],
+        "floorColor": "teal",
+        "wallColor": "teal",
+        "threatLevel": 23,
+        "entityLevel": 23,
+        "fixedSpawns": [],
+        "traits": [ "portal" ]
+      },
+      {
+        "id": "acarcinea10",
+        "name": "The Throne",
+        "threatLevel": 24,
+        "entityLevel": 24,
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea9",
+            "xpos": 4,
+            "ypos": 12,
+            "glyph": "<",
+            "color": "gray"
+          }
+        ],
+        "outside": true,
+        "xStart": 18,
+        "yStart": 1,
+        "floorColor": "red",
+        "wallColor": "purple",
+        "layout": [
+          "111111111111111111111111111111111111111111111111111111111111111111111111111111111111133333",
+          "111111111111111111111111000011111111000000000000111111111111111111111111111111111133333333",
+          "111111111111111111111000000001110000000000000000000111111111111111111111111111111333333333",
+          "111111111111000000000000000001110000000000000000000001111111111111000111111111111333333333",
+          "111111111111111111100000000001100000000000000000000000011111111111010111111111111133333333",
+          "111111111111111111000000000000100000000000000000000000001111111111010111111113333333333333",
+          "111111111111111111111000000000100000000000000000000000000111111111010111111111133333333333",
+          "111111111111111111111000000000100000000000000000000000000111111111010000000000000333333333",
+          "111111111111111111111000000000000000000000000000000000000011111111011111111133333333333333",
+          "111111111111111111111000000000000001100000000000000000000011111111000001111111113333333333",
+          "111111111111111111110000000000000111110000000000000000010011111111111101111333333333333333",
+          "111000111110001111100000000000000000000000000000000000111011111100000001111113333333333333",
+          "111000200020002000000000000000000000000000000000000000010011111101111111111133333333333333",
+          "111000111110001111100000000000000000000000000000000000111011111101000111111111133333333333",
+          "111111111111111111110000000000000111110000000000000000010011111101010111111133333333333333",
+          "111111111111111111111000000000000001100000000000000000000011110001010111133333333333333333",
+          "111111111111111111111000000000000000000000000000000000000011110111010111111333333333333333",
+          "111111111111111111111000000000100000000000000000000000000111110000010111111111333333333333",
+          "111111111111111111111000000000100000000000000000000000000111111111110111113333333333333333",
+          "111111111111111111000000000000100000000000000000000000001110000000000111133333333333333333",
+          "111111111111111111100000000001100000000000000000000000011110111111111111111333333333333333",
+          "111111111111000000000000000001110000000000000000000001141110000011111111113333333333333333",
+          "111111111111111111111000000001110000000000000000000111101111111011111111111113333333333333",
+          "111111111111111111111111000011111111000000000000111111100000000011111111111333333333333333",
+          "111111111111111111111111111111111111111111111111111111111111111111111111111111111113333333"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tile": "floor"
+          },
+          {
+            "id": 1,
+            "tile": "wall"
+          },
+          {
+            "id": 2,
+            "tile": "door"
+          },
+          {
+            "id": 3,
+            "tile": "empty"
+          },
+          {
+            "id": 4,
+            "tile": "gate"
+          }
+        ],
+        "fixedSpawns": [
+          {
+            "name": "Acarcinean soldier",
+            "count": 12,
+            "xPos": 31,
+            "yPos": 4,
+            "xVariance": 20,
+            "yVariance": 16
+          },
+          {
+            "name": "Acarcinean commander",
+            "count": 2,
+            "xPos": 31,
+            "yPos": 4,
+            "xVariance": 20,
+            "yVariance": 16
+          },
+          {
+            "name": "Acarcinean priest",
+            "count": 2,
+            "xPos": 31,
+            "yPos": 4,
+            "xVariance": 20,
+            "yVariance": 16
+          },
+          {
+            "name": "Acarcinean magus",
+            "count": 2,
+            "xPos": 31,
+            "yPos": 4,
+            "xVariance": 20,
+            "yVariance": 16
+          },
+          {
+            "name": "Acarcinean emperor",
+            "count": 1,
+            "xPos": 54,
+            "yPos": 12
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "noitems", "peaceful" ]
+      }
+    ]
+  },
+  {
+    "id": "temple",
+    "name": "Electric Temple",
+    "intro": "You have discovered some sort of ancient temple.",
+    "pressure": 0,
+    "light": 1,
+    "rank": 3,
+    "floors": [
+      {
+        "id": "temple1",
+        "name": "Temple 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "acarcinea",
+            "targetFloor": "acarcinea4"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "temple",
+            "targetFloor": "temple2"
+          }
+        ],
+        "floorColor": "gray",
+        "wallColor": "yellow",
+        "threatLevel": 18,
+        "entityLevel": 19,
+        "fixedSpawns": [],
+        "traits": [ "traps", "electric", "maze", "norandom" ]
+      },
+      {
+        "id": "temple2",
+        "name": "Temple 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "temple",
+            "targetFloor": "temple1"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "temple",
+            "targetFloor": "temple3"
+          }
+        ],
+        "floorColor": "gray",
+        "wallColor": "yellow",
+        "threatLevel": 18,
+        "entityLevel": 20,
+        "fixedSpawns": [],
+        "traits": [ "traps", "electric", "maze" ]
+      },
+      {
+        "id": "temple3",
+        "name": "Temple 3",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "temple",
+            "targetFloor": "temple2"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "temple",
+            "targetFloor": "temple4"
+          }
+        ],
+        "floorColor": "gray",
+        "wallColor": "yellow",
+        "threatLevel": 18,
+        "entityLevel": 21,
+        "fixedSpawns": [],
+        "traits": [ "traps", "electric", "maze" ]
+      },
+      {
+        "id": "temple4",
+        "name": "Temple 4",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "temple",
+            "targetFloor": "temple3"
+          }
+        ],
+        "floorColor": "gray",
+        "wallColor": "yellow",
+        "threatLevel": 18,
+        "entityLevel": 22,
+        "fixedSpawns": [
+          {
+            "name": "Acarcinean high priest",
+            "count": 1
+          }
+        ],
+        "traits": [ "traps", "electric", "colorful", "maze", "norandom", "riches" ]
+      }
+    ]
+  },
+  {
+    "id": "abyss",
+    "name": "The Abyss",
+    "intro": "Welcome to the abyss.",
+    "pressure": 3,
+    "light": -1,
+    "rank": 4,
+    "floors": [
+      {
+        "id": "abyss1",
+        "name": "Abyss 1",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss2"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 21,
+        "entityLevel": 21,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "runic", "norandom" ]
+      },
+      {
+        "id": "abyss2",
+        "name": "Abyss 2",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss3"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss1"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 22,
+        "entityLevel": 22,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss3",
+        "name": "Abyss 3",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss4"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss2"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 23,
+        "entityLevel": 23,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss4",
+        "name": "Abyss 4",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss5"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss3"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 24,
+        "entityLevel": 24,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss5",
+        "name": "Abyss 5",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss6"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss4"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 25,
+        "entityLevel": 25,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss6",
+        "name": "Abyss 6",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss7"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss5"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 26,
+        "entityLevel": 26,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss7",
+        "name": "Abyss 7",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss8"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss6"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 27,
+        "entityLevel": 27,
+        "fixedSpawns": [],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss8",
+        "name": "Abyss 8",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss9"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss7"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 28,
+        "entityLevel": 28,
+        "fixedSpawns": [
+          {
+            "name": "Q'thonian horror",
+            "count": 1
+          },
+          {
+            "name": "Q'thonian terror",
+            "count": 1
+          }
+        ],
+        "traits": [ "cavernChance", "guardian" ]
+      },
+      {
+        "id": "abyss9",
+        "name": "Abyss 9",
+        "exits": [
+          {
+            "direction": "down",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss10"
+          },
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss8"
+          }
+        ],
+        "floorColor": "dimgray",
+        "wallColor": "darkblue",
+        "threatLevel": 29,
+        "entityLevel": 29,
+        "fixedSpawns": [
+          {
+            "name": "Q'thonian horror",
+            "count": 2
+          },
+          {
+            "name": "Q'thonian terror",
+            "count": 2
+          },
+          {
+            "name": "snailfish merchant",
+            "count": 1
+          }
+        
+        ],
+        "traits": [ "cavernChance", "extraRandom" ]
+      },
+      {
+        "id": "abyss10",
+        "name": "Darkest Depths",
+        "threatLevel": 30,
+        "entityLevel": 30,
+        "exits": [
+          {
+            "direction": "up",
+            "targetDungeon": "abyss",
+            "targetFloor": "abyss9",
+            "xpos": 79,
+            "ypos": 12,
+            "glyph": "<",
+            "color": "gray"
+          }
+        ],
+        "outside": true,
+        "xStart": 79,
+        "yStart": 12,
+        "floorColor": "purple",
+        "wallColor": "purple",
+        "layout": [
+          "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "111111111111111111111111111111111100111111111111111111111111111111111111111111111111111111",
+          "111111111111111111111111111111111111011111111111110111111111111111101111111111111111111111",
+          "111111111111111100111111111111111100000000000000000000000111111111010101111111111111111111",
+          "111111111111111011011011111110000000000000000220000000000000001110111011111111111111111111",
+          "111111111111111111100100010000000000000100000000000100000000000001111111111111111111111111",
+          "111111111111111111111111100000022000000010000000200000000022000000100100111111111111111111",
+          "111111111111111111011111000000000000000000000000200000000000000000011011011111111111111111",
+          "111111111111111110101001000020000010002200000000000220010000000000011111111111111111111111",
+          "111111111111111110110110000020000000000000000100000000000000002200001111111111111111111111",
+          "111111111111111111111110000000000000000000000000000000000000000000001111111111111111111111",
+          "111111111111111111111100000110000002200000000000000001000010000000000110011111111111111111",
+          "111111111111111100111100000001000000000000000000000000000000000100000001100110001111111111",
+          "111111111111111011000000000000000000020000000002200000220000000100000111111001111111111111",
+          "111111111111111110111110000002000000020000002000000000000002000010001111111111111111111111",
+          "111111111111111101111110000002000000000000002000000020001002000000000011111111111111111111",
+          "111111111111111111111101000000000000022000000000000020000000000220011100111111111111111111",
+          "111111111111111111111011000000001010000000000000100000000000200000011111011111111111111111",
+          "111111111111111111100111100000000100000000000000000000000000200000111111111111111111111111",
+          "111111111111111111011111110000000000000000000020000001000000000001010111111111111111111111",
+          "111111111111111111101111101110000000000000100020000000000000001111101011111111111111111111",
+          "111111111111111111111111011111111100000000000000000000000111111111111101111111111111111111",
+          "111111111111111111111111100111111111111111111111101111110110111111111011111111111111111111",
+          "111111111111111111111111111111111111111111111111111111111001111111111111111111111111111111",
+          "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        "mapKey": [
+          {
+            "id": 0,
+            "tile": "floor"
+          },
+          {
+            "id": 1,
+            "tile": "empty"
+          },
+          {
+            "id": 2,
+            "tile": "wall"
+          }
+        ],
+        "fixedSpawns": [
+          {
+            "name": "Q'thonian terror",
+            "count": 3,
+            "xPos": 25,
+            "yPos": 4,
+            "xVariance": 40,
+            "yVariance": 16
+          },
+          {
+            "name": "Q'thonian horror",
+            "count": 3,
+            "xPos": 25,
+            "yPos": 4,
+            "xVariance": 40,
+            "yVariance": 16
+          },
+          {
+            "name": "abyssal god",
+            "count": 1,
+            "xPos": 45,
+            "yPos": 12
+          }
+        ],
+        "traits": [ "fixedmap", "nospawns", "noitems", "notraps", "superColorful" ]
+      }
+    ]
+  }
+]

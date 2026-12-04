@@ -1,0 +1,2361 @@
+{
+  "shrimpling": {
+    "Complete": true,
+    "Kills": 65,
+    "Memories": [
+      "trait.openDoors",
+      "attribute.toughness",
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "attribute.perception",
+      "trait.erratic"
+    ]
+  },
+  "garden eel": {
+    "Complete": true,
+    "Kills": 63,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "trait.coward",
+      "attribute.toughness",
+      "attribute.strength",
+      "trait.passive"
+    ]
+  },
+  "salmon": {
+    "Complete": true,
+    "Kills": 30,
+    "Memories": [
+      "attribute.perception",
+      "attribute.strength",
+      "trait.resistCold",
+      "trait.predator",
+      "trait.weakHeat",
+      "attribute.vitality",
+      "attribute.willpower",
+      "trait.coward",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.intelligence"
+    ]
+  },
+  "zombie fish": {
+    "Complete": true,
+    "Kills": 60,
+    "Memories": [
+      "trait.weakHeat",
+      "attribute.toughness",
+      "trait.undead",
+      "attribute.perception",
+      "trait.inedible",
+      "trait.slow",
+      "attribute.vitality",
+      "attribute.willpower",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "attribute.strength"
+    ]
+  },
+  "cod": {
+    "Complete": true,
+    "Kills": 48,
+    "Memories": [
+      "attribute.strength",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.perception",
+      "attribute.dexterity"
+    ]
+  },
+  "clownfish": {
+    "Complete": true,
+    "Kills": 23,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.strength",
+      "trait.passive",
+      "attribute.dexterity",
+      "trait.ignorePoison",
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.vitality"
+    ]
+  },
+  "hunter starfish": {
+    "Complete": true,
+    "Kills": 65,
+    "Memories": [
+      "trait.split",
+      "attribute.vitality",
+      "trait.openDoors",
+      "attribute.willpower",
+      "attribute.dexterity",
+      "trait.predator",
+      "trait.ignoreBleed",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.intelligence",
+      "trait.regeneration",
+      "attribute.toughness"
+    ]
+  },
+  "zombie shrimpling": {
+    "Complete": true,
+    "Kills": 60,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.perception",
+      "trait.undead",
+      "trait.slow",
+      "attribute.toughness",
+      "trait.weakHeat",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.strength",
+      "attribute.willpower",
+      "trait.inedible"
+    ]
+  },
+  "whirligig beetle": {
+    "Complete": false,
+    "Kills": 36,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.willpower",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "trait.erratic",
+      "attribute.intelligence"
+    ]
+  },
+  "herring": {
+    "Complete": true,
+    "Kills": 55,
+    "Memories": [
+      "trait.teamwork",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.intelligence",
+      "attribute.vitality"
+    ]
+  },
+  "shrimpling raider": {
+    "Complete": true,
+    "Kills": 70,
+    "Memories": [
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "trait.erratic",
+      "attribute.willpower",
+      "ability.bloodAttack",
+      "attribute.vitality",
+      "trait.openDoors"
+    ]
+  },
+  "jellyfish": {
+    "Complete": false,
+    "Kills": 19,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.mindless"
+    ]
+  },
+  "sea cucumber": {
+    "Complete": false,
+    "Kills": 29,
+    "Memories": [
+      "attribute.willpower",
+      "trait.selfEviscerate",
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.strength"
+    ]
+  },
+  "crab cultist": {
+    "Complete": true,
+    "Kills": 61,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.intelligence",
+      "trait.openDoors",
+      "ability.bloodAttack",
+      "attribute.willpower"
+    ]
+  },
+  "ghost shrimpling": {
+    "Complete": true,
+    "Kills": 71,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.ignoreBleed",
+      "trait.erratic",
+      "attribute.vitality",
+      "attribute.willpower",
+      "trait.phasing",
+      "trait.ignorePoison",
+      "trait.coldDamage",
+      "attribute.intelligence",
+      "trait.inedible",
+      "attribute.perception"
+    ]
+  },
+  "sea worm": {
+    "Complete": true,
+    "Kills": 123,
+    "Memories": [
+      "attribute.vitality",
+      "trait.weakSalt",
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.willpower",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.intelligence"
+    ]
+  },
+  "zombie crab": {
+    "Complete": true,
+    "Kills": 60,
+    "Memories": [
+      "trait.weakHeat",
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "trait.mindless",
+      "trait.undead",
+      "attribute.willpower",
+      "trait.slow"
+    ]
+  },
+  "sea turtle": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "trait.slow",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "trait.hardShell",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "trait.weakCold",
+      "attribute.willpower",
+      "attribute.strength",
+      "trait.passive",
+      "attribute.perception"
+    ]
+  },
+  "whelk": {
+    "Complete": true,
+    "Kills": 21,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.willpower",
+      "trait.slow",
+      "attribute.vitality",
+      "trait.hardShell"
+    ]
+  },
+  "horseshoe crab": {
+    "Complete": true,
+    "Kills": 54,
+    "Memories": [
+      "trait.hardShell",
+      "trait.openDoors",
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "attribute.willpower"
+    ]
+  },
+  "starfish": {
+    "Complete": false,
+    "Kills": 11,
+    "Memories": [
+      "attribute.toughness"
+    ]
+  },
+  "tuna": {
+    "Complete": true,
+    "Kills": 27,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "trait.weakHeat",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.vitality"
+    ]
+  },
+  "hagfish": {
+    "Complete": true,
+    "Kills": 69,
+    "Memories": [
+      "attribute.willpower",
+      "trait.slime",
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "trait.inedible",
+      "trait.slimewalk",
+      "trait.coward",
+      "attribute.perception",
+      "trait.scavenger",
+      "attribute.strength"
+    ]
+  },
+  "lobster": {
+    "Complete": true,
+    "Kills": 23,
+    "Memories": [
+      "attribute.perception",
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.openDoors",
+      "attribute.intelligence",
+      "attribute.toughness"
+    ]
+  },
+  "sea anemone": {
+    "Complete": true,
+    "Kills": 35,
+    "Memories": [
+      "trait.immobile",
+      "attribute.dexterity",
+      "trait.ignorePoison",
+      "attribute.strength",
+      "attribute.perception",
+      "trait.mindless",
+      "attribute.vitality",
+      "trait.weakSalt",
+      "trait.regeneration",
+      "attribute.intelligence",
+      "trait.passive",
+      "ability.poisonAttack",
+      "attribute.willpower",
+      "attribute.toughness",
+      "trait.predator",
+      "trait.friend"
+    ]
+  },
+  "shambling seaweed": {
+    "Complete": false,
+    "Kills": 31,
+    "Memories": [
+      "trait.slow",
+      "attribute.willpower",
+      "attribute.vitality"
+    ]
+  },
+  "red salmon": {
+    "Complete": true,
+    "Kills": 23,
+    "Memories": [
+      "trait.resistCold",
+      "attribute.perception",
+      "ability.bloodAttack",
+      "trait.predator",
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.intelligence"
+    ]
+  },
+  "lamprey": {
+    "Complete": true,
+    "Kills": 26,
+    "Memories": [
+      "attribute.intelligence",
+      "ability.hook",
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.willpower",
+      "attribute.dexterity",
+      "attribute.toughness"
+    ]
+  },
+  "shrimpling spearfisher": {
+    "Complete": true,
+    "Kills": 20,
+    "Memories": [
+      "attribute.strength",
+      "attribute.perception",
+      "ability.rangedAttack",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "trait.openDoors",
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.intelligence"
+    ]
+  },
+  "flounder": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.perception",
+      "trait.lazy",
+      "attribute.toughness",
+      "attribute.strength",
+      "trait.stealthy",
+      "attribute.intelligence"
+    ]
+  },
+  "coconut crab": {
+    "Complete": false,
+    "Kills": 5,
+    "Memories": []
+  },
+  "calcite golem": {
+    "Complete": false,
+    "Kills": 47,
+    "Memories": [
+      "trait.openDoors",
+      "attribute.dexterity",
+      "trait.dropCalcite",
+      "trait.slow",
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.willpower",
+      "trait.ignoreBleed",
+      "attribute.strength"
+    ]
+  },
+  "selkie": {
+    "Complete": false,
+    "Kills": 14,
+    "Memories": [
+      "attribute.dexterity",
+      "trait.coward"
+    ]
+  },
+  "archerfish": {
+    "Complete": false,
+    "Kills": 17,
+    "Memories": [
+      "attribute.perception",
+      "trait.erratic",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "ability.rangedAttack",
+      "attribute.toughness",
+      "attribute.vitality"
+    ]
+  },
+  "needlefish": {
+    "Complete": false,
+    "Kills": 65,
+    "Memories": [
+      "attribute.toughness",
+      "trait.fast",
+      "ability.piercingAttack",
+      "attribute.strength",
+      "ability.bloodAttack",
+      "trait.blitz",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.perception"
+    ]
+  },
+  "Abyssal Priest": {
+    "Complete": true,
+    "Kills": 17,
+    "Memories": [
+      "ability.coldBolt",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "trait.inedible",
+      "trait.epicDrop",
+      "trait.resistCold",
+      "attribute.strength",
+      "trait.friend",
+      "trait.openDoors",
+      "attribute.perception",
+      "attribute.dexterity",
+      "trait.boss",
+      "trait.niceDrop",
+      "attribute.toughness",
+      "trait.bounty"
+    ]
+  },
+  "octopus": {
+    "Complete": true,
+    "Kills": 30,
+    "Memories": [
+      "ability.piercingAttack",
+      "attribute.dexterity",
+      "attribute.perception",
+      "trait.ink",
+      "attribute.vitality",
+      "trait.coward",
+      "trait.openDoors",
+      "attribute.strength",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "attribute.willpower",
+      "trait.predator"
+    ]
+  },
+  "skeletal eel": {
+    "Complete": true,
+    "Kills": 33,
+    "Memories": [
+      "trait.ignoreBleed",
+      "trait.ignorePoison",
+      "trait.inedible",
+      "attribute.dexterity",
+      "ability.hook",
+      "trait.weakCold",
+      "attribute.toughness",
+      "trait.undead",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.perception"
+    ]
+  },
+  "zombie lobster": {
+    "Complete": true,
+    "Kills": 27,
+    "Memories": [
+      "trait.weakHeat",
+      "trait.slow",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "trait.inedible",
+      "trait.undead",
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.perception"
+    ]
+  },
+  "kelpwalker": {
+    "Complete": false,
+    "Kills": 44,
+    "Memories": [
+      "trait.weakHeat",
+      "attribute.perception",
+      "trait.disguise",
+      "attribute.intelligence",
+      "attribute.toughness"
+    ]
+  },
+  "giant clam": {
+    "Complete": false,
+    "Kills": 41,
+    "Memories": [
+      "attribute.perception",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.willpower",
+      "trait.dropPearl",
+      "attribute.toughness",
+      "trait.slow",
+      "attribute.dexterity"
+    ]
+  },
+  "common squid": {
+    "Complete": true,
+    "Kills": 33,
+    "Memories": [
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.perception",
+      "trait.ink",
+      "attribute.willpower",
+      "trait.coward",
+      "trait.predator",
+      "trait.openDoors"
+    ]
+  },
+  "matamalu": {
+    "Complete": true,
+    "Kills": 29,
+    "Memories": [
+      "attribute.intelligence",
+      "ability.poisonAttack",
+      "attribute.dexterity",
+      "trait.mindless",
+      "trait.regeneration",
+      "ability.sting",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.willpower",
+      "trait.immobile",
+      "attribute.vitality",
+      "trait.weakSalt",
+      "attribute.strength"
+    ]
+  },
+  "shrimpling husk": {
+    "Complete": true,
+    "Kills": 32,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.willpower",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.vitality",
+      "trait.inedible",
+      "trait.mindless",
+      "trait.openDoors",
+      "attribute.strength"
+    ]
+  },
+  "geoduck": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "ability.saltBolt",
+      "trait.hardShell",
+      "attribute.intelligence",
+      "trait.lazy"
+    ]
+  },
+  "ghost eel": {
+    "Complete": false,
+    "Kills": 62,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "trait.inedible",
+      "trait.phasing",
+      "trait.coldDamage",
+      "trait.undead",
+      "attribute.perception",
+      "trait.ignoreBleed",
+      "attribute.strength"
+    ]
+  },
+  "electric eel": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "trait.immuneShock",
+      "ability.shock",
+      "attribute.perception",
+      "trait.inedible"
+    ]
+  },
+  "stingray": {
+    "Complete": false,
+    "Kills": 40,
+    "Memories": [
+      "attribute.vitality",
+      "ability.sting",
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "trait.elitePotential"
+    ]
+  },
+  "sea ant": {
+    "Complete": true,
+    "Kills": 251,
+    "Memories": [
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.perception",
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "trait.erratic"
+    ]
+  },
+  "bull kelpwalker": {
+    "Complete": false,
+    "Kills": 32,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.disguise",
+      "attribute.toughness",
+      "trait.ignoreBleed"
+    ]
+  },
+  "man o' war": {
+    "Complete": false,
+    "Kills": 33,
+    "Memories": [
+      "trait.ignoreBleed",
+      "ability.sting",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.willpower"
+    ]
+  },
+  "naiad": {
+    "Complete": false,
+    "Kills": 43,
+    "Memories": [
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "ability.confuse",
+      "trait.openDoors",
+      "attribute.willpower",
+      "attribute.perception"
+    ]
+  },
+  "tusk shell": {
+    "Complete": true,
+    "Kills": 20,
+    "Memories": [
+      "trait.slow",
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.passive",
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.willpower"
+    ]
+  },
+  "risen molt": {
+    "Complete": true,
+    "Kills": 22,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.perception",
+      "trait.hardShell",
+      "trait.openDoors",
+      "attribute.willpower",
+      "trait.mindless",
+      "attribute.intelligence",
+      "attribute.strength",
+      "attribute.dexterity"
+    ]
+  },
+  "giant barnacle": {
+    "Complete": true,
+    "Kills": 20,
+    "Memories": [
+      "attribute.strength",
+      "trait.hardShell",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "attribute.perception",
+      "trait.slow",
+      "attribute.willpower"
+    ]
+  },
+  "crab ghost": {
+    "Complete": false,
+    "Kills": 65,
+    "Memories": [
+      "trait.inedible",
+      "attribute.strength",
+      "trait.coldDamage",
+      "trait.ignoreBleed",
+      "trait.phasing",
+      "ability.drainStrength",
+      "attribute.toughness",
+      "attribute.vitality",
+      "trait.ignorePoison",
+      "attribute.perception",
+      "attribute.willpower",
+      "trait.undead",
+      "attribute.intelligence"
+    ]
+  },
+  "coral mind": {
+    "Complete": false,
+    "Kills": 24,
+    "Memories": [
+      "attribute.strength",
+      "trait.immobile"
+    ]
+  },
+  "ghost lobster": {
+    "Complete": false,
+    "Kills": 54,
+    "Memories": [
+      "attribute.strength",
+      "attribute.willpower",
+      "trait.coldDamage",
+      "attribute.toughness",
+      "trait.ignorePoison",
+      "trait.inedible",
+      "trait.ignoreBleed",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.perception"
+    ]
+  },
+  "triton snail": {
+    "Complete": true,
+    "Kills": 32,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "trait.predator",
+      "trait.slow",
+      "trait.weakSalt",
+      "ability.paralyze",
+      "attribute.dexterity",
+      "trait.hardShell",
+      "attribute.strength",
+      "attribute.willpower",
+      "attribute.perception"
+    ]
+  },
+  "vampire lamprey": {
+    "Complete": false,
+    "Kills": 34,
+    "Memories": [
+      "attribute.perception",
+      "attribute.vitality",
+      "ability.drainLife",
+      "attribute.dexterity",
+      "ability.hook",
+      "attribute.willpower"
+    ]
+  },
+  "shambling kombu": {
+    "Complete": false,
+    "Kills": 22,
+    "Memories": [
+      "trait.slow",
+      "attribute.perception"
+    ]
+  },
+  "box jellyfish": {
+    "Complete": false,
+    "Kills": 26,
+    "Memories": [
+      "ability.poisonAttack",
+      "trait.ignoreBleed",
+      "trait.slow",
+      "attribute.perception",
+      "attribute.strength"
+    ]
+  },
+  "vampire crab": {
+    "Complete": false,
+    "Kills": 43,
+    "Memories": [
+      "trait.inedible",
+      "attribute.willpower",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.vitality",
+      "ability.drainLife",
+      "attribute.dexterity",
+      "attribute.toughness"
+    ]
+  },
+  "coral golem": {
+    "Complete": false,
+    "Kills": 58,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.perception",
+      "trait.slow",
+      "attribute.strength",
+      "trait.ignorePoison",
+      "trait.dropCoralium",
+      "attribute.vitality",
+      "trait.ignoreBleed",
+      "trait.regeneration",
+      "attribute.willpower"
+    ]
+  },
+  "Forsaken Automaton": {
+    "Complete": false,
+    "Kills": 17,
+    "Memories": [
+      "attribute.vitality",
+      "trait.ignoreBleed",
+      "trait.mindless",
+      "attribute.willpower",
+      "ability.bash",
+      "trait.shockDamage",
+      "trait.inedible",
+      "trait.epicDrop",
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "trait.weakShock",
+      "ability.magneticBlast",
+      "attribute.perception",
+      "trait.boss",
+      "attribute.intelligence",
+      "trait.ignorePoison"
+    ]
+  },
+  "barracuda": {
+    "Complete": true,
+    "Kills": 42,
+    "Memories": [
+      "ability.piercingAttack",
+      "trait.weakHeat",
+      "trait.resistSalt",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.strength",
+      "trait.predator",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.willpower"
+    ]
+  },
+  "barracuda spearfisher": {
+    "Complete": true,
+    "Kills": 70,
+    "Memories": [
+      "attribute.strength",
+      "attribute.toughness",
+      "ability.rangedAttack",
+      "attribute.vitality",
+      "trait.predator",
+      "trait.resistSalt",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "trait.weakHeat",
+      "attribute.dexterity",
+      "attribute.perception"
+    ]
+  },
+  "king triton snail": {
+    "Complete": false,
+    "Kills": 17,
+    "Memories": [
+      "attribute.toughness",
+      "ability.grab",
+      "attribute.dexterity"
+    ]
+  },
+  "Barracuda Warlock": {
+    "Complete": false,
+    "Kills": 13,
+    "Memories": [
+      "trait.resistStun",
+      "attribute.vitality",
+      "trait.boss",
+      "attribute.strength",
+      "attribute.willpower",
+      "trait.openDoors",
+      "trait.resistSalt",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "trait.inedible",
+      "ability.blinkRandom",
+      "ability.blinkPlayer"
+    ]
+  },
+  "pufferfish": {
+    "Complete": true,
+    "Kills": 19,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.strength",
+      "attribute.intelligence",
+      "trait.puff",
+      "attribute.perception",
+      "attribute.vitality"
+    ]
+  },
+  "moray eel": {
+    "Complete": true,
+    "Kills": 24,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.vitality",
+      "trait.stealthy",
+      "attribute.dexterity",
+      "attribute.perception",
+      "attribute.strength",
+      "trait.predator",
+      "ability.bloodAttack",
+      "attribute.intelligence",
+      "ability.piercingAttack",
+      "attribute.toughness"
+    ]
+  },
+  "nautilus": {
+    "Complete": true,
+    "Kills": 27,
+    "Memories": [
+      "trait.openDoors",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "trait.hardShell",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.perception",
+      "trait.scavenger"
+    ]
+  },
+  "lionfish": {
+    "Complete": true,
+    "Kills": 20,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.perception",
+      "ability.poisonAttack",
+      "attribute.toughness",
+      "trait.inedible",
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.dexterity"
+    ]
+  },
+  "jumbo squid": {
+    "Complete": true,
+    "Kills": 26,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.dexterity",
+      "trait.coward",
+      "attribute.toughness",
+      "trait.rainbow",
+      "attribute.vitality",
+      "trait.predator",
+      "attribute.intelligence",
+      "trait.openDoors",
+      "attribute.perception",
+      "attribute.strength",
+      "trait.ink"
+    ]
+  },
+  "algae golem": {
+    "Complete": false,
+    "Kills": 45,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.toughness",
+      "trait.openDoors",
+      "attribute.perception",
+      "trait.ignoreBleed",
+      "trait.ignorePoison",
+      "attribute.strength",
+      "trait.weakCold",
+      "attribute.willpower"
+    ]
+  },
+  "runic barnacle": {
+    "Complete": false,
+    "Kills": 45,
+    "Memories": [
+      "trait.slow",
+      "trait.passive",
+      "ability.blink",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.willpower"
+    ]
+  },
+  "octopus mage": {
+    "Complete": true,
+    "Kills": 33,
+    "Memories": [
+      "ability.saltBolt",
+      "ability.blinkRandom",
+      "trait.coward",
+      "ability.heal",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "trait.openDoors",
+      "attribute.willpower",
+      "attribute.perception",
+      "trait.predator",
+      "trait.ink",
+      "attribute.strength"
+    ]
+  },
+  "sacoglossa": {
+    "Complete": true,
+    "Kills": 167,
+    "Memories": [
+      "attribute.willpower",
+      "trait.lightLover",
+      "attribute.perception",
+      "attribute.strength",
+      "trait.luminous",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.erratic",
+      "trait.weakSalt"
+    ]
+  },
+  "lobster knight": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "attribute.vitality",
+      "trait.openDoors",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.toughness",
+      "attribute.perception"
+    ]
+  },
+  "mimic octopus": {
+    "Complete": false,
+    "Kills": 12,
+    "Memories": [
+      "trait.rainbow"
+    ]
+  },
+  "umibozu": {
+    "Complete": false,
+    "Kills": 22,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.strength",
+      "attribute.perception",
+      "trait.openDoors",
+      "attribute.intelligence",
+      "attribute.willpower",
+      "attribute.toughness"
+    ]
+  },
+  "riftia": {
+    "Complete": false,
+    "Kills": 28,
+    "Memories": [
+      "attribute.vitality",
+      "trait.resistHeat"
+    ]
+  },
+  "thermal dragon": {
+    "Complete": false,
+    "Kills": 32,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.niceDrop",
+      "trait.bashDoors"
+    ]
+  },
+  "constellationfish": {
+    "Complete": true,
+    "Kills": 28,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.split",
+      "trait.openDoors",
+      "attribute.perception",
+      "attribute.strength",
+      "trait.regeneration",
+      "attribute.dexterity",
+      "trait.ignoreBleed",
+      "ability.confuse",
+      "ability.coldBolt",
+      "attribute.willpower",
+      "attribute.intelligence"
+    ]
+  },
+  "shrimpling siren": {
+    "Complete": false,
+    "Kills": 36,
+    "Memories": [
+      "attribute.vitality",
+      "ability.saltBolt",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.toughness"
+    ]
+  },
+  "mermaid": {
+    "Complete": false,
+    "Kills": 23,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.intelligence",
+      "trait.greedy",
+      "attribute.toughness"
+    ]
+  },
+  "pelagic dragon": {
+    "Complete": false,
+    "Kills": 24,
+    "Memories": [
+      "ability.coldBreath",
+      "attribute.toughness"
+    ]
+  },
+  "seahorse": {
+    "Complete": true,
+    "Kills": 20,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.scavenger",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.toughness",
+      "trait.passive",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.perception"
+    ]
+  },
+  "lobster scout": {
+    "Complete": true,
+    "Kills": 21,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.perception",
+      "attribute.vitality",
+      "trait.coward",
+      "attribute.toughness",
+      "trait.openDoors",
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.intelligence"
+    ]
+  },
+  "swordfish": {
+    "Complete": true,
+    "Kills": 22,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.vitality",
+      "ability.piercingAttack",
+      "attribute.strength",
+      "trait.blitz",
+      "trait.weakHeat",
+      "attribute.perception",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "attribute.dexterity"
+    ]
+  },
+  "ichthyosaur": {
+    "Complete": false,
+    "Kills": 86,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.strength",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.willpower",
+      "trait.weakCold"
+    ]
+  },
+  "crab ronin": {
+    "Complete": false,
+    "Kills": 12,
+    "Memories": [
+      "attribute.perception",
+      "ability.piercingAttack"
+    ]
+  },
+  "oarfish": {
+    "Complete": false,
+    "Kills": 17,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.dexterity",
+      "trait.inedible"
+    ]
+  },
+  "crown-of-thorns": {
+    "Complete": true,
+    "Kills": 34,
+    "Memories": [
+      "trait.regeneration",
+      "attribute.strength",
+      "trait.feedback",
+      "trait.coward",
+      "trait.ignoreBleed",
+      "ability.bloodAttack",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "trait.openDoors",
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.selfEviscerate",
+      "attribute.intelligence",
+      "attribute.perception"
+    ]
+  },
+  "lobster husk": {
+    "Complete": true,
+    "Kills": 27,
+    "Memories": [
+      "attribute.toughness",
+      "trait.inedible",
+      "trait.ignorePoison",
+      "trait.mindless",
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.vitality",
+      "trait.openDoors",
+      "trait.ignoreBleed",
+      "attribute.willpower",
+      "attribute.dexterity"
+    ]
+  },
+  "blobfish": {
+    "Complete": true,
+    "Kills": 25,
+    "Memories": [
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.stealthy",
+      "attribute.willpower",
+      "attribute.strength",
+      "attribute.dexterity",
+      "trait.erratic",
+      "trait.lazy",
+      "trait.slow",
+      "attribute.intelligence"
+    ]
+  },
+  "volcanic snail": {
+    "Complete": true,
+    "Kills": 29,
+    "Memories": [
+      "trait.passive",
+      "attribute.intelligence",
+      "trait.resistHeat",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "trait.weakSalt",
+      "trait.hardShell",
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.heatDamage",
+      "trait.slow",
+      "attribute.strength"
+    ]
+  },
+  "Elder Thermal Wyrm": {
+    "Complete": false,
+    "Kills": 14,
+    "Memories": [
+      "trait.resistHeat",
+      "attribute.vitality",
+      "attribute.strength",
+      "trait.resistStun",
+      "attribute.toughness",
+      "attribute.perception",
+      "attribute.dexterity",
+      "trait.weakCold",
+      "trait.boss",
+      "trait.epicDrop",
+      "trait.bashDoors",
+      "ability.bloodAttack",
+      "trait.friend",
+      "attribute.willpower"
+    ]
+  },
+  "lobster lord": {
+    "Complete": false,
+    "Kills": 7,
+    "Memories": []
+  },
+  "nereid": {
+    "Complete": false,
+    "Kills": 15,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.willpower",
+      "trait.resistStun"
+    ]
+  },
+  "tanystropheus": {
+    "Complete": false,
+    "Kills": 41,
+    "Memories": [
+      "trait.weakCold",
+      "attribute.dexterity",
+      "trait.predator"
+    ]
+  },
+  "Elder Pelagic Wyrm": {
+    "Complete": false,
+    "Kills": 14,
+    "Memories": [
+      "attribute.dexterity",
+      "ability.bloodAttack",
+      "attribute.strength",
+      "trait.epicDrop",
+      "trait.inedible",
+      "trait.resistCold",
+      "attribute.intelligence",
+      "trait.resistStun",
+      "attribute.willpower",
+      "attribute.perception",
+      "ability.coldBreath",
+      "trait.bashDoors",
+      "ability.piercingAttack",
+      "trait.weakHeat"
+    ]
+  },
+  "devil ray": {
+    "Complete": false,
+    "Kills": 26,
+    "Memories": [
+      "attribute.willpower",
+      "trait.bashDoors",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.strength"
+    ]
+  },
+  "hammerhead shark": {
+    "Complete": true,
+    "Kills": 22,
+    "Memories": [
+      "trait.predator",
+      "trait.bashDoors",
+      "attribute.strength",
+      "attribute.vitality",
+      "attribute.intelligence",
+      "trait.bloodSense",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "attribute.toughness",
+      "attribute.perception"
+    ]
+  },
+  "giant kelpwalker": {
+    "Complete": false,
+    "Kills": 20,
+    "Memories": [
+      "attribute.perception",
+      "trait.weakHeat"
+    ]
+  },
+  "spiny seahorse": {
+    "Complete": false,
+    "Kills": 18,
+    "Memories": [
+      "trait.scavenger",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "trait.passive",
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.toughness"
+    ]
+  },
+  "blowfish": {
+    "Complete": false,
+    "Kills": 13,
+    "Memories": [
+      "trait.puff",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.willpower",
+      "attribute.perception",
+      "attribute.vitality"
+    ]
+  },
+  "hydraiad": {
+    "Complete": false,
+    "Kills": 18,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.perception",
+      "trait.openDoors"
+    ]
+  },
+  "giant anemone": {
+    "Complete": false,
+    "Kills": 21,
+    "Memories": [
+      "ability.paralyze",
+      "trait.regeneration",
+      "attribute.dexterity",
+      "attribute.vitality"
+    ]
+  },
+  "giant lamprey": {
+    "Complete": true,
+    "Kills": 21,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "trait.predator",
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.willpower",
+      "ability.hook"
+    ]
+  },
+  "Acarcinean soldier": {
+    "Complete": true,
+    "Kills": 74,
+    "Memories": [
+      "attribute.dexterity",
+      "trait.openDoors",
+      "attribute.perception",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.strength",
+      "attribute.vitality",
+      "trait.teamwork",
+      "attribute.willpower"
+    ]
+  },
+  "volcanic golem": {
+    "Complete": false,
+    "Kills": 18,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.ignoreBleed",
+      "attribute.toughness"
+    ]
+  },
+  "halibut": {
+    "Complete": false,
+    "Kills": 11,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.perception",
+      "attribute.willpower",
+      "attribute.strength",
+      "trait.stealthy"
+    ]
+  },
+  "sea lion": {
+    "Complete": false,
+    "Kills": 21,
+    "Memories": [
+      "attribute.perception",
+      "attribute.vitality",
+      "trait.bashDoors",
+      "attribute.dexterity",
+      "trait.predator",
+      "attribute.intelligence",
+      "trait.dropClams",
+      "attribute.willpower",
+      "attribute.strength",
+      "trait.elitePotential"
+    ]
+  },
+  "snapping turtle": {
+    "Complete": false,
+    "Kills": 22,
+    "Memories": [
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.intelligence",
+      "attribute.vitality"
+    ]
+  },
+  "thresher shark": {
+    "Complete": true,
+    "Kills": 24,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.bashDoors",
+      "attribute.willpower",
+      "attribute.intelligence",
+      "trait.predator",
+      "ability.bash",
+      "trait.friend",
+      "attribute.perception"
+    ]
+  },
+  "lobster shaman": {
+    "Complete": false,
+    "Kills": 16,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.perception",
+      "attribute.strength"
+    ]
+  },
+  "manta ray": {
+    "Complete": false,
+    "Kills": 6,
+    "Memories": [
+      "attribute.intelligence"
+    ]
+  },
+  "coral walker": {
+    "Complete": false,
+    "Kills": 20,
+    "Memories": [
+      "trait.ignorePoison",
+      "trait.erratic"
+    ]
+  },
+  "Acarcinean magus": {
+    "Complete": false,
+    "Kills": 48,
+    "Memories": [
+      "attribute.dexterity",
+      "ability.coldBolt",
+      "ability.blinkRandom",
+      "attribute.vitality",
+      "attribute.strength",
+      "trait.openDoors",
+      "ability.confuse",
+      "attribute.perception",
+      "attribute.intelligence"
+    ]
+  },
+  "icy blobfish": {
+    "Complete": false,
+    "Kills": 13,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.stealthy"
+    ]
+  },
+  "electric ray": {
+    "Complete": true,
+    "Kills": 125,
+    "Memories": [
+      "attribute.strength",
+      "trait.inedible",
+      "attribute.vitality",
+      "attribute.toughness",
+      "trait.shockDamage",
+      "attribute.willpower",
+      "attribute.perception",
+      "attribute.dexterity",
+      "trait.immuneShock",
+      "ability.shock",
+      "attribute.intelligence"
+    ]
+  },
+  "great white shark": {
+    "Complete": false,
+    "Kills": 20,
+    "Memories": [
+      "trait.bloodSense",
+      "attribute.toughness",
+      "attribute.dexterity",
+      "ability.piercingAttack",
+      "attribute.perception",
+      "trait.bashDoors",
+      "trait.predator",
+      "attribute.intelligence",
+      "trait.elitePotential",
+      "ability.bloodAttack"
+    ]
+  },
+  "Acarcinean high priest": {
+    "Complete": false,
+    "Kills": 11,
+    "Memories": [
+      "trait.boss",
+      "attribute.willpower",
+      "ability.shockBreath",
+      "ability.shock",
+      "attribute.dexterity",
+      "attribute.perception",
+      "attribute.strength",
+      "trait.resistStun",
+      "trait.inedible",
+      "attribute.intelligence",
+      "attribute.vitality"
+    ]
+  },
+  "anomalocaris": {
+    "Complete": false,
+    "Kills": 18,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.toughness"
+    ]
+  },
+  "shambling dulse": {
+    "Complete": false,
+    "Kills": 11,
+    "Memories": [
+      "attribute.intelligence"
+    ]
+  },
+  "leviathan fry": {
+    "Complete": false,
+    "Kills": 24,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.intelligence",
+      "attribute.toughness",
+      "ability.bash",
+      "trait.predator",
+      "attribute.willpower"
+    ]
+  },
+  "ghost shark": {
+    "Complete": false,
+    "Kills": 16,
+    "Memories": [
+      "attribute.strength",
+      "attribute.dexterity",
+      "attribute.intelligence"
+    ]
+  },
+  "plankton plague": {
+    "Complete": true,
+    "Kills": 392,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.vitality",
+      "attribute.perception",
+      "attribute.intelligence",
+      "trait.erratic",
+      "attribute.dexterity",
+      "attribute.strength",
+      "trait.ignoreBleed",
+      "ability.poisonAttack",
+      "attribute.toughness",
+      "trait.reproduce"
+    ]
+  },
+  "leviathan": {
+    "Complete": false,
+    "Kills": 9,
+    "Memories": [
+      "attribute.willpower"
+    ]
+  },
+  "dire dolphin": {
+    "Complete": false,
+    "Kills": 15,
+    "Memories": [
+      "trait.predator",
+      "attribute.perception",
+      "attribute.strength",
+      "attribute.toughness",
+      "trait.bashDoors",
+      "attribute.intelligence",
+      "trait.elitePotential"
+    ]
+  },
+  "great hagfish": {
+    "Complete": false,
+    "Kills": 20,
+    "Memories": [
+      "attribute.willpower",
+      "trait.slimewalk",
+      "attribute.intelligence",
+      "attribute.dexterity"
+    ]
+  },
+  "aragonite golem": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "lava elemental": {
+    "Complete": false,
+    "Kills": 9,
+    "Memories": []
+  },
+  "Acarcinean commander": {
+    "Complete": false,
+    "Kills": 37,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.perception",
+      "trait.hardShell",
+      "attribute.willpower",
+      "attribute.strength"
+    ]
+  },
+  "Acarcinean priest": {
+    "Complete": false,
+    "Kills": 38,
+    "Memories": [
+      "ability.heal",
+      "attribute.willpower",
+      "trait.openDoors",
+      "attribute.perception",
+      "attribute.dexterity",
+      "attribute.toughness",
+      "attribute.vitality"
+    ]
+  },
+  "Acarcinean emperor": {
+    "Complete": false,
+    "Kills": 14,
+    "Memories": [
+      "ability.saltBreath",
+      "attribute.perception",
+      "attribute.toughness",
+      "trait.resistStun",
+      "trait.fast",
+      "trait.boss",
+      "trait.epicDrop",
+      "attribute.vitality",
+      "trait.resistSalt",
+      "ability.summonAcarcineans",
+      "trait.openDoors",
+      "trait.hardShell",
+      "attribute.willpower",
+      "trait.vigil"
+    ]
+  },
+  "bottlenose dolphin": {
+    "Complete": false,
+    "Kills": 15,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.strength",
+      "trait.bloodSense",
+      "attribute.willpower",
+      "trait.predator",
+      "trait.bashDoors",
+      "attribute.perception"
+    ]
+  },
+  "ocean sunfish": {
+    "Complete": false,
+    "Kills": 4,
+    "Memories": [
+      "trait.erratic",
+      "attribute.toughness"
+    ]
+  },
+  "dire plankton": {
+    "Complete": false,
+    "Kills": 488,
+    "Memories": [
+      "attribute.perception",
+      "trait.erratic",
+      "attribute.intelligence",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "attribute.willpower",
+      "attribute.strength"
+    ]
+  },
+  "kraken fry": {
+    "Complete": true,
+    "Kills": 30,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.toughness",
+      "attribute.willpower",
+      "trait.regeneration",
+      "attribute.perception",
+      "ability.grab",
+      "attribute.dexterity",
+      "attribute.intelligence",
+      "attribute.strength"
+    ]
+  },
+  "salt elemental": {
+    "Complete": false,
+    "Kills": 17,
+    "Memories": [
+      "attribute.perception"
+    ]
+  },
+  "nudibranch": {
+    "Complete": false,
+    "Kills": 23,
+    "Memories": [
+      "ability.poisonAttack",
+      "attribute.dexterity",
+      "attribute.strength",
+      "attribute.perception",
+      "trait.erratic",
+      "attribute.vitality",
+      "attribute.toughness"
+    ]
+  },
+  "boiling blobfish": {
+    "Complete": false,
+    "Kills": 15,
+    "Memories": [
+      "trait.heatDamage",
+      "attribute.toughness",
+      "trait.erratic"
+    ]
+  },
+  "bristlemouth": {
+    "Complete": false,
+    "Kills": 36,
+    "Memories": [
+      "trait.luminous",
+      "ability.hook",
+      "attribute.vitality",
+      "attribute.strength",
+      "attribute.perception",
+      "attribute.dexterity"
+    ]
+  },
+  "vampire squid": {
+    "Complete": false,
+    "Kills": 16,
+    "Memories": [
+      "attribute.willpower",
+      "attribute.dexterity",
+      "trait.undead"
+    ]
+  },
+  "plesiosaurus": {
+    "Complete": false,
+    "Kills": 23,
+    "Memories": [
+      "trait.bashDoors",
+      "attribute.perception",
+      "attribute.vitality",
+      "attribute.dexterity",
+      "trait.predator",
+      "attribute.toughness",
+      "attribute.strength",
+      "attribute.intelligence",
+      "trait.weakCold",
+      "attribute.willpower",
+      "trait.elitePotential"
+    ]
+  },
+  "spider crab": {
+    "Complete": true,
+    "Kills": 23,
+    "Memories": [
+      "attribute.perception",
+      "attribute.vitality",
+      "trait.openDoors",
+      "ability.blink",
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.dexterity",
+      "attribute.strength",
+      "attribute.willpower"
+    ]
+  },
+  "sea ant queen": {
+    "Complete": false,
+    "Kills": 12,
+    "Memories": [
+      "attribute.perception"
+    ]
+  },
+  "allonautilus": {
+    "Complete": false,
+    "Kills": 34,
+    "Memories": [
+      "trait.hardShell",
+      "attribute.toughness",
+      "attribute.vitality",
+      "trait.openDoors",
+      "attribute.intelligence",
+      "attribute.willpower"
+    ]
+  },
+  "seal": {
+    "Complete": false,
+    "Kills": 22,
+    "Memories": [
+      "attribute.toughness",
+      "attribute.intelligence",
+      "attribute.perception",
+      "trait.bashDoors",
+      "ability.bash",
+      "attribute.strength",
+      "attribute.dexterity",
+      "trait.predator",
+      "attribute.willpower",
+      "attribute.vitality",
+      "trait.elitePotential"
+    ]
+  },
+  "giant turtle": {
+    "Complete": false,
+    "Kills": 10,
+    "Memories": [
+      "attribute.perception",
+      "trait.passive"
+    ]
+  },
+  "stone elemental": {
+    "Complete": false,
+    "Kills": 12,
+    "Memories": [
+      "trait.mindless"
+    ]
+  },
+  "orca": {
+    "Complete": false,
+    "Kills": 25,
+    "Memories": [
+      "ability.piercingAttack",
+      "trait.elitePotential"
+    ]
+  },
+  "wobbegong shark": {
+    "Complete": false,
+    "Kills": 13,
+    "Memories": [
+      "ability.piercingAttack",
+      "attribute.intelligence"
+    ]
+  },
+  "odobenocetops": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": []
+  },
+  "mantis shrimpling": {
+    "Complete": false,
+    "Kills": 9,
+    "Memories": [
+      "ability.pistol"
+    ]
+  },
+  "isopod": {
+    "Complete": false,
+    "Kills": 6,
+    "Memories": [
+      "attribute.strength",
+      "attribute.dexterity",
+      "trait.erratic"
+    ]
+  },
+  "leafy seadragon": {
+    "Complete": false,
+    "Kills": 7,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.intelligence",
+      "trait.passive"
+    ]
+  },
+  "cleaner mimic": {
+    "Complete": false,
+    "Kills": 4,
+    "Memories": []
+  },
+  "cleaner wrasse": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": []
+  },
+  "crab farmer": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "shrimpling chieftain": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": []
+  },
+  "uminyudo": {
+    "Complete": false,
+    "Kills": 7,
+    "Memories": [
+      "attribute.strength"
+    ]
+  },
+  "crab necromancer": {
+    "Complete": false,
+    "Kills": 8,
+    "Memories": [
+      "attribute.perception"
+    ]
+  },
+  "two-headed oarfish": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": []
+  },
+  "streamer fish": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": []
+  },
+  "mutant salmon": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "attribute.vitality",
+      "attribute.toughness"
+    ]
+  },
+  "Megalodon": {
+    "Complete": false,
+    "Kills": 6,
+    "Memories": [
+      "attribute.intelligence",
+      "trait.epicDrop",
+      "ability.piercingAttack",
+      "trait.relentless",
+      "trait.bounty",
+      "ability.bash"
+    ]
+  },
+  "giant squid": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": []
+  },
+  "swift seahorse": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "attribute.dexterity",
+      "trait.epicDrop"
+    ]
+  },
+  "kraken": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": []
+  },
+  "pelagium golem": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "vampire king": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.vitality"
+    ]
+  },
+  "enslaved giant turtle": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": [
+      "trait.weakCold",
+      "attribute.willpower",
+      "trait.slow"
+    ]
+  },
+  "giant lobster": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": [
+      "attribute.intelligence"
+    ]
+  },
+  "abyssal thing": {
+    "Complete": false,
+    "Kills": 6,
+    "Memories": [
+      "attribute.dexterity",
+      "attribute.strength",
+      "attribute.vitality"
+    ]
+  },
+  "abyss worm": {
+    "Complete": false,
+    "Kills": 11,
+    "Memories": []
+  },
+  "dragonfish": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": [
+      "attribute.strength"
+    ]
+  },
+  "viperfish": {
+    "Complete": false,
+    "Kills": 3,
+    "Memories": []
+  },
+  "abyssal ray": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": [
+      "attribute.toughness"
+    ]
+  },
+  "giant sea louse": {
+    "Complete": false,
+    "Kills": 7,
+    "Memories": [
+      "attribute.vitality"
+    ]
+  },
+  "Q'thonian horror": {
+    "Complete": false,
+    "Kills": 13,
+    "Memories": [
+      "attribute.toughness",
+      "trait.bashDoors",
+      "attribute.vitality",
+      "ability.heatBreath",
+      "attribute.dexterity",
+      "attribute.intelligence"
+    ]
+  },
+  "shrimpling champion": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "ability.pistol",
+      "trait.openDoors"
+    ]
+  },
+  "Q'thonian terror": {
+    "Complete": false,
+    "Kills": 15,
+    "Memories": [
+      "attribute.intelligence",
+      "attribute.toughness",
+      "ability.coldBreath",
+      "trait.immuneCold",
+      "trait.regeneration",
+      "ability.deathRay",
+      "attribute.dexterity"
+    ]
+  },
+  "crab bounty hunter": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "trait.epicDrop",
+      "ability.bloodAttack"
+    ]
+  },
+  "armored leviathan": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "abyssal god": {
+    "Complete": false,
+    "Kills": 2,
+    "Memories": [
+      "ability.summonQthonians",
+      "ability.polyStatus"
+    ]
+  },
+  "crab merchant": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "anglerfish": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "giant octopus": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "jeweled clam": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": []
+  },
+  "swordfish saint": {
+    "Complete": false,
+    "Kills": 1,
+    "Memories": [
+      "attribute.strength"
+    ]
+  }
+}

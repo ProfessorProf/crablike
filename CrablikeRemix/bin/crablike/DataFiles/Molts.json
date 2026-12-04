@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Shield Bash",
+    "className": "Guardian",
+    "moltRank": 1,
+    "trait": "shieldbash",
+    "message": "Your Bash now has a chance to stun when holding a shield.",
+    "description": "While holding a shield, your Bash has a chance to stun the target for 1d3 turns."
+  },
+  {
+    "name": "Whirlwind",
+    "className": "Guardian",
+    "moltRank": 2,
+    "ability": "Whirlwind"
+  },
+  {
+    "name": "Counter Bash",
+    "className": "Guardian",
+    "moltRank": 3,
+    "trait": "counter",
+    "message": "You now automatically shield bash attackers when energy is full.",
+    "description": "While holding a shield, you automatically Bash melee attackers if your energy is full."
+  },
+  {
+    "name": "Shield Reflect",
+    "className": "Guardian",
+    "moltRank": 4,
+    "trait": "reflect",
+    "message": "You now have a chance to reflect ranged attacks while holding a shield.",
+    "description": "While holding a shield, if you block a ranged attack or bolt spell, you reflect it to\nthe attacker."
+  },
+  {
+    "name": "Lunge",
+    "className": "Berserker",
+    "moltRank": 1,
+    "trait": "lunge",
+    "message": "You now automatically attack when you move directly towards a hostile creature.",
+    "description": "When amoving directly towards a hostile creature, you automatically attack it."
+  },
+  {
+    "name": "Power Rush",
+    "className": "Berserker",
+    "moltRank": 2,
+    "ability": "Power Rush"
+  },
+  {
+    "name": "Cleave",
+    "className": "Berserker",
+    "moltRank": 3,
+    "trait": "cleave",
+    "message": "When hitting with a two-clawed weapon, you now automatically attack another adjacent enemy at random.",
+    "description": "When hitting with a two-clawed weapon, you automatically attack another adjacent enemy at random."
+  },
+  {
+    "name": "Rapid Fury",
+    "className": "Berserker",
+    "moltRank": 4,
+    "trait": "fastFury",
+    "message": "You are no longer slowed after Fury ends.",
+    "description": "You are not slowed after Fury ends."
+  },
+  {
+    "name": "Battle Weave",
+    "className": "Spearfisher",
+    "moltRank": 1,
+    "trait": "dynamic",
+    "message": "You now gain Might on ranged kills and Focus on melee kills.",
+    "description": "You gain Might on ranged kills and Focus on melee kills."
+  },
+  {
+    "name": "Ricochet",
+    "className": "Spearfisher",
+    "moltRank": 2,
+    "ability": "Ricochet"
+  },
+  {
+    "name": "Shellbreaker",
+    "className": "Spearfisher",
+    "moltRank": 3,
+    "trait": "breaker",
+    "message": "Your ranged attacks now always break shells.",
+    "description": "Your ranged attacks always break shells on hit."
+  },
+  {
+    "name": "Great Quiver",
+    "className": "Spearfisher",
+    "moltRank": 4,
+    "trait": "bigQuiver",
+    "message": "You can now hold four spears in your quiver.",
+    "description": "You can hold four spears in your quiver."
+  },
+  {
+    "name": "Camouflage",
+    "className": "Lurker",
+    "moltRank": 1,
+    "trait": "hide",
+    "message": "You can now always use Lurk when standing in ink, slime, or steam.",
+    "description": "You can always use Lurk when standing in ink, slime, or steam."
+  },
+  {
+    "name": "Shadowstep",
+    "className": "Lurker",
+    "moltRank": 2,
+    "ability": "Shadowstep"
+  },
+  {
+    "name": "Blade Dance",
+    "className": "Lurker",
+    "moltRank": 3,
+    "trait": "bladedance",
+    "message": "You now attack much faster with one-clawed weapons.",
+    "description": "You now attack significantly faster with one-clawed weapons."
+  },
+  {
+    "name": "Assassinate",
+    "className": "Lurker",
+    "moltRank": 4,
+    "trait": "backstab",
+    "message": "When you kill an enemy in one strike, you remain Hidden.",
+    "description": "When you kill an enemy in one strike, you remain Hidden."
+  }
+]

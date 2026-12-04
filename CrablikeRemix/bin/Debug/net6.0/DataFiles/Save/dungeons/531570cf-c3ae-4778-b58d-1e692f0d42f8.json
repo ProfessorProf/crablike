@@ -1,0 +1,1011 @@
+{
+  "ID": "531570cf-c3ae-4778-b58d-1e692f0d42f8",
+  "DungeonID": "crabtown",
+  "Floors": [
+    {
+      "ID": "crabvillage",
+      "TerrainRows": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabbbbbbbbbaaaaaaaaaaabaaaaaaabaaaaaabbbbbbbbbbbbccbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabaaaaaaabaaaaaaaaaaabaaadaaabaaaaaabaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabaaaaaaabaaaaaaaaaaabaaaaaaabaaaaaabaaaaaaaabaaaaaabaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabaaaaaaabaaaaaaaaaaabaaaaaaabaaaaaabaaaaaaaabaaaaaabaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabaaaaaaabaaaaaaaaaaabbbcccbbbaaaaaabaaaaaaaabaaaaaabaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaabbbcccbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbbccbbbbbbccbbbbbccbbbbaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaabbbbcccbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccccccccccccccccccccccccccc",
+        "aaaaaaaaaaabaaaaaaaabaaaaaaaaaabbbcccbbbaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaabaaaaaaaabaaaaaaaaaabaaaaaaabaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaabaaaaaaaabaaaaaaaaaabaaaaaaabaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaabaaaaaaaabaaaaaaaaaabaaaaaaabaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaabbbbbbbbbbaaaaaaaaaabaaaaaaabaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaabaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaaabbaaaacaaaaaaaaaaaaaaaaaaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaabaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaacaeeeeeeeeaaffffffffaaeeeeeeeeaaffffffffa",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "RememberedTerrainRows": [
+        "000000111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "000000111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "000011111111111111111111100000000000000000000000000000000000000000000000000000000000000000",
+        "000011111111111111111111100000000000000000000000000000000000000000000000000000000000000000",
+        "000011111111111111111111100000000000000000000000000000000000000000000000000000000000000000",
+        "000011111111111111111111100000000000000000000000000000000000000000000000000000000000000000",
+        "000011111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000",
+        "111111111111111111111111111110000000000000000000000000000000000000000000000000000000000000",
+        "011111111111111111111111111110000000000000000000000000000000000000000000000000000000000000",
+        "001111111111111111111011111100000000000000000000000000000000000000000000000000000000000000",
+        "000111111111000000000011111000000000000000000000000000000000000000000000000000000000000000",
+        "000011111111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000111111000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "Entities": [
+        {
+          "ID": "72aed254-a2bd-4eaf-9d13-ff0793b03c75",
+          "Name": "crab elder",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 89.0,
+          "Health": 22.0,
+          "Experience": 6.5044785,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 480.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 36,
+          "Y": 13,
+          "DestinationX": 85,
+          "DestinationY": 20,
+          "TargetID": null,
+          "Patience": 13
+        },
+        {
+          "ID": "5f5cb516-ffd8-4aa9-b331-27e3e197d673",
+          "Name": "crab merchant",
+          "MapID": "crabvillage",
+          "Level": 15,
+          "Speed": 110.0,
+          "Health": 213.0,
+          "Experience": 524.73706,
+          "Conditions": [],
+          "Inventory": [
+            {
+              "ID": "b1fd21aa-1671-4cf8-8b15-5e5611cdb01a",
+              "Name": "travel ration",
+              "MapID": null,
+              "Attributes": {
+                "Lifespan": 7179
+              },
+              "Quantity": 3,
+              "Cursed": false,
+              "Identified": true,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "aabc7266-a7e6-4066-938b-985928954af8",
+              "Name": "kite shield",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 0,
+                "DeflectBonus": 6,
+                "GuardBonus": 1
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": [
+                {
+                  "ID": "lucky",
+                  "rank": 2,
+                  "header": false,
+                  "option": null
+                },
+                {
+                  "ID": "feedback",
+                  "rank": 1,
+                  "header": true,
+                  "option": null
+                }
+              ]
+            },
+            {
+              "ID": "f020afc9-6c3b-4e59-9b40-ff8639c348ee",
+              "Name": "potion of healing",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 4,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "8a7e5509-5638-428d-ba4b-e702ff6cd2e3",
+              "Name": "runeshell of identify",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 5,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "641eebc9-6015-412a-8915-ade942249258",
+              "Name": "calcite greatsword",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 2,
+                "AccuracyBonus": 2
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "1ad2d24d-a915-4b60-b62d-bd007d0ac9bb",
+              "Name": "kite shield",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 0,
+                "DeflectBonus": 4,
+                "GuardBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "fa727153-9028-4821-b0d3-b0021bde3afd",
+              "Name": "stone spear",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": -1,
+                "AccuracyBonus": 0,
+                "RangedDamage": 0,
+                "RangedAccuracy": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "2a62f0ff-c057-4ce1-9634-7c9dfb807f55",
+              "Name": "potion of energy",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "e983c56d-4897-4df1-9dcc-6c849dc8799a",
+              "Name": "band of salt resistance",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": [
+                {
+                  "ID": "elementalResist",
+                  "rank": 1,
+                  "header": false,
+                  "option": "salt"
+                }
+              ]
+            },
+            {
+              "ID": "957940f0-45c7-47f0-ae0c-365c3631c3e3",
+              "Name": "potion of recovery",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "77c7dff5-2913-4aa1-abeb-b8146a74bfdb",
+              "Name": "buckler",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 0,
+                "DeflectBonus": 3,
+                "GuardBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            },
+            {
+              "ID": "b048f920-1c2e-49ca-bdc0-b50e1fd46365",
+              "Name": "calcite buckler",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 1,
+                "DeflectBonus": 4,
+                "GuardBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 73,
+              "Y": 1,
+              "Affixes": []
+            }
+          ],
+          "Abilities": [],
+          "Shop": {
+            "SellRate": 0.54,
+            "PriceIndex": [
+              {
+                "ID": "b1fd21aa-1671-4cf8-8b15-5e5611cdb01a",
+                "PriceRate": 1.19
+              },
+              {
+                "ID": "aabc7266-a7e6-4066-938b-985928954af8",
+                "PriceRate": 0.84
+              },
+              {
+                "ID": "f020afc9-6c3b-4e59-9b40-ff8639c348ee",
+                "PriceRate": 0.81
+              },
+              {
+                "ID": "8a7e5509-5638-428d-ba4b-e702ff6cd2e3",
+                "PriceRate": 1.0
+              },
+              {
+                "ID": "641eebc9-6015-412a-8915-ade942249258",
+                "PriceRate": 0.99
+              },
+              {
+                "ID": "1ad2d24d-a915-4b60-b62d-bd007d0ac9bb",
+                "PriceRate": 1.01
+              },
+              {
+                "ID": "fa727153-9028-4821-b0d3-b0021bde3afd",
+                "PriceRate": 0.82
+              },
+              {
+                "ID": "2a62f0ff-c057-4ce1-9634-7c9dfb807f55",
+                "PriceRate": 1.11
+              },
+              {
+                "ID": "e983c56d-4897-4df1-9dcc-6c849dc8799a",
+                "PriceRate": 1.17
+              },
+              {
+                "ID": "957940f0-45c7-47f0-ae0c-365c3631c3e3",
+                "PriceRate": 0.89
+              },
+              {
+                "ID": "77c7dff5-2913-4aa1-abeb-b8146a74bfdb",
+                "PriceRate": 1.07
+              },
+              {
+                "ID": "b048f920-1c2e-49ca-bdc0-b50e1fd46365",
+                "PriceRate": 0.93
+              }
+            ]
+          },
+          "Work": -39.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 5,
+          "Y": 6,
+          "DestinationX": 44,
+          "DestinationY": 15,
+          "TargetID": null,
+          "Patience": 5
+        },
+        {
+          "ID": "83d0a580-4fd4-43dc-a0b7-e199d2fc2956",
+          "Name": "crab merchant",
+          "MapID": "crabvillage",
+          "Level": 15,
+          "Speed": 115.0,
+          "Health": 213.0,
+          "Experience": 524.73706,
+          "Conditions": [],
+          "Inventory": [
+            {
+              "ID": "bd962c99-3ae3-42ea-a57c-7749674d29fc",
+              "Name": "travel ration",
+              "MapID": null,
+              "Attributes": {
+                "Lifespan": 6934
+              },
+              "Quantity": 2,
+              "Cursed": false,
+              "Identified": true,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "4b501632-8166-4a04-9453-e9427b725f99",
+              "Name": "iron mask",
+              "MapID": null,
+              "Attributes": {
+                "DeflectBonus": 3,
+                "GuardBonus": 1
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": [
+                {
+                  "ID": "lifeUp",
+                  "rank": 1,
+                  "header": false,
+                  "option": null
+                },
+                {
+                  "ID": "lowHunger",
+                  "rank": 1,
+                  "header": true,
+                  "option": null
+                }
+              ]
+            },
+            {
+              "ID": "1ec17330-28d5-48e9-b644-56354861fa30",
+              "Name": "runepearl of Salt Ray",
+              "MapID": null,
+              "Attributes": {},
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "ede489ed-b8b8-461e-8164-8ae70d0916f3",
+              "Name": "calcite battle axe",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 1,
+                "AccuracyBonus": -1
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "78e101b3-3024-4ea9-bb6e-d4e956313872",
+              "Name": "stone axe",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": -2
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "373dc14a-cc12-48ec-be7f-d6ff9aaecc3a",
+              "Name": "calcite javelin",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": -1,
+                "AccuracyBonus": 0,
+                "RangedDamage": 1,
+                "RangedAccuracy": 2
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "096a34f5-27f0-4f98-bc2d-c8d3cabe191a",
+              "Name": "calcite rapier",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 1,
+                "DeflectBonus": 1
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "4001445b-1a59-4284-b1a9-b9fa561f7f2f",
+              "Name": "coralium claw axe",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 3,
+                "AccuracyBonus": -2
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "acf32892-7886-4804-b2a7-7cbe6845a4a3",
+              "Name": "driftwood shield",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 0,
+                "AccuracyBonus": 0,
+                "DeflectBonus": 3,
+                "GuardBonus": 1
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "5738032b-e123-4ae4-97e5-130a779f0523",
+              "Name": "coralium dagger",
+              "MapID": null,
+              "Attributes": {
+                "DamageBonus": 1,
+                "AccuracyBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            },
+            {
+              "ID": "c165af8f-a381-4983-8c90-7c44ef8c836a",
+              "Name": "tunic",
+              "MapID": null,
+              "Attributes": {
+                "DeflectBonus": 1,
+                "GuardBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 80,
+              "Y": 22,
+              "Affixes": []
+            }
+          ],
+          "Abilities": [],
+          "Shop": {
+            "SellRate": 0.64,
+            "PriceIndex": [
+              {
+                "ID": "bd962c99-3ae3-42ea-a57c-7749674d29fc",
+                "PriceRate": 0.81
+              },
+              {
+                "ID": "4b501632-8166-4a04-9453-e9427b725f99",
+                "PriceRate": 1.14
+              },
+              {
+                "ID": "1ec17330-28d5-48e9-b644-56354861fa30",
+                "PriceRate": 0.83
+              },
+              {
+                "ID": "ede489ed-b8b8-461e-8164-8ae70d0916f3",
+                "PriceRate": 0.96
+              },
+              {
+                "ID": "78e101b3-3024-4ea9-bb6e-d4e956313872",
+                "PriceRate": 0.9
+              },
+              {
+                "ID": "ab6c7959-f325-44b3-bf44-0063734bfa50",
+                "PriceRate": 1.08
+              },
+              {
+                "ID": "373dc14a-cc12-48ec-be7f-d6ff9aaecc3a",
+                "PriceRate": 0.89
+              },
+              {
+                "ID": "096a34f5-27f0-4f98-bc2d-c8d3cabe191a",
+                "PriceRate": 1.06
+              },
+              {
+                "ID": "4001445b-1a59-4284-b1a9-b9fa561f7f2f",
+                "PriceRate": 0.96
+              },
+              {
+                "ID": "acf32892-7886-4804-b2a7-7cbe6845a4a3",
+                "PriceRate": 0.95
+              },
+              {
+                "ID": "5738032b-e123-4ae4-97e5-130a779f0523",
+                "PriceRate": 1.06
+              },
+              {
+                "ID": "c165af8f-a381-4983-8c90-7c44ef8c836a",
+                "PriceRate": 1.19
+              }
+            ]
+          },
+          "Work": 856.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 15,
+          "Y": 13,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -44
+        },
+        {
+          "ID": "98730dfe-3a3f-45f3-9302-2cf07d923bdb",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 88.0,
+          "Health": 3.0,
+          "Experience": 7.9499183,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 965.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 51,
+          "Y": 22,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -30
+        },
+        {
+          "ID": "400596c4-c33d-4b19-8d76-467c87a11283",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 90.0,
+          "Health": 3.0,
+          "Experience": 7.227198,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 334.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 34,
+          "Y": 1,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -34
+        },
+        {
+          "ID": "d9286693-db8e-458b-ac22-086ff0f2db9a",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 86.0,
+          "Health": 3.0,
+          "Experience": 7.9499183,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 677.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 41,
+          "Y": 18,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -33
+        },
+        {
+          "ID": "76fdfee3-6d78-48db-be3d-295a3de78f93",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 90.0,
+          "Health": 3.0,
+          "Experience": 6.5044785,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 287.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 72,
+          "Y": 15,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -30
+        },
+        {
+          "ID": "f958a692-3a3c-4855-a61d-1f19c515edda",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 91.0,
+          "Health": 3.0,
+          "Experience": 6.5044785,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 558.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 64,
+          "Y": 9,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -35
+        },
+        {
+          "ID": "840fa246-19f9-4899-884b-e7c23100f914",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 92.0,
+          "Health": 3.0,
+          "Experience": 7.9499183,
+          "Conditions": [],
+          "Inventory": [
+            {
+              "ID": "cb38b311-1ca6-46a9-ac06-e359ca3ad41c",
+              "Name": "tunic",
+              "MapID": null,
+              "Attributes": {
+                "DeflectBonus": 1,
+                "GuardBonus": 0
+              },
+              "Quantity": 1,
+              "Cursed": false,
+              "Identified": false,
+              "Activated": false,
+              "TimesUsed": 0,
+              "X": 25,
+              "Y": 2,
+              "Affixes": []
+            }
+          ],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 312.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 26,
+          "Y": 4,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -35
+        },
+        {
+          "ID": "177b36ea-09b1-42f1-82c4-58f70f675abb",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 90.0,
+          "Health": 3.0,
+          "Experience": 7.9499183,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 70.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 79,
+          "Y": 15,
+          "DestinationX": 44,
+          "DestinationY": 16,
+          "TargetID": null,
+          "Patience": -2
+        },
+        {
+          "ID": "dc57b1c1-c437-41d1-bc99-055bdc7234dd",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 91.0,
+          "Health": 3.0,
+          "Experience": 7.227198,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": -8.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 63,
+          "Y": 10,
+          "DestinationX": 2,
+          "DestinationY": 16,
+          "TargetID": null,
+          "Patience": 4
+        },
+        {
+          "ID": "409af305-b496-4b68-bfcd-c4663713854b",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 90.0,
+          "Health": 3.0,
+          "Experience": 7.227198,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 494.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 56,
+          "Y": 22,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -29
+        },
+        {
+          "ID": "9ec16b72-54ea-421a-997e-3a43aef10f44",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 91.0,
+          "Health": 3.0,
+          "Experience": 7.227198,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 16.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 76,
+          "Y": 16,
+          "DestinationX": null,
+          "DestinationY": null,
+          "TargetID": null,
+          "Patience": -31
+        },
+        {
+          "ID": "c907cf28-2678-4f05-88f5-b380c2466e7d",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 89.0,
+          "Health": 3.0,
+          "Experience": 7.9499183,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 602.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 64,
+          "Y": 20,
+          "DestinationX": 24,
+          "DestinationY": 11,
+          "TargetID": null,
+          "Patience": -8
+        },
+        {
+          "ID": "75c39cd3-509b-45db-a45b-a52f9378ba0b",
+          "Name": "crab farmer",
+          "MapID": "crabvillage",
+          "Level": 5,
+          "Speed": 90.0,
+          "Health": 3.0,
+          "Experience": 6.5044785,
+          "Conditions": [],
+          "Inventory": [],
+          "Abilities": [],
+          "Shop": null,
+          "Work": 11.0,
+          "Gold": 0,
+          "State": "idle",
+          "X": 66,
+          "Y": 18,
+          "DestinationX": 17,
+          "DestinationY": 1,
+          "TargetID": null,
+          "Patience": 1
+        }
+      ],
+      "Items": [],
+      "Traps": [],
+      "Substances": [],
+      "Staircases": [],
+      "Doors": [],
+      "Terrain": [
+        {
+          "Key": "a",
+          "Type": "Floor",
+          "Glyph": ".",
+          "Color": {
+            "R": 0,
+            "G": 128,
+            "B": 0
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "b",
+          "Type": "Wall",
+          "Glyph": "#",
+          "Color": {
+            "R": 0,
+            "G": 255,
+            "B": 255
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "c",
+          "Type": "Floor",
+          "Glyph": ".",
+          "Color": {
+            "R": 0,
+            "G": 128,
+            "B": 0
+          },
+          "BlockNPCs": true
+        },
+        {
+          "Key": "d",
+          "Type": "Runic",
+          "Glyph": "0",
+          "Color": {
+            "R": 0,
+            "G": 0,
+            "B": 255
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "e",
+          "Type": "Seaweed",
+          "Glyph": "\"",
+          "Color": {
+            "R": 128,
+            "G": 128,
+            "B": 0
+          },
+          "BlockNPCs": false
+        },
+        {
+          "Key": "f",
+          "Type": "Kelp",
+          "Glyph": "\"",
+          "Color": {
+            "R": 218,
+            "G": 165,
+            "B": 32
+          },
+          "BlockNPCs": false
+        }
+      ]
+    }
+  ]
+}

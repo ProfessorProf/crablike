@@ -1,0 +1,232 @@
+[
+  {
+    "id": "elder",
+    "events": [
+      {
+        "id": "elder1",
+        "order": 0,
+        "dungeon": "crabtown",
+        "map": "crabvillage",
+        "type": "talk",
+        "entity": "crab elder",
+        "successText": [
+          "\"Do you have heroic ambitions? If you do, prove you have the mettle!\"",
+          "\"In a dense forest to the east, an abyssal cult lurks. Their leader, the dark priest Shadowhook, carries an ancient artifact of power.\"",
+          "\"If you defeat him and retrieve the artifact, I'll acknowledge you as a hero!\""
+        ]
+      },
+      {
+        "id": "elder2",
+        "order": 1,
+        "dungeon": "crabtown",
+        "map": "crabvillage",
+        "type": "talk",
+        "item": "void pearl",
+        "entity": "crab elder",
+        "successText": [
+          "\"Is that the pearl? Aye, well done.\"",
+          "\"If you seek the source of this corruption, then you'll need the other two ancient pearls as well.\"",
+          "\"One lies in an old tower, overgrown with coral. The other, even I don't know its location.\"",
+          "\"This weapon will surely aid you in your quest. May you always escape the jaws of death!\""
+        ],
+        "failureText": [
+          "\"Shadowhook lurks in a forest to the east. Bring me the artifact he stole!\""
+        ]
+      },
+      {
+        "id": "elder3",
+        "order": 2,
+        "dungeon": "crabtown",
+        "map": "crabvillage",
+        "type": "talk",
+        "entity": "crab elder",
+        "successText": [
+          "\"May you always escape the jaws of death!\""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remora",
+    "events": [
+      {
+        "id": "remora1",
+        "order": 0,
+        "dungeon": "remoratown",
+        "map": "remoravillage",
+        "type": "talk",
+        "entity": "remora leader",
+        "successText": [
+          "\"Another adventurer crab, is it? Well, I've got a business proposal for you, if you'll hear it.\"",
+          "\"Southwest of here is the den of an infamous barracuda warlock named Brineheart. If you can deal with her, you'll be rewarded handsomely.\"",
+          "\"Bring me her head, and I'll help prepare you for the depths!\""
+        ]
+      },
+      {
+        "id": "remora2",
+        "order": 1,
+        "dungeon": "remoratown",
+        "map": "remoravillage",
+        "type": "talk",
+        "item": "barracuda skull",
+        "entity": "remora leader",
+        "successText": [
+          "\"You did it! Color me impressed, most would have chosen cowardice.\"",
+          "\"A deal is a deal, so here. This should help you survive the pressure of the depths.\"",
+          "\"The corruption is leaking from a gate far to the east. Good luck on your quest!\""
+        ],
+        "failureText": [
+          "\"Bring me Brineheart's head, and I'll reward you. She lurks in a dark, briny cave to the southwest.\""
+        ]
+      },
+      {
+        "id": "remora3",
+        "order": 2,
+        "dungeon": "remoratown",
+        "map": "remoravillage",
+        "type": "talk",
+        "entity": "remora leader",
+        "successText": [
+          "\"The corruption is leaking from a gate far to the east. Good luck on your quest!\""
+        ]
+      }
+    ]
+  },
+  {
+    "id": "voidpearl",
+    "events": [
+      {
+        "id": "voidpearl1",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "item": "void pearl",
+        "x": 47,
+        "y": 10,
+        "successText": [
+          "You place the void pearl on the pedestal, and it sinks into the ground."
+        ]
+      },
+      {
+        "id": "voidpearl2",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "x": 47,
+        "y": 10,
+        "successText": [ "placeholder" ]
+      }
+    ]
+  },
+  {
+    "id": "pelagicpearl",
+    "events": [
+      {
+        "id": "pelagicpearl1",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "item": "pelagic pearl",
+        "x": 47,
+        "y": 12,
+        "successText": [
+          "You place the pelagic pearl on the pedestal, and it sinks into the ground."
+        ]
+      },
+      {
+        "id": "pelagicpearl2",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "x": 47,
+        "y": 12,
+        "successText": [ "placeholder" ]
+      }
+    ]
+  },
+  {
+    "id": "caloricpearl",
+    "events": [
+      {
+        "id": "caloricpearl1",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "item": "caloric pearl",
+        "x": 47,
+        "y": 14,
+        "successText": [
+          "You place the caloric pearl on the pedestal, and it sinks into the ground."
+        ]
+      },
+      {
+        "id": "caloricpearl2",
+        "order": 0,
+        "dungeon": "acarcinea",
+        "map": "acarcinea0",
+        "type": "touch",
+        "x": 47,
+        "y": 14,
+        "successText": [ "placeholder" ]
+      }
+    ]
+  },
+  {
+    "id": "meg",
+    "events": [
+      {
+        "id": "meg1",
+        "order": 0,
+        "dungeon": "",
+        "map": "",
+        "type": "kill",
+        "entity": "Megalodon",
+        "successText": [
+          "The terrible beast finally falls! From its great viscera, you extract a pearl shimmering with profound darkness.",
+          "What mysterious power could hide within?"
+        ]
+      },
+      {
+        "id": "meg2",
+        "order": 1,
+        "dungeon": "",
+        "map": "",
+        "type": "kill",
+        "entity": "abyssal god",
+        "successText": [ "After a long and harrowing battle, the abyssal god Q'thagon emits an echoing death knell. Then, it finally dies.\n\nAround you, the abyss begins to collapse, rocks pouring in from the sides to fill the trench. Without Q'thagon, the abyss holds no power, and cannot even exist.\n\nLooking up, you take in the collapse of the abyss with tranquility. Future generations will speak of a day when the abyss disappeared, but none will know the name of the hero who defeated its dark god. All they will know is that the ocean is a better place for its absence.\n\nIt's enough." ]
+      }
+    ]
+  },
+  {
+    "id": "emperor",
+    "events": [
+      {
+        "id": "emperor1",
+        "order": 0,
+        "dungeon": "",
+        "map": "",
+        "type": "kill",
+        "entity": "Acarcinean emperor",
+        "successText": [
+          "With one last weak roar, Chrithonus finally falls, the power animating him spent. The other Acarcineans fall like broken dolls.",
+          "You feel a strange peace spread over the throneroom. Is this it? Has the corruption of the sea been ended at last?"
+        ]
+      },
+      {
+        "id": "emperor2",
+        "order": 1,
+        "dungeon": "overworld",
+        "map": "ocean",
+        "type": "touch",
+        "x": 0,
+        "y": 10,
+        "successText": [ "Peace has returned to the ocean.\n\nOf course, there will always be struggles for survival. The great ecosystem moves and shifts as it ever has. That much is eternal.\n\nWhat was happening was something darker. A vile energy radiated out from the sealed Acarcinean ruins, turning all creatures mad. With the demise of Chrithonus, the scourage has ended...\n\nBut what was the cause of this disaster? What abyssal power led to the fall of the Acarcineans? Has it truly been defeated?\n\nPerhaps the next generation will uncover a deeper truth..." ]
+      }
+    ]
+  }
+]

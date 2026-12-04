@@ -1,0 +1,518 @@
+[
+  {
+    "id": "swordExpert",
+    "name": "Sword Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding a sword, you get +2 to hit and +1 damage die.",
+      "When wielding a sword, you get +3 to hit, +1 damage die, and +3 DV.",
+      "When wielding a sword, you get +4 to hit, +2 damage dice, and +6 DV."
+    ]
+  },
+  {
+    "id": "spearExpert",
+    "name": "Spear Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding a spear, you get +2 to hit and +1 damage die.",
+      "When wielding a spear, you get +3 to hit and +1 damage die. When you move directly towards someone, attack them automatically.",
+      "When wielding a spear, you get +4 to hit and +2 damage dice. When you move directly towards someone, attack them automatically."
+    ]
+  },
+  {
+    "id": "daggerExpert",
+    "name": "Dagger Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding a dagger, you get +2 to hit and +1 damage die.",
+      "When wielding a dagger, you get +3 to hit, +1 damage die, and your attacks have a 30% chance to ignore GV.",
+      "When wielding a dagger, you get +4 to hit, +2 damage dice, and your attacks have a 60% chance to ignore GV."
+    ]
+  },
+  {
+    "id": "axeExpert",
+    "name": "Axe Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding an axe, you get +2 to hit and +1 damage die.",
+      "When wielding an axe, you get +3 to hit, +1 damage die, and +8% critical hit chance.",
+      "When wielding an axe, you get +4 to hit, +2 damage die, and +16% critical hit chance."
+    ]
+  },
+  {
+    "id": "staffExpert",
+    "name": "Staff Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding a staff, you get +2 to hit and +1 damage die.",
+      "When wielding a staff, you get +3 to hit, +1 damage die, and +2 magic damage.",
+      "When wielding a staff, you get +4 to hit, +2 damage die, and +4 magic damage."
+    ]
+  },
+  {
+    "id": "rodExpert",
+    "name": "Rod Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When wielding a rod, you get +2 to hit and +1 damage die.",
+      "When wielding a rod, you get +3 to hit, +1 damage die, and +2 magic accuracy.",
+      "When wielding a rod, you get +4 to hit, +2 damage die, and +4 magic accuracy."
+    ]
+  },
+  {
+    "id": "shieldExpert",
+    "name": "Shield Expert",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+1 Deflect when holding a shield. 30% chance to gain Metal +1 when you block an attack.",
+      "+3 Deflect, +1 Guard when holding a shield. 60% chance to gain Metal +1 when you block an attack.",
+      "+5 Deflect, +2 Guard when holding a shield. Gain Metal +1 when you block an attack."
+    ]
+  },
+  {
+    "id": "vitalEssence",
+    "name": "Vital Essence",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Recover health 20% faster. Recovery speed resets faster after taking damage.",
+      "Recover health 30% faster. Recovery speed resets faster after taking damage.",
+      "Recover health 40% faster. Recovery speed isn't reduced when taking damage."
+    ]
+  },
+  {
+    "id": "spiritEssence",
+    "name": "Spirit Essence",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When you use an ability, 15% chance to gain Surge +1.",
+      "When you use an ability, 30% chance to gain Surge +1.",
+      "When you use an ability, 50% chance gain Surge +1."
+    ]
+  },
+  {
+    "id": "longLegs",
+    "name": "Long Legs",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Walking is 7% faster.",
+      "Walking is 14% faster.",
+      "Walking is 21% faster."
+    ]
+  },
+  {
+    "id": "carefulHunter",
+    "name": "Careful Hunter",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Enemies drop corpses 20% more often.",
+      "Enemies drop corpses 30% more often.",
+      "Enemies drop corpses 40% more often."
+    ]
+  },
+  {
+    "id": "lightningSpeed",
+    "name": "Lightning Speed",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 Speed. Bonus is doubled at 50% health or less.",
+      "+5 Speed. Bonus is doubled at 50% health or less.",
+      "+7 Speed. Bonus is doubled at 50% health or less."
+    ]
+  },
+  {
+    "id": "beastOfBurden",
+    "name": "Beast of Burden",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Carrying capacity increased by 10%.",
+      "Carrying capacity increased by 15%.",
+      "Carrying capacity increased by 20%."
+    ]
+  },
+  {
+    "id": "strong",
+    "name": "Strong",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Strength.",
+      "+6 to Strength.",
+      "+9 to Strength."
+    ]
+  },
+  {
+    "id": "tough",
+    "name": "Tough",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Toughness.",
+      "+6 to Toughness.",
+      "+9 to Toughness."
+    ]
+  },
+  {
+    "id": "dextrous",
+    "name": "Dextrous",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Dexterity.",
+      "+6 to Dexterity.",
+      "+9 to Dexterity."
+    ]
+  },
+  {
+    "id": "willful",
+    "name": "Willful",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Willpower.",
+      "+6 to Willpower.",
+      "+9 to Willpower."
+    ]
+  },
+  {
+    "id": "healthy",
+    "name": "Healthy",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Vitality.",
+      "+6 to Vitality.",
+      "+9 to Vitality."
+    ]
+  },
+  {
+    "id": "intelligent",
+    "name": "Intelligent",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Intelligence.",
+      "+6 to Intelligence.",
+      "+9 to Intelligence."
+    ]
+  },
+  {
+    "id": "perceptive",
+    "name": "Perceptive",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 to Perception.",
+      "+6 to Perception.",
+      "+9 to Perception."
+    ]
+  },
+  {
+    "id": "voraciousIntellect",
+    "name": "Voracious Intellect",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When eating a corpse, gain 25% of the EXP you would gain from defeating that creature.",
+      "When eating a corpse, gain 50% of the EXP you would gain from defeating that creature.",
+      "When eating a corpse, gain 75% of the EXP you would gain from defeating that creature."
+    ]
+  },
+  {
+    "id": "lethalHunter",
+    "name": "Lethal Hunter",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3% chance for critical hits. Critical hits do 15% more damage.",
+      "+6% chance for critical hits. Critical hits do 30% more damage.",
+      "+9% chance for critical hits. Critical hits do 45% more damage."
+    ]
+  },
+  {
+    "id": "voraciousEater",
+    "name": "Voracious Eater",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Recover a little health and Might +1 when eating meat.",
+      "Recover some health and Might +2 when eating meat.",
+      "Recover a lot of health and Might +3 when eating meat."
+    ]
+  },
+  {
+    "id": "goodAim",
+    "name": "Good Aim",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+1 to hit, +1 damage die, +2 range for thrown spears.",
+      "+2 to hit, +1 damage die, +3 range for thrown spears.",
+      "+3 to hit, +2 damage dice, +4 range for thrown spears."
+    ]
+  },
+  {
+    "id": "viciousStrike",
+    "name": "Vicious Strike",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Attacks have a 15% chance to inflict bleeding.",
+      "Attacks have a 20% chance to inflict bleeding.",
+      "Attacks have a 25% chance to inflict bleeding."
+    ]
+  },
+  {
+    "id": "sturdyShell",
+    "name": "Sturdy Shell",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Take pressure damage 20% less often.",
+      "Take pressure damage 40% less often. +1 GV in high-pressure areas.",
+      "Take pressure damage 60% less often. +2 GV in high-pressure areas."
+    ]
+  },
+  {
+    "id": "poisonStrike",
+    "name": "Poison Strike",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Attacks have a 15% chance to inflict poison.",
+      "Attacks have a 20% chance to inflict poison.",
+      "Attacks have a 25% chance to inflict poison."
+    ]
+  },
+  {
+    "id": "slowingStrike",
+    "name": "Slowing Strike",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Attacks have a 15% chance to inflict slow.",
+      "Attacks have a 20% chance to inflict slow.",
+      "Attacks have a 25% chance to inflict slow."
+    ]
+  },
+  {
+    "id": "predator",
+    "name": "Predator",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When an enemy falls under 50% health, 30% chance to gain Focus +1. Sense injured enemies at any distance.",
+      "When an enemy falls under 50% health, 60% chance to gain Focus +1. Sense injured enemies at any distance.",
+      "When an enemy falls under 50% health, gain Focus +1. Sense injured enemies at any distance."
+    ]
+  },
+  {
+    "id": "trapSense",
+    "name": "Trap Sense",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+10% chance to avoid traps. 20% of traps are revealed immediately.",
+      "+15% chance to avoid traps. 40% of traps are revealed immediately.",
+      "+20% chance to avoid traps. 60% of traps are revealed immediately."
+    ]
+  },
+  {
+    "id": "persuasive",
+    "name": "Persuasive",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "-20% prices at shops.",
+      "-30% prices at shops.",
+      "-40% prices at shops."
+    ]
+  },
+  {
+    "id": "powerfulHeart",
+    "name": "Powerful Heart",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+20% to healing effectiveness. 30% chance to gain Knit +1 when healed.",
+      "+30% to healing effectiveness. 60% chance to gain Knit +1 when healed.",
+      "+40% to healing effectiveness. Gain Knit +1 when healed."
+    ]
+  },
+  {
+    "id": "adrenaline",
+    "name": "Adrenaline",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "30% chance to gain Blur +1 when you take damage at low health.",
+      "60% chance to gain Blur +1 when you take damage at low health.",
+      "Gain Blur +1 when you take damage at low health."
+    ]
+  },
+  {
+    "id": "cursedBlood",
+    "name": "Cursed Blood",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "20% chance not to equip cursed items. Gain 5% more experience when wearing cursed equipment.",
+      "40% chance not to equip cursed items. Gain 10% more experience when wearing cursed equipment.",
+      "60% chance not to equip cursed items. Gain 15% more experience when wearing cursed equipment."
+    ]
+  },
+  {
+    "id": "dancer",
+    "name": "Dancer",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+3 Deflect on turns when you move. When you deflect an attack while moving, 30% chance to gain Blur +1.",
+      "+5 Deflect on turns when you move. When you deflect an attack while moving, 60% chance to gain Blur +1.",
+      "+7 Deflect on turns when you move. When you deflect an attack while moving, gain Blur +1."
+    ]
+  },
+  {
+    "id": "strongConstitution",
+    "name": "Strong Constitution",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+20% chance to resist poison and paralysis. Poison does 20% less damage, and paralysis affects you 20% less often.",
+      "+30% chance to resist poison and paralysis. Poison does 30% less damage, and paralysis affects you 30% less often.",
+      "+40% chance to resist poison and paralysis. Poison does 40% less damage, and paralysis affects you 40% less often."
+    ]
+  },
+  {
+    "id": "strongMind",
+    "name": "Strong Mind",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "+20% chance to resist stun and confusion. 20% chance to ignore effects when moving.",
+      "+30% chance to resist stun and confusion. 30% chance to ignore effects when moving.",
+      "+40% chance to resist stun and confusion. 40% chance to ignore effects when moving."
+    ]
+  },
+  {
+    "id": "scout",
+    "name": "Scout",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "Focus also increases sight range."
+    ]
+  },
+  {
+    "id": "fencer",
+    "name": "Fencer",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "Blur also increases attack speed with one-clawed weapons."
+    ]
+  },
+  {
+    "id": "evoker",
+    "name": "Evoker",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "Surge also increases damage dealt by spells."
+    ]
+  },
+  {
+    "id": "wrath",
+    "name": "Wrath",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "For each stack of Might, 20% chance for attacks to hit another adjacent target at random."
+    ]
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "When you gain Knit, immediately cure most negative conditions."
+    ]
+  },
+  {
+    "id": "bristling",
+    "name": "Bristling",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When attacked in melee, deal 1 damage per stack of Metal to the attacker.",
+      "When attacked in melee, deal 2 damage per stack of Metal to the attacker.",
+      "When attacked in melee, deal 3 damage per stack of Metal to the attacker."
+    ]
+  },
+  {
+    "id": "fortress",
+    "name": "Fortress",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "While standing still, gain Metal +1 every six turns.",
+      "While standing still, gain Metal +1 every five turns.",
+      "While standing still, gain Metal +1 every four turns."
+    ]
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Whenever you teleport, gain Blur +1.",
+      "Whenever you teleport, gain Blur +2.",
+      "Whenever you teleport, gain Blur +3."
+    ]
+  },
+  {
+    "id": "tactical",
+    "name": "Tactical",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "When you retrieve a thrown spear, gain Focus +1.",
+      "When you retrieve a thrown spear, gain Focus +2.",
+      "When you retrieve a thrown spear, gain Focus +3."
+    ]
+  },
+  {
+    "id": "stalker",
+    "name": "Stalker",
+    "availability": "all",
+    "maxLevel": 3,
+    "description": [
+      "Gain Might +1 when attacking if you haven't attacked recently.",
+      "Gain Might +2 when attacking if you haven't attacked recently.",
+      "Gain Might +3 when attacking if you haven't attacked recently."
+    ]
+  },
+  {
+    "id": "limitBreak",
+    "name": "Limit Break",
+    "availability": "all",
+    "maxLevel": 1,
+    "description": [
+      "Limit for stackable statuses increases from 5 to 9."
+    ]
+  }
+]

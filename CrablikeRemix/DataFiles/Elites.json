@@ -1,0 +1,129 @@
+[
+  {
+    "name": "Tide",
+    "isPrefix": true,
+    "trait": "fast"
+  },
+  {
+    "name": "Abyss",
+    "isPrefix": true,
+    "trait": "pressureAura"
+  },
+  {
+    "name": "Shade",
+    "isPrefix": true,
+    "trait": "stealthy"
+  },
+  {
+    "name": "Blade",
+    "isPrefix": true,
+    "ability": "bloodAttack"
+  },
+  {
+    "name": "Plague",
+    "isPrefix": true,
+    "ability": "poisonAttack"
+  },
+  {
+    "name": "Storm",
+    "isPrefix": true,
+    "trait": "shockDamage"
+  },
+  {
+    "name": "Frost",
+    "isPrefix": true,
+    "trait": "coldDamage"
+  },
+  {
+    "name": "Blaze",
+    "isPrefix": true,
+    "trait": "heatDamage"
+  },
+  {
+    "name": "Brine",
+    "isPrefix": true,
+    "trait": "saltDamage"
+  },
+  {
+    "name": "Wrath",
+    "isPrefix": true,
+    "trait": "damageUp"
+  },
+  {
+    "name": "Rift",
+    "isPrefix": true,
+    "trait": "critUp"
+  },
+  {
+    "name": "Stone",
+    "isPrefix": true,
+    "trait": "guardUp"
+  },
+  {
+    "name": "Shimmer",
+    "isPrefix": true,
+    "trait": "deflectUp"
+  },
+  {
+    "name": "Mud",
+    "isPrefix": true,
+    "ability": "slimeRay"
+  },
+  {
+    "name": "Mystic",
+    "isPrefix": true,
+    "trait": "randomSpell"
+  },
+  {
+    "name": "Bane",
+    "isPrefix": false
+  },
+  {
+    "name": "Scorn",
+    "isPrefix": false
+  },
+  {
+    "name": "Hunter",
+    "isPrefix": false
+  },
+  {
+    "name": "Slayer",
+    "isPrefix": false
+  },
+  {
+    "name": "Master",
+    "isPrefix": false
+  },
+  {
+    "name": "King",
+    "isPrefix": false
+  },
+  {
+    "name": "Queen",
+    "isPrefix": false
+  },
+  {
+    "name": "Star",
+    "isPrefix": false
+  },
+  {
+    "name": "Lord",
+    "isPrefix": false
+  },
+  {
+    "name": "Grudge",
+    "isPrefix": false
+  },
+  {
+    "name": "Chief",
+    "isPrefix": false
+  },
+  {
+    "name": "Vanguard",
+    "isPrefix": false
+  },
+  {
+    "name": "Mind",
+    "isPrefix": false
+  }
+]

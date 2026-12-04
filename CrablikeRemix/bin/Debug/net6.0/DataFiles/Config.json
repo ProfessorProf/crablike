@@ -1,0 +1,112 @@
+[
+  {
+    "ID": "wallDisplay",
+    "Name": "Wall Appearance",
+    "Options": [
+      "#",
+      "█"
+    ],
+    "Value": 0,
+    "Description": "How walls are displayed. There are two styles:\n#### ████\n#..# █..█\n#..# █..█\n#### ████"
+  },
+  {
+    "ID": "barColor",
+    "Name": "HP/EN Bar Colors",
+    "Options": [
+      "Default",
+      "Colorblind"
+    ],
+    "Value": 0,
+    "Description": "Set to Colorblind if you have difficulty reading the health and energy bars."
+  },
+  {
+    "ID": "shiftTurn",
+    "Name": "Shift to Turn",
+    "Options": [
+      "Enabled",
+      "Disabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, holding shift rotates your movement inputs 45 degrees clockwise. Useful for players who don't have a numpad."
+  },
+  {
+    "ID": "unlockDepth",
+    "Name": "Unlock Descensions",
+    "Options": [
+      "Enabled",
+      "Disabled"
+    ],
+    "Value": 1,
+    "Description": "When enabled, you can play up to Descension 7 without having cleared the previous Descensions."
+  },
+  {
+    "ID": "assistHunger",
+    "Name": "[Assist] Easy Hunger",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, you go hungry 80% more slowly, as long as your satiation level is below Satiated.\nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistCombat",
+    "Name": "[Assist] Easy Combat",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, you start the game with a powerful weapon and armor. This will make the early game much more manageable.\nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistPressure",
+    "Name": "[Assist] No Water Pressure",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, you take no damage in high-pressure areas.\nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistCurse",
+    "Name": "[Assist] No Cursed Items",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, you can remove cursed equipment normally.\nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistHidden",
+    "Name": "[Assist] No Hidden Doors",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, doors will always be visible.\nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistCarry",
+    "Name": "[Assist] Big Inventory",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, your carrying capacity is tripled. \nIf any assist options are enabled, your final score is reduced by 90%."
+  },
+  {
+    "ID": "assistHealth",
+    "Name": "[Assist] Extra Health",
+    "Options": [
+      "Disabled",
+      "Enabled"
+    ],
+    "Value": 0,
+    "Description": "When enabled, your maximum health is doubled, and you regenerate health more quickly.\nIf any assist options are enabled, your final score is reduced by 90%."
+  }
+]

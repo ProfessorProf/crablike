@@ -1,0 +1,413 @@
+{
+  "DungeonIDs": {
+    "overworld": "7183b19e-53e8-4588-b3d3-20049a46e8b6",
+    "crabtown": "6ae940fd-bdad-4245-8432-002961aab7a6",
+    "forest": "e8bb9558-6c77-4116-bced-0ba1a1a3f9b8",
+    "coraltower": "e6b40317-2b56-4549-bdc1-0e625cd7aa3f"
+  },
+  "Quests": [
+    {
+      "ID": "elder",
+      "Progress": 2
+    },
+    {
+      "ID": "remora",
+      "Progress": 0
+    },
+    {
+      "ID": "voidpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "pelagicpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "caloricpearl",
+      "Progress": 0
+    },
+    {
+      "ID": "meg",
+      "Progress": 0
+    },
+    {
+      "ID": "emperor",
+      "Progress": 0
+    }
+  ],
+  "Player": {
+    "IdentifiedItems": [
+      "runeshell of return",
+      "tower shield",
+      "travel ration",
+      "potion of poison",
+      "potion of awareness",
+      "potion of blindness",
+      "runeshell of cursing",
+      "potion of healing",
+      "runeshell of drying",
+      "runeshell of riches",
+      "runepearl of Cold Ray",
+      "runeshell of satiation",
+      "potion of courage",
+      "runeshell of clairvoyance",
+      "runeshell of item detection",
+      "runeshell of blink",
+      "calcite buckler"
+    ],
+    "PlayerClass": "guardian",
+    "Perks": [
+      {
+        "ID": "vitalEssence",
+        "Level": 1
+      },
+      {
+        "ID": "voraciousEater",
+        "Level": 1
+      },
+      {
+        "ID": "swordExpert",
+        "Level": 1
+      },
+      {
+        "ID": "stalker",
+        "Level": 1
+      },
+      {
+        "ID": "tough",
+        "Level": 1
+      },
+      {
+        "ID": "healthy",
+        "Level": 1
+      },
+      {
+        "ID": "limitBreak",
+        "Level": 1
+      }
+    ],
+    "Traits": [
+      "shieldbash"
+    ],
+    "Equipment": [
+      {
+        "Slot": "rightClaw",
+        "Item": {
+          "ID": "cfe8d7f2-a06d-48d7-ba45-eef7e24413a3",
+          "Name": "saltsilver long sword",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 1,
+            "AccuracyBonus": 1
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 34,
+          "Y": 15,
+          "Affixes": []
+        }
+      },
+      {
+        "Slot": "shell",
+        "Item": {
+          "ID": "069bf83a-696e-42d5-830e-be619259e719",
+          "Name": "chainmail armor",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 4,
+            "GuardBonus": 2
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 83,
+          "Y": 10,
+          "Affixes": [
+            {
+              "ID": "elementalResist",
+              "rank": 1,
+              "header": true,
+              "option": "salt"
+            },
+            {
+              "ID": "lucky",
+              "rank": 1,
+              "header": false,
+              "option": null
+            }
+          ]
+        }
+      },
+      {
+        "Slot": "face",
+        "Item": {
+          "ID": "4c683244-d5f2-4e4b-9f21-8882456c58e7",
+          "Name": "iron mask",
+          "MapID": null,
+          "Attributes": {
+            "DeflectBonus": 1,
+            "GuardBonus": 1
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 52,
+          "Y": 4,
+          "Affixes": []
+        }
+      },
+      {
+        "Slot": "leftClaw",
+        "Item": {
+          "ID": "5c634e1a-ae9d-4b3c-aa9d-a0f11bf33f46",
+          "Name": "calcite buckler",
+          "MapID": null,
+          "Attributes": {
+            "DamageBonus": 0,
+            "AccuracyBonus": 1,
+            "DeflectBonus": 6,
+            "GuardBonus": 1
+          },
+          "Quantity": 1,
+          "Cursed": false,
+          "Identified": true,
+          "Activated": false,
+          "TimesUsed": 0,
+          "X": 24,
+          "Y": 19,
+          "Affixes": [
+            {
+              "ID": "elementalResist",
+              "rank": 3,
+              "header": false,
+              "option": "shock"
+            },
+            {
+              "ID": "feedback",
+              "rank": 1,
+              "header": true,
+              "option": null
+            }
+          ]
+        }
+      }
+    ],
+    "Attributes": {
+      "level": 7.0,
+      "maxHealth": 108.0,
+      "health": 108.0,
+      "maxEnergy": 29.0,
+      "energy": 29.0,
+      "baseSpeed": 0.0,
+      "experience": 340.2996,
+      "strengthWeight": 2.0,
+      "toughnessWeight": 3.0,
+      "dexterityWeight": 2.0,
+      "willpowerWeight": 1.0,
+      "vitalityWeight": 3.0,
+      "intelligenceWeight": 1.0,
+      "perceptionWeight": 2.0,
+      "strength": 10.0,
+      "toughness": 16.0,
+      "dexterity": 9.0,
+      "willpower": 7.0,
+      "vitality": 17.0,
+      "intelligence": 5.0,
+      "perception": 9.0,
+      "molt": 1.0,
+      "satiation": 1260.4032,
+      "coralCounter": 0.0,
+      "speed": 102.0
+    },
+    "ScoreState": "normal",
+    "Rune": "",
+    "Kills": {
+      "herring": 2,
+      "zombie shrimpling": 6,
+      "zombie crab": 1,
+      "garden eel": 3,
+      "zombie fish": 3,
+      "kelpwalker": 1,
+      "shrimpling": 8,
+      "cod": 8,
+      "sea worm": 10,
+      "crab cultist": 10,
+      "common squid": 5,
+      "clownfish": 3,
+      "sea turtle": 8,
+      "whirligig beetle": 1,
+      "salmon": 3,
+      "red salmon": 3,
+      "flounder": 1,
+      "shrimpling raider": 4,
+      "hagfish": 3,
+      "hunter starfish": 4,
+      "octopus": 3,
+      "lobster scout": 1,
+      "lamprey": 1,
+      "swordfish": 1,
+      "geoduck": 1,
+      "spiny seahorse": 1,
+      "shrimpling husk": 1,
+      "skeletal eel": 3,
+      "Abyssal Priest": 1,
+      "risen molt": 1,
+      "nautilus": 1,
+      "ghost shrimpling": 1,
+      "jellyfish": 2,
+      "tusk shell": 1
+    },
+    "ID": "b1125cb7-31d1-406b-bc5f-ef330d3a5792",
+    "Name": "Crab",
+    "MapID": null,
+    "Level": 7,
+    "Speed": 0.0,
+    "Health": 108.0,
+    "Experience": 340.2996,
+    "Conditions": [],
+    "Inventory": [
+      {
+        "ID": "00232643-1ff6-4e97-98ec-712e8a4cd1a0",
+        "Name": "travel ration",
+        "MapID": null,
+        "Attributes": {
+          "Lifespan": 5239
+        },
+        "Quantity": 6,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 27,
+        "Y": 20,
+        "Affixes": []
+      },
+      {
+        "ID": "94f512f4-ac2d-4a79-82a9-8a5b38b2607b",
+        "Name": "runeshell of return",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": -2147483648,
+        "Y": -2147483648,
+        "Affixes": []
+      },
+      {
+        "ID": "4f1d6be5-2868-4211-a1bf-2b22f01fd2c7",
+        "Name": "leather armor",
+        "MapID": null,
+        "Attributes": {
+          "DeflectBonus": 2,
+          "GuardBonus": 1
+        },
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 52,
+        "Y": 13,
+        "Affixes": [
+          {
+            "ID": "lifeUp",
+            "rank": 3,
+            "header": true,
+            "option": null
+          }
+        ]
+      },
+      {
+        "ID": "07dfb136-768f-413a-88f9-5bee0610703d",
+        "Name": "potion of awareness",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 2,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 9,
+        "Y": 13,
+        "Affixes": []
+      },
+      {
+        "ID": "fd267871-6767-4737-8111-0db4e8469380",
+        "Name": "void pearl",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 52,
+        "Y": 4,
+        "Affixes": []
+      },
+      {
+        "ID": "2cf30ae1-2ebd-4314-8507-811519bfb113",
+        "Name": "calcite mask",
+        "MapID": null,
+        "Attributes": {
+          "DeflectBonus": 1,
+          "GuardBonus": 0
+        },
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": true,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 83,
+        "Y": 10,
+        "Affixes": []
+      },
+      {
+        "ID": "ba6ddac2-4335-4e00-9b22-a28906b430c7",
+        "Name": "potion of courage",
+        "MapID": null,
+        "Attributes": {},
+        "Quantity": 1,
+        "Cursed": false,
+        "Identified": false,
+        "Activated": false,
+        "TimesUsed": 0,
+        "X": 47,
+        "Y": 11,
+        "Affixes": []
+      }
+    ],
+    "Abilities": [
+      "Stand Ground",
+      "Cold Ray"
+    ],
+    "Shop": null,
+    "Work": -2.0,
+    "Gold": 170,
+    "State": "idle",
+    "X": 10,
+    "Y": 17,
+    "DestinationX": null,
+    "DestinationY": null,
+    "TargetID": null,
+    "Patience": 0
+  },
+  "CurrentMapId": "tower2",
+  "CurrentDungeonId": "coraltower",
+  "GeneratedArtifacts": [],
+  "GeneratedUniques": [],
+  "Ticks": 46586,
+  "Depth": 0,
+  "Profile": "",
+  "Checksum": ""
+}

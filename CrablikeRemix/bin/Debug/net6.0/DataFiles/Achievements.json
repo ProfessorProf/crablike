@@ -1,0 +1,152 @@
+[
+  {
+    "id": "die",
+    "order": 0,
+    "name": "First Steps",
+    "description": "Die."
+  },
+  {
+    "id": "killShadowhook",
+    "order": 10,
+    "name": "The Cultist",
+    "description": "Kill Shadowhook, the Abyssal Priest."
+  },
+  {
+    "id": "killAutomaton",
+    "order": 20,
+    "name": "The Machine",
+    "description": "Destroy the Forsaken Automaton."
+  },
+  {
+    "id": "killBrineheart",
+    "order": 30,
+    "name": "The Warlock",
+    "description": "Kill Brineheart, the Barracuda Warlock."
+  },
+  {
+    "id": "killThermalWyrm",
+    "order": 40,
+    "name": "The Dragon King",
+    "description": "Kill the Elder Thermal Wyrm."
+  },
+  {
+    "id": "killPelagicWyrm",
+    "order": 50,
+    "name": "The Dragon Queen",
+    "description": "Kill the Elder Pelagic Wyrm."
+  },
+  {
+    "id": "enterAcarcinea",
+    "order": 52,
+    "name": "The Three Pearls",
+    "description": "Open the ancient gate."
+  },
+  {
+    "id": "killThalasa",
+    "order": 55,
+    "name": "The High Priest",
+    "description": "Kill Thalasa, the Acarcinean High Priest."
+  },
+  {
+    "id": "normalEnding",
+    "order": 60,
+    "name": "Uncertain Future",
+    "description": "Complete a run alive."
+  },
+  {
+    "id": "killMegalodon",
+    "order": 70,
+    "name": "Death Incarnate",
+    "description": "Kill the Megalodon."
+  },
+  {
+    "id": "enterAbyss",
+    "order": 80,
+    "name": "Utter Darkness",
+    "description": "Enter the Abyss."
+  },
+  {
+    "id": "trueEnding",
+    "order": 90,
+    "name": "Evil Vanquished",
+    "description": "Complete the true ending."
+  },
+  {
+    "id": "killMerchant",
+    "order": 100,
+    "name": "Regret",
+    "description": "Kill a merchant."
+  },
+  {
+    "id": "getGold",
+    "order": 110,
+    "name": "Treasure Hunter",
+    "description": "Obtain at least 5000 gold."
+  },
+  {
+    "id": "equipArtifacts",
+    "order": 120,
+    "name": "Ancient Relics",
+    "description": "Equip three artifacts at the same time."
+  },
+  {
+    "id": "masterStandGround",
+    "order": 130,
+    "name": "True Sentinel",
+    "description": "Kill 20 enemies during a single usage of Stand Ground."
+  },
+  {
+    "id": "masterFury",
+    "order": 140,
+    "name": "True Berserker",
+    "description": "Remain in Fury for 25 turns."
+  },
+  {
+    "id": "masterRetrieve",
+    "order": 150,
+    "name": "True Fisher",
+    "description": "Hit four enemies with a single use of Retrieve."
+  },
+  {
+    "id": "masterBolt",
+    "order": 160,
+    "name": "True Elementalist",
+    "description": "Learn all four Ray spells (Heat Ray, Cold Ray, Salt Ray, Lightning Bolt)."
+  },
+  {
+    "id": "masterLurk",
+    "order": 170,
+    "name": "True Assassin",
+    "description": "Get five consecutive critical hits."
+  },
+  {
+    "id": "clutch",
+    "order": 180,
+    "name": "Clutch",
+    "description": "Defeat a powerful foe while under 5% health."
+  },
+  {
+    "id": "beeline",
+    "order": 190,
+    "name": "No Distractions",
+    "description": "Complete the game without visiting the Barracuda Den or the Temple."
+  },
+  {
+    "id": "bruteForce",
+    "order": 200,
+    "name": "Brute Force",
+    "description": "Complete the game without using an ability."
+  },
+  {
+    "id": "ironman",
+    "order": 210,
+    "name": "Ironman Challenge",
+    "description": "Complete the game without visiting any towns."
+  },
+  {
+    "id": "trueIronman",
+    "order": 220,
+    "name": "True Ironman Challenge",
+    "description": "Get the true ending without visiting the Barracuda Den, Temple, or any towns."
+  }
+]
